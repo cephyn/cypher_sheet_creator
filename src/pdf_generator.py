@@ -706,10 +706,8 @@ class CypherCharacterSheetPDF:
         if not self.data["cyphers"]:
             return
 
-        # Build all cypher entry blocks first so we can ensure the section header
-        # is kept with the first entry across frame/column breaks.
-        entry_blocks: List[Any] = []
-        for cypher in self.data["cyphers"]:
+        section_header = Paragraph("CYPHERS", self.styles["SectionHeader"])
+        for index, cypher in enumerate(self.data["cyphers"]):
             cypher_header = (
                 f"{cypher['name']} (Level {cypher['level']}, {cypher['type']})"
             )
@@ -718,19 +716,13 @@ class CypherCharacterSheetPDF:
             body_para = Paragraph(
                 desc, self.styles.get("Normal2", self.styles["Normal"])
             )
-            entry_blocks.append(KeepTogether([header_para, body_para]))
-            entry_blocks.append(Spacer(1, 0.08 * inch))
-
-        # Add the section header, kept together with the first entry if present.
-        section_header = Paragraph("CYPHERS", self.styles["SectionHeader"])
-        if entry_blocks:
-            first_block = entry_blocks[0]
-            self.story.append(KeepTogether([section_header, first_block]))
-            # Then append the remainder
-            for blk in entry_blocks[1:]:
-                self.story.append(blk)
-        else:
-            self.story.append(section_header)
+            if index == 0:
+                self.story.append(
+                    KeepTogether([section_header, header_para, body_para])
+                )
+            else:
+                self.story.append(KeepTogether([header_para, body_para]))
+            self.story.append(Spacer(1, 0.08 * inch))
 
     def _add_equipment(self):
         """Add equipment section."""
