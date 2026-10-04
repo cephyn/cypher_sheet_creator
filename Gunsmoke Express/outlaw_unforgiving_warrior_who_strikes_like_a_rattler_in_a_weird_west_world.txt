@@ -1,0 +1,218 @@
+Outlaw is a Unforgiving Warrior who Strikes Like A Rattler in a Weird West world
+--------------------------------------------------------------------------------
+
+Might:     ______ Pool: 14 Edge: 1 Defense: Practiced
+Speed:     ______ Pool: 10 Edge: 0 Defense: Practiced
+Intellect: ______ Pool: 12 Edge: 0 Defense: Practiced
+Initiative: Practiced
+
+Effort: 1
+Armor: 0
+Experience Points: 0
+        Alt Experience Points: 0
+
+Recovery Roll: 1d6+1
+	Rested > 1 Action > 10 Minutes > 1 Hour > 10 Hours
+
+Damage Track:
+	Hale > Impaired > Debilitated
+
+
+Special Abilities
+-----------------
+
+Combat prowess
+	You add +1 damage to one type of weapon attack of your choice: melee
+	weapon attacks or ranged weapon attacks. Enabler.
+
+No need for weapons
+	When you make an unarmed attack (such as a punch or kick), it counts as
+	a medium weapon instead of a light weapon. Enabler.
+
+Venomous strike
+	Costs 1 Intellect point
+	For ten minutes, your unarmed attacks inflict 1 additional point of
+	damage (ignores Armor) from venom. Enabler.
+
+Scaled
+	Costs 1 Speed point
+	For one hour, your skin grows subtle, supple scales in vulnerable
+	places, granting you +1 to Armor if you do not wear physical armor.
+	Action to initiate.
+
+Swift slither
+	Costs 1 Speed point
+	You can move a short distance as part of another action. You can move a
+	long distance as your entire action for a turn. If you apply a level of
+	Effort to this ability, you can move a long distance and make an attack
+	as your entire action for a turn, but the attack is hindered. Enabler.
+
+Swipe
+	Costs 1 Speed point
+	This is a quick, agile melee attack. Your attack inflicts 1 less point
+	of damage than normal but dazes your target for one round, during which
+	time all tasks it performs are hindered. Action.
+
+
+Skills
+------
+
+Detecting falsehoods (Trained)
+	You've learned to tell when others shade the truth. You're trained in
+	detecting falsehoods.
+
+Intimidation tasks (Trained)
+	You scare other folks. You're trained in intimidation tasks.
+
+Tracking tasks (Trained)
+	You're always on the lookout. You're trained in tracking tasks.
+
+Heavy weapons (Practiced)
+
+Light weapons (Practiced)
+
+Medium weapons (Practiced)
+
+Positive interaction tasks (Inability)
+	You don't care enough to be polite. Your positive interaction tasks are
+	hindered.
+
+
+Attacks
+-------
+
+Light Weapon
+	A light speed attack doing 2 damage.
+	A light weapon of your choice. Granted from Starting Equipment.
+
+Medium Weapon
+	A medium might attack doing 4 damage.
+	You have an additional medium weapon. Granted from Unforgiving.
+
+Heavy Weapon
+	A heavy might attack doing 6 damage.
+	A heavy weapon of your choice. Granted from Starting Equipment.
+
+Punch
+	A light might attack doing 2 damage.
+	A right jab.
+
+Cyphers
+-------
+Limit: 2
+
+Effort Enhancer (Combat) (Level 4, Subtle)
+	For the next hour, the user can apply one free level of Effort to any
+	task (including a combat task) without spending points from a Pool. The
+	free level of Effort provided by this cypher does not count toward the
+	maximum amount of Effort a character can normally apply to one task.
+	Once this free level of Effort is used, the effect of the cypher ends.
+
+Sleep Inducer (Level 6, Manifest)
+	Touch puts the victim to sleep for ten minutes per cypher level or until
+	awoken by a violent action or an extremely loud noise.
+
+
+Equipment
+---------
+Money: 0
+
+- You have an additional medium weapon. Granted from Unforgiving.
+- Appropriate clothing and two weapons of your choice, plus one expensive
+item, two moderately priced items, and up to four inexpensive items. Granted
+from Starting Equipment.
+
+Advancements
+------------
+Tier: 1
+
+[ ] Increase Capabilities
+[ ] Move Toward Perfections
+[ ] Extra Effort
+[ ] Skill Training
+[ ] Other
+
+
+Background
+----------
+Warrior
+You're a good ally to have in a fight. You know how to use weapons and defend
+yourself. Depending on the genre and setting in question, this might mean
+wielding a sword and shield in the gladiatorial arena, an AK-47 and a bandolier
+of grenades in a savage firefight, or a blaster rifle and powered armor when
+exploring an alien planet. Warriors are physical, action-oriented people.
+They're more likely to overcome a challenge using force than by other means, and
+they often take the most straightforward path toward their goals.
+
+Unforgiving
+They done you wrong and you ain't gonna rest until they've paid the price. Maybe
+the crime or betrayal that befell you was long ago, and you've been looking for
+the perpetrators' trail ever since, with only limited luck. Or maybe it happened
+recently, when your life as you knew it ended. Did you lose a spouse? A child? A
+community?
+
+You go about other tasks in the meantime, but you've become someone with an
+extra, underlying goal: vengeance. If you can only figure out who deserves it
+and/or where they're hiding, and/or maybe even who they are in the first place.
+
+Vengeance Achieved? Work with your GM if you'd prefer this descriptor to be part
+of a revenge character arc. If so, vengeance may be something you can achieve
+and move on from, at which point it might be appropriate to change out your
+descriptor. Then again, you might have been Unforgiving so long that you're set
+in your ways.
+
+Strikes Like A Rattler
+Your body is a venomous weapon able to cripple and kill. Watchful as a coiled
+rattlesnake, you're ready to evade an attacker then strike back with fists,
+elbows, knees, or feet that sink into flesh with the speed of fangs. Fact is,
+you've got a supernatural connection to venomous serpents, the rattler in
+particular. That spiritual fusion empowers you both offensively and defensively,
+maybe even eventually giving you power over snakes, or allowing you to become a
+serpent avatar after shedding your skin.
+
+Choose how you became involved in the adventure:
+• The other PCs are hunting the same outlaws as you, though they may have
+different reasons.
+• You found the PCs instead of the one(s) you're tracking, and they needed
+help. 
+• It's something to do until you find another clue to help you along your path.
+• You have no idea how you joined the PCs. You're going along with it until a
+chance to gain vengeance presents itself.
+
+Background Connection
+---------------------
+Your craftsman friend sometimes calls on you for help. However, they pay you
+well.
+
+Focus Connection
+----------------
+Pick one other PC. They always seem to know where you are, or at least in what
+direction you are in relation to them.
+
+Notes
+-----
+
+Possible player intrusions based on your character type:
+Perfect Setup
+You're fighting at least three foes and each one is standing in exactly the
+right spot for you to use a move you trained in long ago, allowing you to attack
+all three as a single action. Make a separate attack roll for each foe. You
+remain limited by the amount of Effort you can apply on one action.
+
+Old Friend
+A comrade in arms from your past shows up unexpectedly and provides aid in
+whatever you're doing. They are on a mission of their own and can't stay longer
+than it takes to help out, chat for a while after, and perhaps share a quick
+meal.
+
+Weapon Break
+Your foe's weapon has a weak spot. In the course of the combat, it quickly
+becomes damaged and moves two steps down the object damage track.
+
+Tragedy-Toughened
++2 to your Might Pool.
+Granted from Unforgiving
+
+Possible GM intrusion from your focus:
+Moving quickly into new terrain reveals unexpected potholes. Even hardened fists
+or other extremities used in an attack can take damage if a strike lands wrong.

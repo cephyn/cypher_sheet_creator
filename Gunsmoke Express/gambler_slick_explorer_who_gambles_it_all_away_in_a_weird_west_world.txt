@@ -1,0 +1,218 @@
+Gambler is a Slick Explorer who Gambles It All Away in a Weird West world
+-------------------------------------------------------------------------
+
+Might:     ______ Pool: 13 Edge: 1 Defense: Practiced
+Speed:     ______ Pool:  9 Edge: 0 Defense: Practiced
+Intellect: ______ Pool: 14 Edge: 0 Defense: Practiced
+Initiative: Inability
+
+Effort: 1
+Armor: 1
+Experience Points: 0
+        Alt Experience Points: 0
+
+Recovery Roll: 1d6+1
+	Rested > 1 Action > 10 Minutes > 1 Hour > 10 Hours
+
+Damage Track:
+	Hale > Impaired > Debilitated
+
+
+Special Abilities
+-----------------
+
+Gambler (weird west)
+	You are trained in a table game in which you are not already trained.
+	Choose from the following: poker, twenty-one, farro, craps, blackjack,
+	roulette, baccarat, or another game where gambling on the outcome is
+	part of play. Enabler.
+
+Interaction skills
+	You are trained in two skills in which you are not already trained.
+	Choose two of the following: deceiving, persuading, public speaking,
+	seeing through deception, or intimidation. You can select this ability
+	multiple times. Each time you select it, you must choose two different
+	skills. Enabler.
+
+Practiced in armor
+	You can wear armor for long periods of time without tiring and can
+	compensate for slowed reactions from wearing armor. You reduce the Speed
+	cost for wearing armor by 1. You start the game with a type of armor of
+	your choice. Enabler.
+
+Surging confidence
+	Costs 1 Might point
+	When you use an action to make your first recovery roll of the day, you
+	immediately gain another action. Enabler.
+
+Muscles of iron
+	Costs 2 Might points
+	For the next ten minutes, all Might-based actions other than attack
+	rolls that you attempt are eased. If you already have this ability from
+	another source, the effect of this ability lasts for one hour instead of
+	ten minutes. Enabler.
+
+Fleet of foot
+	Costs 1+ Speed point
+	You can move a short distance as part of another action. You can move a
+	long distance as your entire action for a turn. If you apply a level of
+	Effort to this ability, you can move a long distance and make an attack
+	as your entire action for a turn, but the attack is hindered. Enabler.
+
+
+Skills
+------
+
+Deception; you can apply this training to games of chance where an element of
+bluffing is involved, such as poker (Trained)
+	You're trained in deception; you can apply this training to games of
+	chance where an element of bluffing is involved, such as poker.
+
+Identifying or assessing danger, lies, quality, importance, function, or power (Trained)
+	You're trained in all tasks involving identifying or assessing danger,
+	lies, quality, importance, function, or power.
+
+Positive or pleasant social interaction (Trained)
+	You're trained in all tasks involving positive or pleasant social
+	interaction.
+
+Light weapons (Practiced)
+
+Medium weapons (Practiced)
+
+Heavy weapons (Inability)
+
+Initiative actions (to determine who goes first in combat) (Inability)
+	You do not willingly enter dangerous situations. Any initiative actions
+	(to determine who goes first in combat) are hindered.
+
+
+Attacks
+-------
+
+Medium Weapon
+	A medium might attack doing 4 damage.
+	A medium weapon of your choice. Granted from Starting Equipment.
+
+Punch
+	A light might attack doing 2 damage.
+	A right jab.
+
+Cyphers
+-------
+Limit: 2
+
+Disarm (Level 2, Subtle)
+	One NPC within immediate range whose level is lower than the cypher
+	level drops whatever they are holding.
+
+Washing Round (Level 3, Manifest)
+	When this round is fired from a gun, additional attacks made from the
+	gun gain the same benefit for the next minute. Instead of taking damage,
+	a successfully attacked target is immediately subject to a good
+	scrubbing, leaving them and their clothes a bit damp, but clean and as
+	odor-free as if they'd washed and laundered in the finest bathhouse. If
+	the cypher is level 5 or higher, the effect is so potent that the
+	target's positive interaction tasks are eased for an hour afterward.
+	In the form of a “bath” scribed on bullet case; leaves a sudsy,
+	fresh-smelling streak in the air when fired.
+
+
+Equipment
+---------
+Money: 0
+
+- You have a set of expensive clothing ideal for any occasion where you wish to
+dress to impress. Granted from Slick.
+- A deck of especially fine playing cards. Granted from Gambles It All Away.
+- Appropriate clothing and a weapon of your choice, plus two expensive items,
+two moderately priced items, and up to four inexpensive items. Granted from
+Starting Equipment.
+- Armor of your choice. Granted from Practiced In Armor.
+
+Advancements
+------------
+Tier: 1
+
+[ ] Increase Capabilities
+[ ] Move Toward Perfections
+[ ] Extra Effort
+[ ] Skill Training
+[ ] Other
+
+
+Background
+----------
+Explorer
+You are a person of action and physical ability, fearlessly facing the unknown.
+You travel to strange, exotic, and dangerous places, and discover new things.
+This means you're physical but also probably knowledgeable. Although Explorers
+can be academics or well studied, they are first and foremost interested in
+action. They face grave dangers and terrible obstacles as a routine part of
+life.
+
+Slick
+You've got a silver tongue. Some of that's down to natural talent, but your
+polished persona is mostly a product of constant practice. You've spent long
+hours mastering your ability to manipulate games of chance, run elaborate
+confidence games to get the better of your enemies, and hold yourself
+confidently. Plus, you've learned how to dress well—a well turned out individual
+is always taken more seriously, or such has been your experience, so you usually
+dress to impress.
+
+Gambles It All Away
+How long have you been haunting the card tables? Seems like a lifetime. You
+probably played your first hand of poker before you could even read words.
+People, though, were much easier to understand. You could always read other
+folks' tells, whether that's squinting, tapping, stammering, pulling at their
+earlobe, or any of a thousand other ways you know when to call their bluffs.
+
+Which is not to say you haven't walked away from the table in the hole. But
+you've always been able to make it up later. So far, anyway… Lately, you've been
+having weird dreams of loss and void. Is Lady Luck fixin' to turn her back you?
+You hope not, because there ain't nothing in the world keeping you from gambling
+it all away.
+
+Choose how you became involved in the adventure:
+• Sometimes your exploits create sore losers, and you joined the PCs hoping
+their presence would protect you.
+• You tried to fleece the PCs in a confidence game, but somehow you got caught
+up in their mission.
+• You realized the PCs' job might be especially lucrative and you invited
+yourself along.
+• You helped the PCs get out of trouble with the law by winning a bet with their
+jailor.
+
+Background Connection
+---------------------
+Your parents were missionaries, so you spent much of your young life traveling
+to exotic places.
+
+Focus Connection
+----------------
+Pick one other PC. They have a knack for being able to recognize where your
+plans or schemes have a weak spot.
+
+Notes
+-----
+
+Possible player intrusions based on your character type:
+Fortuitous Malfunction
+A trap or a dangerous device malfunctions before it can affect you.
+
+Serendipitous Landmark
+Just when it seems like the path is lost (or you are), a trail marker, a
+landmark, or simply the way the terrain or corridor bends, rises, or falls away
+suggests to you the best path forward, at least from this point.
+
+Weak Strain
+The poison or disease turns out not to be as debilitating or deadly as it first
+seemed, and inflicts only half the damage that it would have otherwise.
+
+Glib
++2 to your Intellect Pool.
+Granted from Slick
+
+Possible GM intrusion from your focus:
+You misplace your card deck. Someone accuses you of cheating. The loser of a
+wager challenges you to a showdown.

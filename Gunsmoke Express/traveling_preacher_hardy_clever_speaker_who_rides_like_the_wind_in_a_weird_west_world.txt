@@ -1,0 +1,248 @@
+Traveling Preacher is a Hardy Clever Speaker who Rides Like The Wind in a Weird
+West world
+--------------------------------------------------------------------------------
+
+Might:     ______ Pool: 13 Edge: 0 Defense: Trained
+Speed:     ______ Pool: 12 Edge: 0 Defense: Practiced
+Intellect: ______ Pool: 15 Edge: 1 Defense: Trained
+Initiative: Inability
+
+Effort: 1
+Armor: 0
+Experience Points: 0
+        Alt Experience Points: 0
+
+Recovery Roll: 1d6+1
+	Rested > 1 Action > 10 Minutes > 1 Hour > 10 Hours
+
+Damage Track:
+	Hale > Impaired > Debilitated
+
+
+Special Abilities
+-----------------
+
+Trick rider
+	You can make an attack with a light or medium ranged weapon and attempt
+	a riding task as a single action. Riding tasks could be as
+	straightforward as keeping up with a fleeing foe or as tricky as hanging
+	upside down beneath your galloping mount, standing upright on the saddle
+	of your galloping mount, and so on. Enabler.
+
+Rider
+	You are trained in riding any kind of creature that serves as a mount,
+	such as a noble warhorse. Enabler.
+
+Practiced with medium weapons
+	You can use light and medium weapons without penalty. If you wield a
+	heavy weapon, attacks with it are hindered. Enabler.
+
+Fast talk
+	Costs 1 Intellect point
+	When speaking with an intelligent creature who can understand you and
+	isn't hostile, you convince that creature to take one reasonable action
+	in the next round. A reasonable action must be agreed upon by the GM; it
+	should not put the creature or its allies in obvious danger or be wildly
+	out of character. Action.
+
+Demeanor of command
+	Costs 2 Intellect points
+	You project confidence, knowledge, and charisma to all who see you for
+	the next hour. Your demeanor is such that those who see you
+	automatically understand that you are someone important, accomplished,
+	and with authority. When you speak, strangers who are not already
+	attacking give you at least a round to have your say. If speaking to a
+	group that can understand you, you can attempt to have them produce
+	their leader or ask that they take you to their leader. You gain a free
+	level of Effort that can be applied to one persuasion task you attempt
+	during this period. Action to initiate.
+
+Erase memories
+	Costs 3 Intellect points
+	You reach into the mind of a creature within immediate range and make an
+	Intellect roll. On a success, you erase up to the last five minutes of
+	its memory. Action.
+
+Almost unstoppable
+	While you are impaired on the damage track, you function as if you were
+	hale. While you are debilitated, you function as if you were impaired.
+	In other words, you don't suffer the effects of being impaired until you
+	become debilitated, and you never suffer the effects of being
+	debilitated. You still die if all your stat Pools are 0.
+
+Fast healer
+	You halve the time it takes to make a recovery roll (minimum one
+	action).
+
+Ponderous
+	When you apply Effort when making a Speed roll, you must spend 1 extra
+	point from your Speed Pool.
+
+
+Skills
+------
+
+Defense rolls to resist mental effects (Trained)
+	You're trained in defense rolls to resist mental effects.
+
+Identifying or assessing danger, lies, quality, importance, function, or power (Trained)
+	You're trained in all tasks involving identifying or assessing danger,
+	lies, quality, importance, function, or power.
+
+Lies or trickery (Trained)
+	You're trained in all interactions involving lies or trickery.
+
+Might defense actions (Trained)
+	You are trained in Might defense actions.
+
+Light weapons (Practiced)
+
+Medium weapons (Practiced)
+
+Heavy weapons (Inability)
+
+Initiative (Inability)
+	Your big, strong body is slow to react. Any task involving initiative is
+	hindered.
+
+Lore, knowledge, or understanding (Inability)
+	You were never good at studying or retaining trivial knowledge. Any task
+	involving lore, knowledge, or understanding is hindered.
+
+
+Attacks
+-------
+
+Fast Punch
+	A light speed attack doing 2 damage.
+	A lightning left jab.
+
+Light Weapon
+	A light speed attack doing 2 damage.
+	A light weapon of your choice. Granted from Starting Equipment.
+
+Cyphers
+-------
+Limit: 2
+
+Nullification Ray (Level 5, Manifest)
+	The user can immediately end one ongoing effect within long range that
+	is produced by an artifact, cypher, or special ability.
+
+Secret (Level 4, Subtle)
+	The user can ask the GM one question and get a general answer. The GM
+	assigns a level to the question, so the more obscure the answer, the
+	more difficult the task. Generally, knowledge that a PC could find by
+	looking somewhere other than their current location is level 1, and
+	obscure knowledge of the past is level 7. Gaining knowledge of the
+	future is level 10, and such knowledge is always open to interpretation.
+	The cypher cannot provide an answer to a question above its level.
+
+
+Equipment
+---------
+Money: 0
+
+- You see through the schemes of others and occasionally convince them to
+believe you-even when, perhaps, they should not. Thanks to your clever
+behavior, you have an additional expensive item. Granted from Clever.
+- A mount (Level 3; moves a long distance each round) plus riding gear
+including saddle, bridle, and stirrups. Granted from Rides Like The Wind.
+- Appropriate clothing and a light weapon of your choice, plus two expensive
+items, two moderately priced items, and up to four inexpensive items. Granted
+from Starting Equipment.
+
+Advancements
+------------
+Tier: 1
+
+[ ] Increase Capabilities
+[ ] Move Toward Perfections
+[ ] Extra Effort
+[ ] Skill Training
+[ ] Other
+
+
+Background
+----------
+Speaker
+You're good with words and good with people. You talk your way past challenges
+and out of jams, and you get people to do what you want. Speakers are smart and
+charismatic. They like people and, more important, they understand them. This
+helps speakers get others to do what needs to be done.
+
+Hardy
+Your body was built to take abuse. Whether you're pounding down stiff drinks
+while holding up a bar in your favorite watering hole or trading blows with a
+thug in a back alley, you keep going, shrugging off hurts and injuries that
+might slow or incapacitate a lesser person. Neither hunger nor thirst, cut flesh
+nor broken bone can stop you. You just press on through the pain and continue.
+
+As fit and healthy as you are, the signs of wear show in the myriad scars
+crisscrossing your body, your thrice-broken nose, your cauliflower ears, and any
+number of other disfigurements you wear with pride.
+
+Clever
+You're quick-witted, thinking well on your feet. You understand people, so you
+can fool them but are rarely fooled. Because you easily see things for what they
+are, you get the lay of the land swiftly, size up threats and allies, and assess
+situations with accuracy. Perhaps you're physically attractive, or maybe you use
+your wit to overcome any physical or mental imperfections.
+
+Rides Like The Wind
+Few things feel more empowering than when you jump into the saddle and ride!
+Maybe you have a special mount called Thunder, Caballo, Dusty, or a name you
+don't share with others. Or perhaps any mount will serve, because you're just
+that skilled in the saddle. Whatever the case, when you and your mount are
+moving, other folks say they have a hard time figuring where one of you stops
+and the other begins—you act as a single creature that almost nothing can stop.
+
+Choose how you became involved in the adventure:
+• The PCs recruited you after learning about your reputation as a survivor.
+• You joined the PCs because you want or need the money.
+• The PCs offered you a challenge equal to your physical power.
+• You believe the only way the PCs will succeed is if you are along to protect
+them.
+
+Background Connection
+---------------------
+You have traveled extensively, and during that time you accumulated quite a
+collection of strange souvenirs.
+
+Focus Connection
+----------------
+Pick one other PC. Seeing you use your focus abilities seems to trigger an
+unpleasant memory in that character. That memory is up to the other PC, although
+they may not be able to consciously recall it.
+
+Notes
+-----
+
+Possible player intrusions based on your character type:
+Friendly NPC
+An NPC you don't know, someone you don't know that well, or someone you know but
+who hasn't been particularly friendly in the past chooses to help you, though
+doesn't necessarily explain why. Maybe they'll ask you for a favor in return
+afterward, depending on how much trouble they go to.
+
+Perfect Suggestion
+A follower or other already-friendly NPC suggests a course of action with regard
+to an urgent question, problem, or obstacle you're facing.
+
+Unexpected Gift
+An NPC hands you a physical gift you were not expecting, one that helps put the
+situation at ease if things seem strained, or provides you with a new insight
+for understanding the context of the situation if there's something you're
+failing to understand or grasp.
+
+Mighty
++4 to your Might Pool.
+Granted from Hardy
+
+Smart
++2 to your Intellect Pool.
+Granted from Clever
+
+Possible GM intrusion from your focus:
+Mount develops a limp. The bridge on the road ahead is out. Mount throws a shoe.
+Someone claims the mount is stolen.

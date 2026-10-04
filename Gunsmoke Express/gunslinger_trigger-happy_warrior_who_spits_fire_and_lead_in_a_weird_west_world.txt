@@ -1,0 +1,216 @@
+Gunslinger is a Trigger-Happy Warrior who Spits Fire And Lead in a Weird West
+world
+--------------------------------------------------------------------------------
+
+Might:     ______ Pool: 12 Edge: 1 Defense: Inability
+Speed:     ______ Pool: 14 Edge: 1 Defense: Practiced
+Intellect: ______ Pool: 10 Edge: 0 Defense: Practiced
+Initiative: Practiced
+
+Effort: 1
+Armor: 0
+Experience Points: 0
+        Alt Experience Points: 0
+
+Recovery Roll: 1d6+1
+	Rested > 1 Action > 10 Minutes > 1 Hour > 10 Hours
+
+Damage Track:
+	Hale > Impaired > Debilitated
+
+
+Special Abilities
+-----------------
+
+Combat prowess
+	You add +1 damage to one type of weapon attack of your choice: melee
+	weapon attacks or ranged weapon attacks. Enabler.
+
+Improved edge
+	Choose one of your Edge stats that is 0. It increases to 1. Enabler.
+
+No need for weapons
+	When you make an unarmed attack (such as a punch or kick), it counts as
+	a medium weapon instead of a light weapon. Enabler.
+
+Practiced with guns
+	You are practiced with guns and suffer no penalty when using one.
+	Enabler.
+
+Overwatch
+	Costs 1 Intellect point
+	You use a ranged weapon to target a limited area (such as a doorway, a
+	hallway, or the eastern side of the clearing) and make an attack against
+	the next viable target to enter that area. This works like a wait
+	action, but you also negate any benefit the target would have from
+	cover, position, surprise, range, illumination, or visibility. Further,
+	you inflict 1 additional point of damage with the attack. You can remain
+	on overwatch as long as you wish, within reason. Action.
+
+Smoldering gun
+	Costs 1 Speed point
+	Your gun blazes with flame for ten minutes, glowing red and discharging
+	a  tendril of smoke from the barrel. The flames don't burn you, but you
+	inflict 1 additional point of damage with the gun while it burns. While
+	the gun burns, it automatically flares when anyone tries to touch you or
+	strike you with a melee attack, dealing 2 points of damage to them.
+	Flames from another source can still hurt you. While your gun smolders,
+	you gain +1 Armor against damage from fire from another source.
+	Alternate Energy: If you'd prefer another element or energy source, such
+	as ice or necrotic energy, work with your GM to adjust this and related
+	abilities.
+
+
+Skills
+------
+
+Initiative tasks (Trained)
+	You're trained in initiative tasks.
+
+Speed defense (Trained)
+	You're trained in Speed defense.
+
+Heavy weapons (Practiced)
+
+Light weapons (Practiced)
+
+Medium weapons (Practiced)
+
+You may be fleet, but your might defense rolls (Inability)
+	You may be fleet, but your Might defense rolls are hindered.
+
+
+Attacks
+-------
+
+Light Weapon
+	A light speed attack doing 2 damage.
+	A light weapon of your choice. Granted from Trigger Happy.
+
+Heavy Weapon
+	A heavy speed attack doing 6 damage.
+	A six-shooter (medium or heavy weapon) and 20 rounds of ammunition.
+	Granted from Spits Fire And Lead
+
+Punch
+	A light might attack doing 2 damage.
+	A right jab.
+
+Cyphers
+-------
+Limit: 2
+
+Effect Resistance (Level 6, Subtle)
+	Provides a chance for additional resistance to directly damaging effects
+	of all kinds, such as fire, lightning, and the like, for one day. (It
+	does not provide resistance to blunt force, slashing, or piercing
+	attacks.) If the level of the effect is of the cypher level or lower,
+	the user gains an additional defense roll to avoid it. On a successful
+	defense roll, treat the attack as if the user had succeeded on their
+	regular defense roll. (If the user is an NPC, a PC attacking them with
+	this kind of effect must succeed on two attack rolls to harm them.)
+
+Metal Death (Level 7, Manifest)
+	Produces a stream of foam that covers an area about 3 feet by 3 feet (1
+	m by 1 m), transforming any metal that it touches into a substance as
+	brittle as thin glass. The foam affects metal to a depth of about 6
+	inches (15 cm).
+
+
+Equipment
+---------
+Money: 0
+
+- You have a light or medium pistol (your choice). Granted from Trigger Happy.
+- A six-shooter (medium or heavy weapon) and 20 rounds of ammunition. Granted
+from Spits Fire And Lead.
+- Appropriate clothing and two weapons of your choice, plus one expensive
+item, two moderately priced items, and up to four inexpensive items. Granted
+from Starting Equipment.
+
+Advancements
+------------
+Tier: 1
+
+[ ] Increase Capabilities
+[ ] Move Toward Perfections
+[ ] Extra Effort
+[ ] Skill Training
+[ ] Other
+
+
+Background
+----------
+Warrior
+You're a good ally to have in a fight. You know how to use weapons and defend
+yourself. Depending on the genre and setting in question, this might mean
+wielding a sword and shield in the gladiatorial arena, an AK-47 and a bandolier
+of grenades in a savage firefight, or a blaster rifle and powered armor when
+exploring an alien planet. Warriors are physical, action-oriented people.
+They're more likely to overcome a challenge using force than by other means, and
+they often take the most straightforward path toward their goals.
+
+Trigger Happy
+You're not just fast, you're lightning fast. Quick-thinking and nimble, you're
+swift to act in critical situations—chiefly, when you're in a showdown with
+another gunslinger. Some say you're a little too fast on the draw. But any time
+folks call you “trigger-happy” as if it's a put-down, you just smile, because
+they're burnishing your reputation. Your rapid reaction time comes in handy in
+all sorts of situations. 'Course, nothing is ever as important as putting a
+bullet in an opponent before they do the same to you.
+
+Spits Fire And Lead
+You once crossed paths with a fiery demon, learned a bit of blazecraft from an
+alchemist, or maybe just always had a special talent for starting fires. That
+and your love of letting your six-shooters bark combine to make you the feared
+gunfighter that you are today. You might have developed a reputation already as
+you move between plains and badlands, using your uncanny skills to avenge,
+promote justice, or just enrich yourself. Whatever the case, it's how you'll
+acquit yourself when, inevitably, you draw your burning iron.
+
+Choose how you became involved in the adventure:
+• Another PC was about to be gunned down and you saved them with a quick draw of
+your own.
+• One of the other PCs recruited you for your unique talents.
+• You hurt or killed someone important and had to get out of town, so you went
+with the PCs
+• You showed up when and where you did on a dare—because, hey, you don't back
+down from dares.
+
+Background Connection
+---------------------
+You and a friend both smoke the same kind of rare, expensive tobacco. The two of
+you get together weekly to chat and smoke.
+
+Focus Connection
+----------------
+Pick one other PC. That character comes from the same place you do, and you knew
+each other as children.
+
+Notes
+-----
+
+Possible player intrusions based on your character type:
+Perfect Setup
+You're fighting at least three foes and each one is standing in exactly the
+right spot for you to use a move you trained in long ago, allowing you to attack
+all three as a single action. Make a separate attack roll for each foe. You
+remain limited by the amount of Effort you can apply on one action.
+
+Old Friend
+A comrade in arms from your past shows up unexpectedly and provides aid in
+whatever you're doing. They are on a mission of their own and can't stay longer
+than it takes to help out, chat for a while after, and perhaps share a quick
+meal.
+
+Weapon Break
+Your foe's weapon has a weak spot. In the course of the combat, it quickly
+becomes damaged and moves two steps down the object damage track.
+
+Breakneck
++2 to your Speed Pool.
+Granted from Trigger Happy
+
+Possible GM intrusion from your focus:
+Rains douse the flames. The community requires weapons be peace-bonded or
+confiscated. An ally is shot instead.

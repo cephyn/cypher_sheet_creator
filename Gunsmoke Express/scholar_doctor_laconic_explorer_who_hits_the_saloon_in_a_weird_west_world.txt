@@ -1,0 +1,194 @@
+Scholar/doctor is a Laconic Explorer who Hits The Saloon in a Weird West world
+------------------------------------------------------------------------------
+
+Might:     ______ Pool: 12 Edge: 1 Defense: Practiced
+Speed:     ______ Pool: 12 Edge: 0 Defense: Trained
+Intellect: ______ Pool: 12 Edge: 0 Defense: Practiced
+Initiative: Practiced
+
+Effort: 1
+Armor: 0
+Experience Points: 0
+        Alt Experience Points: 0
+
+Recovery Roll: 1d6+1
+	Rested > 1 Action > 10 Minutes > 1 Hour > 10 Hours
+
+Damage Track:
+	Hale > Impaired > Debilitated
+
+
+Special Abilities
+-----------------
+
+Endurance
+	Any duration dealing with physical actions is either doubled or halved,
+	whichever is better for you. For example, if the typical person can hold
+	their breath for thirty seconds, you can hold it for one minute. If the
+	typical person can march for four hours without stopping, you can do so
+	for eight hours. In terms of harmful effects, if a poison paralyzes its
+	victims for one minute, you are paralyzed for thirty seconds. The
+	minimum duration is always one round. Enabler.
+
+Enthusiastic listener
+	You pick up stuff listening to folks gab in the bar. You are trained in
+	one area of knowledge of your choice. Enabler.
+
+Physical skills
+	You are trained in two skills in which you are not already trained.
+	Choose two of the following: balancing, climbing, jumping, running, or
+	swimming. You can select this ability multiple times. Each time you
+	select it, you must choose two different skills. Enabler.
+
+Trained without armor
+	You are trained in Speed defense tasks when not wearing armor. Enabler.
+
+Jovial presence
+	Costs 2 Intellect points
+	You observe or study a creature, object, or location for at least one
+	round. The next time you interact with it (possibly in the following
+	round), a related task (such as persuading the creature, attacking it,
+	or defending from its attack) is eased. If you're in a saloon, the task
+	is eased by two steps. Action.
+
+Muscles of iron
+	Costs 2 Might points
+	For the next ten minutes, all Might-based actions other than attack
+	rolls that you attempt are eased. If you already have this ability from
+	another source, the effect of this ability lasts for one hour instead of
+	ten minutes. Enabler.
+
+
+Skills
+------
+
+Perception tasks (Trained)
+	You're not easily distracted. You're trained in perception tasks.
+
+Positive interaction tasks (Trained)
+	You've got a dry wit. You're trained in positive interaction tasks.
+
+Light weapons (Practiced)
+
+Medium weapons (Practiced)
+
+Heavy weapons (Inability)
+
+
+Attacks
+-------
+
+Medium Weapon
+	A medium might attack doing 4 damage.
+	A medium weapon of your choice. Granted from Starting Equipment.
+
+Punch
+	A light might attack doing 2 damage.
+	A right jab.
+
+Cyphers
+-------
+Limit: 2
+
+Repel (Level 6, Subtle)
+	One NPC within immediate range who is of a level lower than the cypher
+	decides to leave, using their next five rounds to move away quickly.
+
+Speed Boost (Level 4, Subtle)
+	Adds 1 to the user's Speed Edge for one hour (adds 2 if the cypher is
+	level 5 or higher).
+
+
+Equipment
+---------
+Money: 0
+
+- You carry a sturdy, leak-proof metallic whiskey flask. Granted from Hits The
+Saloon.
+- Appropriate clothing and a weapon of your choice, plus two expensive items,
+two moderately priced items, and up to four inexpensive items. Granted from
+Starting Equipment.
+
+Advancements
+------------
+Tier: 1
+
+[ ] Increase Capabilities
+[ ] Move Toward Perfections
+[ ] Extra Effort
+[ ] Skill Training
+[ ] Other
+
+
+Background
+----------
+Explorer
+You are a person of action and physical ability, fearlessly facing the unknown.
+You travel to strange, exotic, and dangerous places, and discover new things.
+This means you're physical but also probably knowledgeable. Although Explorers
+can be academics or well studied, they are first and foremost interested in
+action. They face grave dangers and terrible obstacles as a routine part of
+life.
+
+Laconic
+You're a soul of few words—or no words at all, when a shrug or nod will do. Now
+there's some who'll flap their jaws about everything that comes into their head.
+Sometimes they get under your skin. But you don't upbraid them; nope—you just
+frown. You're direct and to the point, avoiding elaboration. You're comfortable
+with pauses, and when you do speak, your words carry extra weight. All that
+said—and that's a hell of lot more than you would say—you don't mind other
+folks. Just their prattle.
+
+Hits The Saloon
+The saloon is an old friend, whether or not you visit the same one twice.
+Whatever the name on the sign out front, the pungent smell of whiskey, cigars,
+and sawdust lift your spirits like nothing else. ‘Cept for actual spirits, of
+course. When that first shot hits your throat and sets a warm blaze in your
+belly, you can't keep a smile from your lips. This here's your home away from
+home, and inside are your friends, both old and those soon to be made. Though
+not everyone's happy to see you—troublemakers soon learn that in a scrap, you
+only hit harder with each shot of whiskey you pour down your throat.
+
+Choose how you became involved in the adventure:
+• When you didn't answer, everyone assumed you'd agreed to the job, and so here
+you are.
+• You lost your poker stake and now you need the money.
+• Of all the folks you've known, the PCs are the least annoying and most
+accepting of your stillness.
+• You were wrongfully fingered for a crime, and the PCs believed your side of
+the story.
+
+Background Connection
+---------------------
+You were a star high school athlete. You're still in great shape, but those were
+the glory days, man.
+
+Focus Connection
+----------------
+Pick one other PC. They are deathly afraid of heights. You would like to teach
+them how to be more comfortable with their feet off the ground. They must decide
+whether or not to take you up on your offer.
+
+Notes
+-----
+
+Possible player intrusions based on your character type:
+Fortuitous Malfunction
+A trap or a dangerous device malfunctions before it can affect you.
+
+Serendipitous Landmark
+Just when it seems like the path is lost (or you are), a trail marker, a
+landmark, or simply the way the terrain or corridor bends, rises, or falls away
+suggests to you the best path forward, at least from this point.
+
+Weak Strain
+The poison or disease turns out not to be as debilitating or deadly as it first
+seemed, and inflicts only half the damage that it would have otherwise.
+
+Deep Waters
++2 to your Intellect Pool.
+Granted from Laconic
+
+Possible GM intrusion from your focus:
+Saloon runs out of whiskey. Barfight breaks out. Someone looking to settle a
+score calls you out.

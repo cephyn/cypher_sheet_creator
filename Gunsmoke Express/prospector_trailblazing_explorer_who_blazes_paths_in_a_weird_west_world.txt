@@ -1,0 +1,201 @@
+Prospector is a Trailblazing Explorer who Blazes Paths in a Weird West world
+----------------------------------------------------------------------------
+
+Might:     ______ Pool: 12 Edge: 1 Defense: Practiced
+Speed:     ______ Pool: 14 Edge: 0 Defense: Practiced
+Intellect: ______ Pool: 10 Edge: 0 Defense: Practiced
+Initiative: Practiced
+
+Effort: 1
+Armor: 0
+Experience Points: 0
+        Alt Experience Points: 0
+
+Recovery Roll: 1d6+1
+	Rested > 1 Action > 10 Minutes > 1 Hour > 10 Hours
+
+Damage Track:
+	Hale > Impaired > Debilitated
+
+
+Special Abilities
+-----------------
+
+Pathfinder skills
+	You are trained in your choice of two of the following skills: blazing,
+	navigation, perception, initiative, sensing danger, or tracking. You can
+	choose this ability multiple times, but you must select different skills
+	each time. Enabler.
+
+Knowledge skills
+	You are trained in two skills in which you are not already trained.
+	Choose two areas of knowledge such as history, geography, archeology,
+	and so on. You can select this ability multiple times. Each time you
+	select it, you must choose two different skills. Enabler.
+
+Practiced with all weapons
+	You become practiced with light, medium, and heavy weapons and suffer no
+	penalty when using any kind of weapon. Enabler.
+
+Surging confidence
+	Costs 1 Might point
+	When you use an action to make your first recovery roll of the day, you
+	immediately gain another action. Enabler.
+
+Muscles of iron
+	Costs 2 Might points
+	For the next ten minutes, all Might-based actions other than attack
+	rolls that you attempt are eased. If you already have this ability from
+	another source, the effect of this ability lasts for one hour instead of
+	ten minutes. Enabler.
+
+
+Skills
+------
+
+Identifying creatures and plants, including cursed beasts and strange folk (Trained)
+	You're trained in identifying creatures and plants, including cursed
+	beasts and strange folk.
+
+Perception tasks (Trained)
+	You're trained in perception tasks.
+
+Wilderness navigation tasks, including finding your way through unknown
+locations (Trained)
+	You're trained in wilderness navigation tasks, including finding your
+	way through unknown locations.
+
+Heavy weapons (Practiced)
+
+Light weapons (Practiced)
+
+Medium weapons (Practiced)
+
+Tasks requiring sustained attention of one or more minutes (Inability)
+	You're easily bored. Tasks requiring sustained attention of one or more
+	minutes are hindered.
+
+
+Attacks
+-------
+
+Fast Punch
+	A light speed attack doing 2 damage.
+	A lightning left jab.
+
+Light Weapon
+	A light speed attack doing 2 damage.
+	A light weapon of your choice. Granted from Blazes Paths.
+
+Medium Weapon
+	A medium might attack doing 4 damage.
+	A medium weapon of your choice. Granted from Starting Equipment.
+
+Cyphers
+-------
+Limit: 2
+
+Analeptic (Level 3, Subtle)
+	Restores a number of points equal to the cypher's level to the user's
+	Speed Pool.
+
+Detonation (Flash) (Level 8, Manifest)
+	Projects a small physical explosive up to a long distance away that
+	bursts in an immediate radius, blinding all within it for one minute
+	(ten minutes if the cypher is level 4 or higher).
+
+
+Equipment
+---------
+Money: 0
+
+- You have a hand compass. Granted from Trailblazing.
+- You have hatchet, blue dye, and a brush—all equipment you use to blaze your
+trails in the wilderness. Granted from Blazes Paths.
+- Appropriate clothing and a weapon of your choice, plus two expensive items,
+two moderately priced items, and up to four inexpensive items. Granted from
+Starting Equipment.
+
+Advancements
+------------
+Tier: 1
+
+[ ] Increase Capabilities
+[ ] Move Toward Perfections
+[ ] Extra Effort
+[ ] Skill Training
+[ ] Other
+
+
+Background
+----------
+Explorer
+You are a person of action and physical ability, fearlessly facing the unknown.
+You travel to strange, exotic, and dangerous places, and discover new things.
+This means you're physical but also probably knowledgeable. Although Explorers
+can be academics or well studied, they are first and foremost interested in
+action. They face grave dangers and terrible obstacles as a routine part of
+life.
+
+Trailblazing
+You ain't afraid to explore badlands, high plains, or weirder locales. That's
+down to your pioneering spirit. Others like to stick close to what's known, but
+you like to ride out to see places others can't even imagine. Fear of the
+unknown is something you just don't understand; it's the known that makes you
+afraid. Spending too much time in one place makes you itchy and irritable. You
+live for the next time you're blazing a fresh trail, scouting a new territory,
+and coming around another bend just to see what's up ahead.
+
+Blazes Paths
+You read the land. You know every twisted arroyo, spiny cactus, and change in
+the weather. And what you don't know, you soon learn by sniffing the wind,
+tasting the dirt, and squinting across the wilderness landscapes. As you go, you
+mark the way for others to follow, notching trees or scribing stones with your
+personal symbol. As you become more and more accomplished, the network of trails
+you've blazed enhances not only your reputation as a pathfinder, but also your
+personal spiritual strength, allowing you to see what's happening along them, to
+flash along the miles you blazed in mere moments, and even return to the first
+time you ever set foot on a trail.
+
+Choose how you became involved in the adventure:
+• You were hired by the PCs to guide them to a strange location.
+• You have reason to believe that journeying with the other PCs will lead you to
+many more places unknown to you.
+• The one time you got in trouble out on your own, the PCs happened by and saved
+you. 
+• You saw the PCs from afar, figured something interesting was happening, and
+wanted to be part of it.
+
+Background Connection
+---------------------
+You received assistance from a secretive organization, which paid for your
+schooling. Now they seem to want a lot more from you.
+
+Focus Connection
+----------------
+Pick one other PC. They commissioned you to do a job for them. You've already
+been paid but haven't yet completed the job.
+
+Notes
+-----
+
+Possible player intrusions based on your character type:
+Fortuitous Malfunction
+A trap or a dangerous device malfunctions before it can affect you.
+
+Serendipitous Landmark
+Just when it seems like the path is lost (or you are), a trail marker, a
+landmark, or simply the way the terrain or corridor bends, rises, or falls away
+suggests to you the best path forward, at least from this point.
+
+Weak Strain
+The poison or disease turns out not to be as debilitating or deadly as it first
+seemed, and inflicts only half the damage that it would have otherwise.
+
+Hearty
++2 to your Might Pool.
+Granted from Trailblazing
+
+Possible GM intrusion from your focus:
+Elements or other individuals sometimes destroy blaze markers. Ambushes
+sometimes are set along marked trails.

@@ -1,0 +1,247 @@
+Alchemist is a Forgeborn Adept who Conducts Weird Science in a Weird West world
+-------------------------------------------------------------------------------
+
+Might:     ______ Pool: 17 Edge: 0 Defense: Practiced
+Speed:     ______ Pool: 11 Edge: 0 Defense: Inability
+Intellect: ______ Pool: 13 Edge: 1 Defense: Practiced
+Initiative: Practiced
+
+Effort: 1
+Armor: 0
+Experience Points: 0
+        Alt Experience Points: 0
+
+Recovery Roll: 1d6+1
+	Rested > 1 Action > 10 Minutes > 1 Hour > 10 Hours
+
+Damage Track:
+	Hale > Impaired > Debilitated
+
+
+Special Abilities
+-----------------
+
+Enhanced might
+	You gain 3 points to your Might Pool. Enabler.
+
+Knowledge skills
+	You are trained in two skills in which you are not already trained.
+	Choose two areas of knowledge such as history, geography, archeology,
+	and so on. You can select this ability multiple times. Each time you
+	select it, you must choose two different skills. Enabler.
+
+Hedge magic
+	Costs 1 Intellect point
+	You can perform small tricks: temporarily change the color or basic
+	appearance of a small object, cause small objects to float through the
+	air, clean a small area, mend a broken object, prepare (but not create)
+	food, and so on. You can't use Hedge Magic to harm another creature or
+	object. Action.
+
+Shatter
+	Costs 2+ Intellect points
+	You interrupt the fundamental force holding normal matter together for a
+	moment, causing the detonation of an object you choose within long
+	range. The object must be a small, mundane item composed of homogeneous
+	matter (such as a clay cup, an iron ingot, a stone, and so on). The
+	object explodes in an immediate radius, dealing 1 point of damage to all
+	creatures and objects in the area. If you apply Effort to increase the
+	damage, you deal 2 additional points of damage per level of Effort
+	(instead of 3 points); targets in the area take 1 point of damage even
+	if you fail the attack roll. Action.
+
+Erase memories
+	Costs 3 Intellect points
+	You reach into the mind of a creature within immediate range and make an
+	Intellect roll. On a success, you erase up to the last five minutes of
+	its memory. Action.
+
+Lab analysis
+	Costs 3 Intellect points
+	You analyze the scene of a crime, the site of a mysterious incident, or
+	a series of unexplained phenomena, and maybe learn a surprising amount
+	of information about the perpetrators, the participants, or the force(s)
+	responsible. To do so, you must collect samples from the scene. Samples
+	are paint or wood scrapings, dirt, photographs of the area, hair, an
+	entire corpse, and so on. With samples in hand, you can discover up to
+	three pertinent pieces of information about the scene, possibly clearing
+	up a lesser mystery and pointing the way to solving a greater one. The
+	GM will decide what you learn and what level of difficulty is needed to
+	learn it. (For comparison, discovering that a victim was killed not by a
+	fall, as seems immediately obvious, but rather by electrocution, is a
+	difficulty 3 task for you.) The task is eased if you take the time to
+	transport the samples to a permanent lab (if you have access to one), as
+	opposed to conducting the analysis with your field science kit. Action
+	to initiate, 2d20 minutes to complete.
+
+Fixable
+	Even if you are killed, so long as all of your parts are collected, a
+	willing alchemist who spends several days repairing you can bring you
+	back with a successful difficulty 5 Intellect-based roll. However, the
+	GM may decide you have some lasting damage, such as 2 fewer Pool points.
+
+Resistant
+	You gain two assets to defense rolls to resist effects that would daze
+	or stun you, and you're immune to poison and disease.
+
+
+Skills
+------
+
+Interacting with, identifying, tracking, or repairing other forgeborn (Trained)
+	You know your own kind. You are trained in tasks related to interacting
+	with, identifying, tracking, or repairing other forgeborn.
+
+Light weapons (Practiced)
+
+Heavy weapons (Inability)
+
+Medium weapons (Inability)
+
+Speed defense tasks (Inability)
+	You're just not as quick as a living creature. Your Speed defense tasks
+	are hindered.
+
+
+Attacks
+-------
+
+Fast Punch
+	A light speed attack doing 2 damage.
+	A lightning left jab.
+
+Cyphers
+-------
+Limit: 3
+
+Metal Death (Level 5, Manifest)
+	Produces a stream of foam that covers an area about 3 feet by 3 feet (1
+	m by 1 m), transforming any metal that it touches into a substance as
+	brittle as thin glass. The foam affects metal to a depth of about 6
+	inches (15 cm).
+
+Strength Boost (Level 5, Subtle)
+	Adds 1 to Might Edge for one hour (or 2 if the cypher is level 5 or
+	higher).
+
+Unraveling Round (Level 3, Manifest)
+	When this round is fired from a gun, additional attacks made from the
+	gun gain the same benefit for the next minute. If an object no larger
+	than a 10-foot (3 m) cube is targeted, the object descends two steps on
+	the Object Damage Track if the object's level is equal to or less than
+	this cypher's. (The object is immediately destroyed if is less than half
+	the cypher's level.)
+	If a creature is targeted, successful attacks made against the creature
+	with unraveling rounds ignore its Armor.
+	In the form of a gray and corroded-looking bullet; leaves an ashy streak
+	in the air when fired..
+
+
+Equipment
+---------
+Money: 0
+
+- Appropriate clothing, plus two expensive items, two moderately priced items,
+and up to four inexpensive items of your choice. Granted from Starting
+Equipment.
+
+Advancements
+------------
+Tier: 1
+
+[ ] Increase Capabilities
+[ ] Move Toward Perfections
+[ ] Extra Effort
+[ ] Skill Training
+[ ] Other
+
+
+Background
+----------
+Adept
+You master powers or abilities outside the experience, understanding, and
+sometimes belief of others. They might be magic, psychic powers, mutant
+abilities, or just a wide variety of intricate devices, depending on the
+setting. Adepts are usually thoughtful, intelligent types. They often think
+carefully before acting and rely heavily on their supernatural abilities.
+(“Magic” here is a term used very loosely. It's a catch-all for the kinds of
+wondrous, possibly supernatural things that your character can do that others
+cannot. It might actually be an expression of technological devices, channeling
+spirits, mutations, psionics, nanotechnology, or any number of other sources.)
+
+Forgeborn
+Forgeborn—also called golems—are animate figures of metal, reanimated flesh, or
+other normally inert materials. Forgeborns are constructed for a specific
+purpose; their primary task is often to guard the alchemist that made them. As
+such, they usually ain't playing with a full deck when it comes to brains.
+You're different—somehow, you got a fully developed sense of self, and either
+never had or lost your compulsion to serve your maker. Maybe your alchemist
+creator emancipated you once they understood your animated form contained a
+fully realized mind, or maybe you ran away when the chance offered itself.
+Either way, you're on your own now, choosing your own goals and jobs.
+
+Most folks who see you don't immediately realize you're not on the short leash
+of someone nearby. Maybe that's fine by you, since that keeps them from
+interfering in your business or asking too many pesky questions. Other times,
+you can't help it, and proudly proclaim your independent status to anyone and
+everyone.
+
+Work with your GM to determine what materials you're made from and what you look
+like. But even if you're covered in metal, the nature of your particular
+construction is such that a bullet or blow is nearly as damaging to your
+workings as to normal flesh. On the other hand, healing magic is magic, and if
+any is to be had, it works as well on you as anyone else.
+
+Conducts Weird Science
+Your preternatural insight and ability make you a scientist capable of amazing
+feats.
+
+Choose how you became involved in the adventure:
+• Though it's not something they necessarily meant to do, the other PCs' actions
+gave you your independence, and then asked you along.
+• You were looking for a job, same as any other independent being, and applied
+to a job posting.
+• You're on the run from your creator, and the PCs' presence allows you to blend
+in.
+• You were lost. The PCs found you and invited you to join their group.
+
+Background Connection
+---------------------
+You worked the gardens in the palace of an influential noble or person of
+wealth. They wouldn't remember you, but you made friends with their young
+daughter.
+
+Focus Connection
+----------------
+Pick one other PC. You inadvertently caused an accident that put them into a
+sleep so deep they didn't wake for three days. Whether they forgive you or not
+is up to them.
+
+Notes
+-----
+
+Possible player intrusions based on your character type:
+Advantageous Malfunction
+A device being used against you malfunctions. It might harm the user or one of
+their allies for a round, or activate a dramatic and distracting side effect for
+a few rounds.
+
+Convenient Idea
+A flash of insight provides you with a clear answer or suggests a course of
+action with regard to an urgent question, problem, or obstacle you're facing.
+
+Inexplicably Unbroken
+An inactive, ruined, or presumed-destroyed device temporarily activates and
+performs a useful function relevant to the situation. This is enough to buy you
+some time for a better solution, alleviate a complication that was interfering
+with your abilities, or just get you one more use out of a depleted cypher or
+artifact.
+
+Durable
++4 to your Might Pool.
+Granted from Forgeborn
+
+Possible GM intrusion from your focus:
+Creations get out of control. Side effects cannot always be predicted. Weird
+science terrifies people and can draw the media. When a device created or
+modified by weird science is depleted, it detonates.
