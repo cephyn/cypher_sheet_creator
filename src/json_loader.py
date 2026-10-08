@@ -1,5 +1,6 @@
 """Load Cypher 2nd edition JSON exports into a normalised structure."""
 
+import html
 import json
 import re
 from dataclasses import dataclass, field
@@ -84,8 +85,9 @@ def _int(value: Any, default: int = 0) -> int:
 
 
 def _rich(value: Any) -> str:
-    text = re.sub(r"(?i)<br\s*/?>|</p>|</div>|</li>", "\n", _text(value))
-    return re.sub(r"<[^>]+>", "", text).strip()
+    text = re.sub(r"(?i)<br\s*/?>(?:\r?\n)?|</p>|</div>|</li>", "\n", _text(value))
+    text = re.sub(r"<[a-zA-Z/!][^>]*>", "", text)
+    return html.unescape(text).replace("\u00a0", " ").strip()
 
 
 def _label(d: Dict[str, Any], key: str) -> str:
@@ -141,7 +143,7 @@ def parse_character(d: Dict[str, Any]) -> CharacterData:
                 cost=_text(a.get("cost")),
                 pool=_text(a.get("pool")),
                 activation=_text(a.get("activation")),
-                text=_text(a.get("short_description")) or _text(a.get("description")),
+                text=_rich(a.get("short_description")) or _rich(a.get("description")),
             )
             for a in d.get("abilities") or []
         ],
@@ -151,7 +153,7 @@ def parse_character(d: Dict[str, Any]) -> CharacterData:
                 damage=_int(w.get("damage")),
                 distance=_text(w.get("distance")),
                 mod=_int(w.get("mod")),
-                description=_text(w.get("description")),
+                description=_rich(w.get("description")),
             )
             for w in d.get("weapons") or []
         ],
@@ -160,7 +162,7 @@ def parse_character(d: Dict[str, Any]) -> CharacterData:
                 name=_text(c.get("name")),
                 level=_int(c.get("level")),
                 kind=_text(c.get("kind")) or "Cypher",
-                text=_text(c.get("description")),
+                text=_rich(c.get("description")),
             )
             for c in d.get("cyphers") or []
         ],
@@ -173,5 +175,5 @@ def parse_character(d: Dict[str, Any]) -> CharacterData:
 
 
 def load_character(path: Path) -> CharacterData:
-    with open(path, "r", encoding="utf-8") as f:
+    with open(path, "r", encoding="utf-8-sig") as f:
         return parse_character(json.load(f))
