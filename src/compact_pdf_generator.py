@@ -8,9 +8,11 @@ from reportlab.lib.colors import HexColor, black
 from reportlab.lib.pagesizes import landscape, letter
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import inch
+from reportlab.lib.utils import simpleSplit
 from reportlab.pdfbase.pdfmetrics import stringWidth
 from reportlab.platypus import (
     BaseDocTemplate,
+    CondPageBreak,
     Flowable,
     Frame,
     KeepTogether,
@@ -32,6 +34,8 @@ GUTTER = 0.15 * inch
 BAND_H = 1.15 * inch
 BAND_GAP = 9
 COLS = 3
+LEFT_W = 3.0 * inch
+WOUND_W = 2.45 * inch
 # Largest size that keeps the sheet on one page wins; 6.5 is the legibility floor.
 FONT_SIZES = (9.5, 9, 8.5, 8, 7.5, 7, 6.5)
 
@@ -58,16 +62,25 @@ class WritingLines(Flowable):
             self.canv.line(0, y, self.width, y)
 
 
-def _fit(text: str, font: str, size: float, width: float) -> float:
-    while size > 6 and stringWidth(text, font, size) > width:
+def _fit(text: str, font: str, size: float, width: float, floor: float = 6) -> float:
+    while size > floor and stringWidth(text, font, size) > width:
         size -= 0.5
     return size
+
+
+def _ellipsize(text: str, font: str, size: float, width: float) -> str:
+    if stringWidth(text, font, size) <= width:
+        return text
+    while text and stringWidth(text + "...", font, size) > width:
+        text = text[:-1]
+    return text.rstrip() + "..."
 
 
 class CompactSheetPDF:
     def __init__(self, data: CharacterData, output_path: str):
         self.data = data
         self.output_path = output_path
+        self.font_size = FONT_SIZES[-1]
 
     def generate(self) -> None:
         size = FONT_SIZES[-1]
@@ -75,6 +88,7 @@ class CompactSheetPDF:
             if self._build(BytesIO(), candidate) == 1:
                 size = candidate
                 break
+        self.font_size = size
         self._build(self.output_path, size)
 
     # ---- document -------------------------------------------------------
@@ -132,7 +146,12 @@ class CompactSheetPDF:
                 ("BOTTOMPADDING", (0, 0), (-1, -1), 1),
             ]))
             story.append(Spacer(1, size * 0.5))
-            story.append(KeepTogether([header, Spacer(1, 2), items[0]]))
+            if isinstance(items[0], Paragraph):
+                # Header plus roughly two lines of body must fit; the first paragraph itself may split.
+                story.append(CondPageBreak(size + 6 + 2 * body.leading))
+                story.extend([header, Spacer(1, 2), items[0]])
+            else:
+                story.append(KeepTogether([header, Spacer(1, 2), items[0]]))
             story.extend(items[1:])
 
         def lines(n: int) -> list:
@@ -200,19 +219,28 @@ class CompactSheetPDF:
         top = PAGE_H - MARGIN
         bottom = top - BAND_H
         usable = PAGE_W - 2 * MARGIN
-        left_w, wound_w, gap, pool_gap = 3.0 * inch, 2.45 * inch, 0.15 * inch, 0.08 * inch
+        left_w, wound_w, gap, pool_gap = LEFT_W, WOUND_W, 0.15 * inch, 0.08 * inch
         pool_w = (usable - left_w - wound_w - 2 * gap - 2 * pool_gap) / 3
         c.saveState()
         c.setLineWidth(0.8)
 
         # Identity
-        size = _fit(d.name, "Helvetica-Bold", 16, left_w)
+        name_size = _fit(d.name, "Helvetica-Bold", 16, left_w, floor=9)
         c.setFillColor(black)
-        c.setFont("Helvetica-Bold", size)
-        c.drawString(MARGIN, top - 16, d.name)
-        size = _fit(d.identity, "Helvetica", 8.5, left_w)
-        c.setFont("Helvetica", size)
-        c.drawString(MARGIN, top - 29, d.identity)
+        c.setFont("Helvetica-Bold", name_size)
+        c.drawString(MARGIN, top - 16, _ellipsize(d.name, "Helvetica-Bold", name_size, left_w))
+        id_size = _fit(d.identity, "Helvetica", 8.5, left_w, floor=7)
+        c.setFont("Helvetica", id_size)
+        if stringWidth(d.identity, "Helvetica", id_size) <= left_w:
+            c.drawString(MARGIN, top - 29, d.identity)
+        else:
+            # Two tight lines fit between the name and the Tier row; anything longer is ellipsized.
+            rows = simpleSplit(d.identity, "Helvetica", id_size, left_w)
+            if len(rows) > 2:
+                rows = [rows[0], " ".join(rows[1:])]
+            rows[-1] = _ellipsize(rows[-1], "Helvetica", id_size, left_w)
+            for i, row in enumerate(rows):
+                c.drawString(MARGIN, top - 27.5 - i * (id_size + 0.5), row)
 
         # Tier / Effort / XP
         x, y = MARGIN, top - 56
@@ -221,12 +249,15 @@ class CompactSheetPDF:
             c.setFillColor(MAROON)
             c.drawString(x, y + 5, label)
             x += stringWidth(label, "Helvetica-Bold", 7) + 3
+            value_text = str(value)
+            value_size = _fit(value_text, "Helvetica-Bold", 11, 20)
+            box_w = max(24, stringWidth(value_text, "Helvetica-Bold", value_size) + 4)
             c.setStrokeColor(MAROON)
-            c.rect(x, y, 24, 17)
+            c.rect(x, y, box_w, 17)
             c.setFillColor(black)
-            c.setFont("Helvetica-Bold", 11)
-            c.drawCentredString(x + 12, y + 4.5, str(value))
-            x += 24 + 10
+            c.setFont("Helvetica-Bold", value_size)
+            c.drawCentredString(x + box_w / 2, y + 4.5 + (11 - value_size) / 4, value_text)
+            x += box_w + 10
 
         # Recovery
         x, y = MARGIN, top - 78
@@ -289,8 +320,11 @@ class CompactSheetPDF:
             c.drawString(wx, ry + 2, key.upper())
             c.setStrokeColor(MAROON)
             c.setLineWidth(0.8)
-            for n in range(d.wounds[key]):
-                c.rect(wx + 48 + n * 13, ry, 10, 10)
+            count = d.wounds[key]
+            pitch = min(13, (wound_w - 48) / count) if count else 13
+            box = min(10, pitch * 10 / 13)
+            for n in range(count):
+                c.rect(wx + 48 + n * pitch, ry, box, box)
 
         c.setStrokeColor(MAROON)
         c.setLineWidth(1)

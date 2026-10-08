@@ -4,25 +4,100 @@ from tempfile import TemporaryDirectory
 
 from pypdfium2 import PdfDocument
 
-from src.compact_pdf_generator import CompactSheetPDF
+import pypdfium2.raw as pdfium_raw
+
+from src.compact_pdf_generator import (
+    BAND_H, LEFT_W, MARGIN, PAGE_H, PAGE_W, WOUND_W, CompactSheetPDF,
+)
 from src.json_loader import load_character, parse_character
 
 EXAMPLES = Path(__file__).resolve().parents[1] / "json-examples"
+LONG_IDENTITY = {
+    "descriptor": "Intelligent", "second_descriptor": "Charming", "species": "Half-Elf",
+    "character_type": "Explorer", "focus": "Leads", "second_focus": "Solves Mysteries and Studies Ancient Lore",
+}
 
 
-def render(data, directory):
+def render(data, directory, with_generator=False):
     out = Path(directory) / "sheet.pdf"
-    CompactSheetPDF(data, str(out)).generate()
+    generator = CompactSheetPDF(data, str(out))
+    generator.generate()
     # Load from bytes so Windows can delete the temp file while the document is open.
-    return PdfDocument(out.read_bytes())
+    doc = PdfDocument(out.read_bytes())
+    return (doc, generator) if with_generator else doc
+
+
+def header_text_right_of_left_column(page):
+    left = MARGIN + LEFT_W
+    return page.get_textpage().get_text_bounded(left, PAGE_H - MARGIN - BAND_H, PAGE_W, PAGE_H)
+
+
+def header_paths(page):
+    return [o.get_pos() for o in page.get_objects(filter=[pdfium_raw.FPDF_PAGEOBJ_PATH])
+            if o.get_pos()[3] >= PAGE_H - MARGIN - BAND_H]
 
 
 class CompactSheetTests(unittest.TestCase):
     def test_examples_fit_one_page(self):
-        for f in sorted(EXAMPLES.glob("*_character.json")):
+        files = sorted(EXAMPLES.glob("*_character.json"))
+        self.assertTrue(files, f"no *_character.json files found in {EXAMPLES}")
+        for f in files:
             with TemporaryDirectory() as tmp:
                 doc = render(load_character(f), tmp)
                 self.assertEqual(len(doc), 1, f.name)
+
+    def test_long_background_paragraph_does_not_force_smaller_font(self):
+        data = parse_character({"name": "T", "abilities": [
+            {"name": f"Ability {i}", "description": "word " * 40, "cost": "2", "pool": "Might"}
+            for i in range(8)],
+            "background": " ".join(f"w{i}" for i in range(600))})
+        with TemporaryDirectory() as tmp:
+            doc, generator = render(data, tmp, with_generator=True)
+            self.assertEqual(len(doc), 1)
+            self.assertEqual(generator.font_size, 9.5)
+
+    def test_shrink_path_picks_smaller_font_on_one_page(self):
+        data = parse_character({"name": "T", "abilities": [
+            {"name": f"Ability {i}", "description": "word " * 60, "cost": "2", "pool": "Might"}
+            for i in range(24)]})
+        with TemporaryDirectory() as tmp:
+            doc, generator = render(data, tmp, with_generator=True)
+            self.assertEqual(len(doc), 1)
+            self.assertLess(generator.font_size, 9.5)
+
+    def test_long_identity_stays_clear_of_pool_boxes(self):
+        data = parse_character({"name": "Bartholomew Maximilian Fitzgerald-Montgomery of Westmarch Keep",
+                                **LONG_IDENTITY})
+        with TemporaryDirectory() as tmp:
+            page = render(data, tmp)[0]
+            text = header_text_right_of_left_column(page)
+            for word in ("Bartholomew", "Westmarch", "Keep", "Mysteries", "Ancient", "Lore", "Intelligent"):
+                self.assertNotIn(word, text)
+            left_text = page.get_textpage().get_text_bounded(0, PAGE_H - MARGIN - 45, MARGIN + LEFT_W + 1, PAGE_H)
+            self.assertIn("Bartholomew", left_text)
+            self.assertIn("Intelligent", left_text)
+
+    def test_wound_boxes_stay_inside_wound_area(self):
+        counts = {"minor_wounds_max": 15, "moderate_wounds_max": 20, "major_wounds_max": 3}
+        with TemporaryDirectory() as tmp:
+            page = render(parse_character({"name": "W", "wounds": counts}), tmp)[0]
+            wound_left = PAGE_W - MARGIN - WOUND_W
+            for left, _, right, _ in header_paths(page):
+                if left >= wound_left - 1:
+                    self.assertLessEqual(right, PAGE_W - MARGIN + 0.5)
+
+    def test_large_xp_fits_inside_its_box(self):
+        with TemporaryDirectory() as tmp:
+            page = render(parse_character({"name": "X", "experience_points": 12345, "effort": 10000}), tmp)[0]
+            textpage = page.get_textpage()
+            text = textpage.get_text_bounded()
+            boxes = [b for b in header_paths(page) if b[2] - b[0] < 80 and b[3] - b[1] < 25]
+            for value in ("12345", "10000"):
+                idx = text.find(value)
+                self.assertGreaterEqual(idx, 0, value)
+                chars = [textpage.get_charbox(i) for i in range(idx, idx + len(value))]
+                l, r = min(c[0] for c in chars), max(c[2] for c in chars)
+                self.assertTrue(any(b[0] <= l and r <= b[2] for b in boxes), value)
 
     def test_page_is_landscape_and_has_name(self):
         f = EXAMPLES / "agent_jacobson_bookish_fbi_agent_who_solves_mysteries_mcg_character.json"
