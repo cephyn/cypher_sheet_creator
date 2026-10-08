@@ -1,0 +1,391 @@
+{
+  "export_version": 13,
+  "data_version": 13,
+  "name": "Mgr Mills (Nepo Hire)",
+  "descriptor": "Calm",
+  "second_descriptor": "",
+  "species": "",
+  "character_type": "Office Manager",
+  "focus": "Doesn't Do Much",
+  "second_focus": "",
+  "genre": null,
+  "descriptor_display_name": "",
+  "second_descriptor_display_name": "",
+  "species_display_name": "",
+  "character_type_display_name": "",
+  "focus_display_name": "",
+  "second_focus_display_name": "",
+  "might": 9,
+  "might_pool": 9,
+  "might_edge": 0,
+  "might_defense": "practiced",
+  "might_pool_note": "",
+  "speed": 10,
+  "speed_pool": 10,
+  "speed_edge": 0,
+  "speed_defense": "practiced",
+  "speed_pool_note": "",
+  "intellect": 13,
+  "intellect_pool": 13,
+  "intellect_edge": 0,
+  "intellect_defense": "practiced",
+  "intellect_pool_note": "",
+  "tier": 1,
+  "effort": 1,
+  "experience_points": 0,
+  "alt_experience_points": 0,
+  "resource_points": 0,
+  "recovery_rest_time": 0,
+  "recovery_adj": 0,
+  "money": 0,
+  "cypher_carrying_capacity": 2,
+  "wounds": {
+    "minor_wounds": 0,
+    "minor_wounds_max": 3,
+    "moderate_wounds": 0,
+    "moderate_wounds_max": 3,
+    "major_wounds": 0,
+    "major_wounds_max": 3
+  },
+  "shield_wounds": {
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds": 0
+  },
+  "skills": [
+    {
+      "name": "Performance",
+      "description": "You're adept at one kind of performance or art, whether that's singing, comedy, playing an instrument, acting on a stage or in front of a camera, composing, painting, or something else.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Crafting",
+      "description": "You're well-versed in one aspect of crafting, as appropriate to your game's setting. Options include cooking; weaving; metalworking or blacksmithing; leatherworking; brewing, vinting, and/or distilling; woodworking; pottery; gun and ammunition smithing; or something else available for the genre.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Farming",
+      "description": "You are knowledgeable when it comes to cultivating land, raising crops, and harvesting what you've grown to provide food and resources at the end of the growing seasons. (Tending to livestock in any but the most general way requires training in animal care.)",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Charm",
+      "description": "You know how to interact with people to get them to react to you positively. In a disagreement, you're adept at getting them to agree with your position.",
+      "asset": 0,
+      "source": "Descriptor: Calm",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    }
+  ],
+  "abilities": [
+    {
+      "content_id": "ccb.ability.ns9NscPz",
+      "name": "Picking Up the Slack",
+      "description": "You can fill in for a skilled ally when they're unable to perform a specific task. If an ally within long range is trained (or more) in a skill but can't attempt the task (such as if there's a lock to be picked, but the skilled ally is unconscious or too far away), you gain an asset on that task. You cannot use this ability if you are trained (or better) in that skill. Enabler.",
+      "short_description": "You can fill in for a skilled ally when they're unable to perform a specific task.",
+      "cost": "1",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Focus: Doesn't Do Much",
+      "activation": "Enabler"
+    },
+    {
+      "content_id": "ccb.ability.Gxk9YEvm",
+      "name": "Life Lessons",
+      "description": "You've learned a little of this and that, and you have a knack for getting things done. Choose any two noncombat skills. When you use Effort on either of those skills, you can apply a free level of Effort. Enabler.",
+      "short_description": "You've learned a little of this and that, and you have a knack for getting things done.",
+      "tier": 1,
+      "source": "Focus: Doesn't Do Much",
+      "activation": "Enabler"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Unarmed",
+      "type": "Light",
+      "damage": 2,
+      "skill": "practiced",
+      "stat": "Speed",
+      "mod": 0,
+      "cost": "",
+      "distance": "Immediate",
+      "activation": "",
+      "description": "",
+      "tags": []
+    }
+  ],
+  "cyphers": [
+    {
+      "content_id": "ccb.cypher.zEKdSluj",
+      "name": "Trick Embedder",
+      "level": 6,
+      "description": "Choose a non-intelligent beast within short range. The beast immediately learns two tricks of your choosing that they can physically perform (roll over, heel, spin, shake, go to an indicated place within long range, and so on). The beast never forgets this trick.",
+      "form": "",
+      "option": "",
+      "kind": "Manifest Cypher",
+      "activated": false,
+      "power": "Low"
+    },
+    {
+      "content_id": "ccb.cypher.mJ3tozP7",
+      "name": "Motivated Aid",
+      "level": 4,
+      "description": "If you use your action to __help__ someone, they gain a total of three assets on their task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after they roll.",
+      "form": "",
+      "option": "",
+      "kind": "Cypher",
+      "activated": false
+    }
+  ],
+  "tier_improvements": [
+    {
+      "pools": null,
+      "edge": null,
+      "effort": null,
+      "skill": null,
+      "other": null
+    }
+  ],
+  "equipment_rich_text": "Appropriate clothing\nA raincoat\nA used vehicle\nA smartphone\nA smartwatch or wireless earbuds\nA laptop or tablet computer\nA basic purse or wallet\nA sticky notes pad and pen\nA tin of breath fresheners\nA bottle of painkillers\nA penknife\nCurrency equivalent to a moderately priced item",
+  "armor_modifiers": "",
+  "background": "",
+  "notes": "",
+  "background_connection": "",
+  "focus_connection": "",
+  "creation_log": "",
+  "enable_alt_experience_points": false,
+  "campaign_name": "",
+  "use_full_descriptions_pdf_export": false,
+  "allowed_cypher_kind": "Any",
+  "only_search_my_genre": true,
+  "max_allowed_cypher_power": "Any",
+  "focus_tree": {
+    "name": "Doesn't Do Much",
+    "abilities": [
+      {
+        "cost": null,
+        "name": "Life Lessons",
+        "pool": [],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.Gxk9YEvm",
+        "connections": [
+          "Inspiring Ease",
+          "Totally Chill",
+          "Joy in Small Things"
+        ],
+        "description": "You've learned a little of this and that, and you have a knack for getting things done. Choose any two noncombat skills. When you use Effort on either of those skills, you can apply a free level of Effort. Enabler.",
+        "additional_cost": "",
+        "short_description": "You've learned a little of this and that, and you have a knack for getting things done."
+      },
+      {
+        "cost": null,
+        "name": "Joy in Small Things",
+        "pool": [],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.NcBnMxXJ",
+        "connections": [
+          "Inspiring Ease",
+          "Totally Chill",
+          "Picking Up the Slack"
+        ],
+        "description": "When you learn or figure out something important (as determined by your GM), you regain 4 points to your Intellect Pool. Each use of this ability after the first time restores 1 fewer Pool point; this renews after you take a ten-hour recovery. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you learn or figure out something important (as determined by your GM), you regain 4 points to your Intellect Pool."
+      },
+      {
+        "cost": 1,
+        "name": "Picking Up the Slack",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.ns9NscPz",
+        "connections": [
+          "Totally Chill"
+        ],
+        "description": "You can fill in for a skilled ally when they're unable to perform a specific task. If an ally within long range is trained (or more) in a skill but can't attempt the task (such as if there's a lock to be picked, but the skilled ally is unconscious or too far away), you gain an asset on that task. You cannot use this ability if you are trained (or better) in that skill. Enabler.",
+        "additional_cost": "",
+        "short_description": "You can fill in for a skilled ally when they're unable to perform a specific task."
+      },
+      {
+        "cost": null,
+        "name": "Inspiring Ease",
+        "pool": [],
+        "tier": 2,
+        "activation": "Ten-hour recovery to initiate",
+        "content_id": "ccb.ability.8UdXI4DW",
+        "connections": [
+          "Improvise"
+        ],
+        "description": "Through stories, songs, art, or other forms of entertainment, you inspire your allies. When you and any number of allies spend a ten-hour recovery together (yours or theirs), the allies are inspired by you. Once per day, each inspired ally can ease one task. This inspiration remains while you remain within a long distance of them. The inspiration is suspended at greater distances, but resumes automatically if you get within range. The inspiration ends if you use a ten-hour recovery while away from the ally. Ten-hour recovery to initiate.",
+        "additional_cost": "",
+        "short_description": "Through stories, songs, art, or other forms of entertainment, you inspire your allies."
+      },
+      {
+        "cost": null,
+        "name": "Totally Chill",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.ZmmkWjBN",
+        "connections": [
+          "Extra Padding"
+        ],
+        "description": "Your ten-minute recovery takes you only one action, and your hour-long recovery takes ten minutes. Enabler.",
+        "additional_cost": "",
+        "short_description": "Your ten-minute recovery takes you only one action, and your hour-long recovery takes ten minutes."
+      },
+      {
+        "cost": 3,
+        "name": "Improvise",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.5C1pXHus",
+        "connections": [
+          "Agile Wit",
+          "Gather Your Strength"
+        ],
+        "description": "If you aren't trained in a task, you can improvise to gain an asset on that task-a tool you cobble together, a sudden insight, or just dumb luck. The asset lasts until you use a ten-minute or longer recovery. Enabler.",
+        "additional_cost": "",
+        "short_description": "If you aren't trained in a task, you can improvise to gain an asset on that task-a tool you cobble together, a sudden insight, or just dumb luck."
+      },
+      {
+        "cost": 1,
+        "name": "Extra Padding",
+        "pool": [
+          "Might"
+        ],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.FSo95jd0",
+        "connections": [
+          "Agile Wit",
+          "Gather Your Strength"
+        ],
+        "description": "You carry around a little more weight than most-maybe muscle, maybe fat, or a mix of both. This extra padding provides extra protection from physical threats, allowing you to ignore a minor wound you just took (do not mark the wound on your character sheet). This ability renews after your ten-hour recovery. Effort: Ignore a moderate wound instead of a minor wound. Ignore a major wound instead of a minor wound (this requires two levels of Effort). Enabler.",
+        "additional_cost": "+",
+        "short_description": "You carry around a little more weight than most-maybe muscle, maybe fat, or a mix of both."
+      },
+      {
+        "cost": null,
+        "name": "Agile Wit",
+        "pool": [],
+        "tier": 4,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.WA70KCNF",
+        "connections": [
+          "Attention to Detail"
+        ],
+        "description": "When attempting a Speed task, you can spend points from your Intellect Pool instead of your Speed Pool, and vice versa. Use the Edge stat for the Pool you're spending points from. Enabler.",
+        "additional_cost": "",
+        "short_description": "When attempting a Speed task, you can spend points from your Intellect Pool instead of your Speed Pool, and vice versa."
+      },
+      {
+        "cost": null,
+        "name": "Gather Your Strength",
+        "pool": [],
+        "tier": 4,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.HS6dOhxT",
+        "connections": [
+          "Attention to Detail"
+        ],
+        "description": "Your attack this round deals an additional 2 damage if you make it as a Last action instead of as an action or a First action. Enabler.",
+        "additional_cost": "",
+        "short_description": "Your attack this round deals an additional 2 damage if you make it as a Last action instead of as an action or a First action."
+      },
+      {
+        "cost": null,
+        "name": "Attention to Detail",
+        "pool": [],
+        "tier": 5,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.2r0RVqjO",
+        "connections": [
+          "Drawing on Life's Experiences"
+        ],
+        "description": "Your task this round (other than an attack) has an asset if you attempt it as a Last action instead of an action or First action. Enabler.",
+        "additional_cost": "",
+        "short_description": "Your task this round (other than an attack) has an asset if you attempt it as a Last action instead of an action or First action."
+      },
+      {
+        "cost": 6,
+        "name": "Drawing on Life's Experiences",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 6,
+        "activation": "Action",
+        "content_id": "ccb.ability.KyzwRKnR",
+        "description": "You've seen a lot and done a lot, and that experience comes in handy. Ask the GM one question, and you'll receive a general answer. The GM assigns a level to the question, so the more obscure the answer, the more difficult the task. Generally, knowledge that you could find by looking somewhere other than your current location is level 1, and obscure knowledge of the past is level 7. Action.",
+        "additional_cost": "",
+        "short_description": "You've seen a lot and done a lot, and that experience comes in handy."
+      }
+    ],
+    "content_id": "ccb.focus.L6xy6NWf",
+    "description": "You're a slacker, but you know a little about a lot of things.",
+    "genre_themes": [
+      "dungeon fantasy",
+      "swords & sorcery",
+      "epic fantasy",
+      "hard science fiction",
+      "space opera",
+      "postapocalypse",
+      "superhero",
+      "real_world"
+    ],
+    "gm_intrusions": [
+      "New situations are confounding and stressful",
+      "Past actions (or inactions) come back to haunt the character"
+    ],
+    "additional_equipment": ""
+  },
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": false,
+    "nameStyle": "modern",
+    "hasSpecies": false,
+    "tierReward": "skill",
+    "damageTrack": false,
+    "trainedSkills": 3,
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard"
+  },
+  "campaign_id": "37007045-3c97-43b8-82a9-6038f106cbb5",
+  "focus_content_id": "ccb.focus.L6xy6NWf",
+  "descriptor_content_id": "ccb.descriptor.D3YIJFyt",
+  "created_in_campaign_id": "37007045-3c97-43b8-82a9-6038f106cbb5"
+}

@@ -1,0 +1,424 @@
+{
+  "export_version": 13,
+  "data_version": 13,
+  "name": "Chief Security Officer Suzuki",
+  "descriptor": "Tough",
+  "second_descriptor": "",
+  "species": "",
+  "character_type": "Security Guard",
+  "focus": "Fights Unarmed",
+  "second_focus": "",
+  "genre": null,
+  "descriptor_display_name": "",
+  "second_descriptor_display_name": "",
+  "species_display_name": "",
+  "character_type_display_name": "",
+  "focus_display_name": "",
+  "second_focus_display_name": "",
+  "might": 16,
+  "might_pool": 16,
+  "might_edge": 0,
+  "might_defense": "practiced",
+  "might_pool_note": "",
+  "speed": 8,
+  "speed_pool": 8,
+  "speed_edge": 0,
+  "speed_defense": "practiced",
+  "speed_pool_note": "",
+  "intellect": 8,
+  "intellect_pool": 8,
+  "intellect_edge": 0,
+  "intellect_defense": "practiced",
+  "intellect_pool_note": "",
+  "tier": 1,
+  "effort": 1,
+  "experience_points": 0,
+  "alt_experience_points": 0,
+  "resource_points": 0,
+  "recovery_rest_time": 0,
+  "recovery_adj": 0,
+  "money": 0,
+  "cypher_carrying_capacity": 2,
+  "wounds": {
+    "minor_wounds": 0,
+    "minor_wounds_max": 3,
+    "moderate_wounds": 0,
+    "moderate_wounds_max": 3,
+    "major_wounds": 0,
+    "major_wounds_max": 3
+  },
+  "shield_wounds": {
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds": 0
+  },
+  "skills": [
+    {
+      "name": "Initiative",
+      "description": "Your reactions are honed, giving you skill in initiative tasks during combat.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Intimidation",
+      "description": "You're good at swaying others with threatening words and/or fearsome presence.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Escaping",
+      "description": "You're talented at slipping restraints, squeezing through bars, breaking the grip of a creature holding you, pulling free from sucking quicksand, or some similar circumstance.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Athletics",
+      "description": "Regular training has improved your physical fitness, making you better at climbing, jumping, running long distances, and swimming tasks.",
+      "asset": 0,
+      "source": "Descriptor: Tough",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    }
+  ],
+  "abilities": [
+    {
+      "content_id": "ccb.ability.eTK4Qj4z",
+      "name": "Body as a Tool",
+      "description": "In addition to making your body a weapon, you can use it as a tool. You gain an asset to athletics and gymnastics tasks. Enabler.",
+      "short_description": "In addition to making your body a weapon, you can use it as a tool.",
+      "tier": 1,
+      "source": "Focus: Fights Unarmed",
+      "activation": "Enabler"
+    },
+    {
+      "content_id": "ccb.ability.El6Kqwjo",
+      "name": "No Need for Weapons",
+      "description": "You inflict an additional 2 damage with unarmed attacks. Enabler.",
+      "short_description": "You inflict an additional 2 damage with unarmed attacks.",
+      "tier": 1,
+      "source": "Focus: Fights Unarmed",
+      "activation": "Enabler",
+      "effects": [
+        {
+          "kind": "unarmed_damage_bonus",
+          "amount": 2
+        }
+      ]
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Unarmed",
+      "type": "Light",
+      "damage": 4,
+      "skill": "practiced",
+      "stat": "Speed",
+      "mod": 0,
+      "cost": "",
+      "distance": "Immediate",
+      "activation": "",
+      "description": "",
+      "tags": []
+    }
+  ],
+  "cyphers": [],
+  "tier_improvements": [
+    {
+      "pools": null,
+      "edge": null,
+      "effort": null,
+      "skill": null,
+      "other": null
+    }
+  ],
+  "equipment_rich_text": "Appropriate clothing\nA raincoat\nA used vehicle\nA smartphone\nA smartwatch or wireless earbuds\nA laptop or tablet computer\nA basic purse or wallet\nA sticky notes pad and pen\nA tin of breath fresheners\nA bottle of painkillers\nA penknife\nCurrency equivalent to a moderately priced item",
+  "armor_modifiers": "",
+  "background": "",
+  "notes": "",
+  "background_connection": "",
+  "focus_connection": "",
+  "creation_log": "",
+  "enable_alt_experience_points": false,
+  "campaign_name": "",
+  "use_full_descriptions_pdf_export": false,
+  "allowed_cypher_kind": "Any",
+  "only_search_my_genre": true,
+  "max_allowed_cypher_power": "Any",
+  "focus_tree": {
+    "name": "Fights Unarmed",
+    "abilities": [
+      {
+        "cost": null,
+        "name": "Resilience",
+        "pool": [],
+        "tier": 1,
+        "effects": [
+          {
+            "kind": "wound_capacity",
+            "amount": 1,
+            "severity": "moderate"
+          }
+        ],
+        "activation": "Enabler",
+        "content_id": "ccb.ability.y2PYdIiZ",
+        "connections": [
+          "No Need for Weapons"
+        ],
+        "description": "You can take one more moderate wound than normal. Enabler.",
+        "additional_cost": "",
+        "short_description": "You can take one more moderate wound than normal."
+      },
+      {
+        "cost": null,
+        "name": "No Need for Weapons",
+        "pool": [],
+        "tier": 1,
+        "effects": [
+          {
+            "kind": "unarmed_damage_bonus",
+            "amount": 2
+          }
+        ],
+        "activation": "Enabler",
+        "content_id": "ccb.ability.El6Kqwjo",
+        "connections": [
+          "Advantage to Disadvantage",
+          "High and Low",
+          "Fearsome Reputation",
+          "Body as a Tool"
+        ],
+        "description": "You inflict an additional 2 damage with unarmed attacks. Enabler.",
+        "additional_cost": "",
+        "short_description": "You inflict an additional 2 damage with unarmed attacks."
+      },
+      {
+        "cost": null,
+        "name": "Body as a Tool",
+        "pool": [],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.eTK4Qj4z",
+        "description": "In addition to making your body a weapon, you can use it as a tool. You gain an asset to athletics and gymnastics tasks. Enabler.",
+        "additional_cost": "",
+        "short_description": "In addition to making your body a weapon, you can use it as a tool."
+      },
+      {
+        "cost": 3,
+        "name": "Advantage to Disadvantage",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 2,
+        "activation": "First action",
+        "content_id": "ccb.ability.NLqN4Wpi",
+        "connections": [
+          "Moving Like Water"
+        ],
+        "description": "You make a hindered attack featuring several quick moves against an armed foe. If you hit, you inflict damage and disarm them-choose whether you want to be holding their weapon or it is knocked to the ground 10 feet (3.5 m) away. For the rest of the combat encounter, you gain an asset on intimidation tasks against your foe. First action.",
+        "additional_cost": "",
+        "short_description": "You make a hindered attack featuring several quick moves against an armed foe."
+      },
+      {
+        "cost": null,
+        "name": "High and Low",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.2Tihfl2z",
+        "connections": [
+          "Moving Like Water",
+          "Throw"
+        ],
+        "description": "You and an ally tag-team a foe for greater effectiveness. Choose one ally you can see. If you hit a foe that they've hit with a melee attack this turn, your attack inflicts an additional 2 damage. Enabler.",
+        "additional_cost": "",
+        "short_description": "You and an ally tag-team a foe for greater effectiveness."
+      },
+      {
+        "cost": 3,
+        "name": "Fearsome Reputation",
+        "pool": [
+          "Might",
+          "Intellect"
+        ],
+        "tier": 2,
+        "activation": "Action",
+        "content_id": "ccb.ability.EGF7cl1Z",
+        "connections": [
+          "Throw"
+        ],
+        "description": "You announce yourself (perhaps mentioning one of your intimidating deeds) to all foes within long range who can hear and understand you. Make a separate Intellect attack roll for each foe. Success means they are afraid of you, easing your tasks against them until you use a ten-minute or longer recovery. Action.",
+        "additional_cost": "",
+        "short_description": "You announce yourself (perhaps mentioning one of your intimidating deeds) to all foes within long range who can hear and understand you."
+      },
+      {
+        "cost": 3,
+        "name": "Moving Like Water",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.n3hoJmRs",
+        "connections": [
+          "Divert Attacks"
+        ],
+        "description": "Until you use a ten-minute or longer recovery, if you fail to dodge an attack, you can still attempt to block it, but the block task is hindered. Enabler.",
+        "additional_cost": "",
+        "short_description": "Until you use a ten-minute or longer recovery, if you fail to dodge an attack, you can still attempt to block it, but the block task is hindered."
+      },
+      {
+        "cost": 2,
+        "name": "Throw",
+        "pool": [
+          "Might"
+        ],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.AAaUprYU",
+        "connections": [
+          "Knock Out"
+        ],
+        "description": "When your unarmed attack damages a creature of your size or smaller, you throw that creature 1d20 feet away from you. The creature lands prone. Enabler.",
+        "additional_cost": "",
+        "short_description": "When your unarmed attack damages a creature of your size or smaller, you throw that creature 1d20 feet away from you."
+      },
+      {
+        "cost": 4,
+        "name": "Divert Attacks",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 4,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.MLDBVg2s",
+        "connections": [
+          "Stunning Attack"
+        ],
+        "description": "Until you use a ten-minute or longer recovery, you automatically deflect, block, or dodge any ranged projectile attacks (no roll required). However, on your next turn after you're attacked with ranged projectiles, all your other actions are hindered. Action to initiate.",
+        "additional_cost": "",
+        "short_description": "Until you use a ten-minute or longer recovery, you automatically deflect, block, or dodge any ranged projectile attacks (no roll required)."
+      },
+      {
+        "cost": 5,
+        "name": "Knock Out",
+        "pool": [
+          "Might"
+        ],
+        "tier": 4,
+        "activation": "Action",
+        "content_id": "ccb.ability.a8pLG3uH",
+        "connections": [
+          "Stunning Attack"
+        ],
+        "description": "Make a hindered melee attack against a foe of level 3 or lower. If the attack hits, instead of inflicting damage you knock them unconscious until you use a ten-minute or longer recovery (or someone uses an action to bring them back around). Effort: Increase the maximum level of the foe you can affect by 1. Action.",
+        "additional_cost": "+",
+        "short_description": "Make a hindered melee attack against a foe of level 3 or lower."
+      },
+      {
+        "cost": null,
+        "name": "Stunning Attack",
+        "pool": [],
+        "tier": 5,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.2eKAMWFj",
+        "connections": [
+          "Master of Unarmed Fighting Style",
+          "Lethal Capability"
+        ],
+        "description": "When making an unarmed attack, you can choose to have the attack roll be hindered; if you hit, in addition to the normal effect of the attack, the foe loses their next turn. Enabler.",
+        "additional_cost": "",
+        "short_description": "When making an unarmed attack, you can choose to have the attack roll be hindered; if you hit, in addition to the normal effect of the attack, the foe loses their next turn."
+      },
+      {
+        "cost": null,
+        "name": "Master of Unarmed Fighting Style",
+        "pool": [],
+        "tier": 6,
+        "effects": [
+          {
+            "kind": "unarmed_damage_bonus",
+            "amount": 3
+          }
+        ],
+        "activation": "Enabler",
+        "content_id": "ccb.ability.nNX5mJtQ",
+        "description": "You inflict an additional 3 damage with unarmed attacks. When you succeed on a Might defense roll to block an unarmed attack against you, reduce its severity by two steps instead of one (major to minor, moderate and minor to none). Enabler.",
+        "additional_cost": "",
+        "short_description": "You inflict an additional 3 damage with unarmed attacks."
+      },
+      {
+        "cost": null,
+        "name": "Lethal Capability",
+        "pool": [],
+        "tier": 6,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.hMPUdIRH",
+        "repeatable": {
+          "max_selections": null
+        },
+        "description": "You've mastered how to kill with a particular attack. You inflict an additional 5 damage with attacks of one specific type, such as unarmed attacks, or some other specific attack you prefer. You can gain this ability more than once. Each time you do, choose a different specific attack. Enabler.",
+        "additional_cost": "",
+        "short_description": "You've mastered how to kill with a particular attack."
+      }
+    ],
+    "content_id": "ccb.focus.NgW1f8FL",
+    "description": "You're a scrapper and love a good fight. Punches, kicks, and full-body movements are your weapons.",
+    "genre_themes": [
+      "dungeon fantasy",
+      "swords & sorcery",
+      "epic fantasy",
+      "hard science fiction",
+      "space opera",
+      "postapocalypse",
+      "superhero",
+      "real_world"
+    ],
+    "gm_intrusions": [
+      "Brawlers trip and fall",
+      "Even the battlefield can work against you with things falling or collapsing",
+      "Striking certain foes hurts you as much as it hurts them",
+      "Opponents with weapons have greater reach",
+      "Complicated martial arts moves can knock you off balance"
+    ],
+    "additional_equipment": ""
+  },
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": false,
+    "nameStyle": "modern",
+    "hasSpecies": false,
+    "tierReward": "skill",
+    "damageTrack": false,
+    "trainedSkills": 3,
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard"
+  },
+  "campaign_id": "37007045-3c97-43b8-82a9-6038f106cbb5",
+  "focus_content_id": "ccb.focus.NgW1f8FL",
+  "descriptor_content_id": "ccb.descriptor.HuCDmnlK",
+  "created_in_campaign_id": "37007045-3c97-43b8-82a9-6038f106cbb5"
+}

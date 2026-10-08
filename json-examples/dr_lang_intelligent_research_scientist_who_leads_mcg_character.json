@@ -1,0 +1,440 @@
+{
+  "export_version": 13,
+  "data_version": 13,
+  "name": "Dr Lang",
+  "descriptor": "Intelligent",
+  "second_descriptor": "",
+  "species": "",
+  "character_type": "Research Scientist",
+  "focus": "Leads",
+  "second_focus": "",
+  "genre": null,
+  "descriptor_display_name": "",
+  "second_descriptor_display_name": "",
+  "species_display_name": "",
+  "character_type_display_name": "",
+  "focus_display_name": "",
+  "second_focus_display_name": "",
+  "might": 10,
+  "might_pool": 10,
+  "might_edge": 0,
+  "might_defense": "practiced",
+  "might_pool_note": "",
+  "speed": 10,
+  "speed_pool": 10,
+  "speed_edge": 0,
+  "speed_defense": "practiced",
+  "speed_pool_note": "",
+  "intellect": 12,
+  "intellect_pool": 12,
+  "intellect_edge": 0,
+  "intellect_defense": "practiced",
+  "intellect_pool_note": "",
+  "tier": 1,
+  "effort": 1,
+  "experience_points": 0,
+  "alt_experience_points": 0,
+  "resource_points": 0,
+  "recovery_rest_time": 0,
+  "recovery_adj": 0,
+  "money": 0,
+  "cypher_carrying_capacity": 2,
+  "wounds": {
+    "minor_wounds": 0,
+    "minor_wounds_max": 3,
+    "moderate_wounds": 0,
+    "moderate_wounds_max": 3,
+    "major_wounds": 0,
+    "major_wounds_max": 3
+  },
+  "shield_wounds": {
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds": 0
+  },
+  "skills": [
+    {
+      "name": "Physics",
+      "description": "You're knowledgeable about scientifically derived laws of the physical universe and can use that knowledge to devise experiments to probe natural phenomena.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Charm",
+      "description": "You know how to interact with people to get them to react to you positively. In a disagreement, you're adept at getting them to agree with your position.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Philosophy",
+      "description": "You're conversant with critically analyzing questions regarding existence, knowledge, ethics, and similar fundamental issues.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Mathematics",
+      "description": "You're a whiz with numbers, calculations, and pattern analysis.",
+      "asset": 0,
+      "source": "Descriptor: Intelligent",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    }
+  ],
+  "abilities": [
+    {
+      "content_id": "ccb.ability.FxVwc4h9",
+      "name": "Always Witty",
+      "description": "Every time you use a recovery, if your Intellect Pool isn't already full, you get 1 extra point to restore to your Intellect Pool. You can select this ability up to three times. Enabler.",
+      "short_description": "Every time you use a recovery, if your Intellect Pool isn't already full, you get 1 extra point to restore to your Intellect Pool.",
+      "tier": 1,
+      "source": "Focus: Leads",
+      "activation": "Enabler"
+    },
+    {
+      "content_id": "ccb.ability.nZP3m8U7",
+      "name": "Inspiring Suggestion",
+      "description": "When you make a helpful suggestion to an ally, they have a better chance of succeeding at what they're doing. Choose an ally who can see and understand you, then suggest a specific action for them to take, such as \"attack the leader\" or \"climb the wall.\" If the ally chooses to take that exact action, they gain two assets on that task. First action.",
+      "short_description": "When you make a helpful suggestion to an ally, they have a better chance of succeeding at what they're doing.",
+      "cost": "2",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Focus: Leads",
+      "activation": "First action"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Knife, simple",
+      "type": "Light",
+      "damage": 2,
+      "skill": "practiced",
+      "stat": "Speed",
+      "mod": 0,
+      "cost": "",
+      "distance": "Immediate",
+      "activation": "",
+      "description": "Light weapon; easily destroyed",
+      "tags": []
+    }
+  ],
+  "cyphers": [
+    {
+      "content_id": "ccb.cypher.FGpiah8R",
+      "name": "Amazing Effort",
+      "level": 4,
+      "description": "You add two __free levels of Effort__ to your task. You can use this cypher before or after you roll.",
+      "form": "",
+      "option": "",
+      "kind": "Cypher",
+      "activated": false
+    },
+    {
+      "content_id": "ccb.cypher.U6M0Dt7P",
+      "name": "Perfect Moment",
+      "level": 4,
+      "description": "You treat your next action as if you had rolled a natural 20.",
+      "form": "",
+      "option": "",
+      "kind": "Cypher",
+      "activated": false
+    }
+  ],
+  "tier_improvements": [
+    {
+      "pools": null,
+      "edge": null,
+      "effort": null,
+      "skill": null,
+      "other": null
+    }
+  ],
+  "equipment_rich_text": "Appropriate clothing\nA raincoat\nA used vehicle\nA smartphone\nA smartwatch or wireless earbuds\nA laptop or tablet computer\nA basic purse or wallet\nA sticky notes pad and pen\nA tin of breath fresheners\nA bottle of painkillers\nA penknife\nCurrency equivalent to a moderately priced item",
+  "armor_modifiers": "",
+  "background": "",
+  "notes": "",
+  "background_connection": "",
+  "focus_connection": "",
+  "creation_log": "",
+  "enable_alt_experience_points": false,
+  "campaign_name": "",
+  "use_full_descriptions_pdf_export": false,
+  "allowed_cypher_kind": "Any",
+  "only_search_my_genre": true,
+  "max_allowed_cypher_power": "Any",
+  "focus_tree": {
+    "name": "Leads",
+    "abilities": [
+      {
+        "cost": null,
+        "name": "Lighting a Fire Under Them",
+        "pool": [],
+        "tier": 1,
+        "activation": "Last action",
+        "content_id": "ccb.ability.rIl7vpH3",
+        "connections": [
+          "Natural Leader",
+          "Basic Follower",
+          "Always Witty"
+        ],
+        "description": "You issue a command to a follower or ally within short range and that person's next action is a First action (if the action would have been Last, it happens normally). You can't use this ability again until after your next ten-minute or longer recovery. Last action.",
+        "additional_cost": "",
+        "short_description": "You issue a command to a follower or ally within short range and that person's next action is a First action (if the action would have been Last, it happens normally)."
+      },
+      {
+        "cost": null,
+        "name": "Always Witty",
+        "pool": [],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.FxVwc4h9",
+        "repeatable": {
+          "max_selections": 3
+        },
+        "connections": [
+          "Inspiring Suggestion"
+        ],
+        "description": "Every time you use a recovery, if your Intellect Pool isn't already full, you get 1 extra point to restore to your Intellect Pool. You can select this ability up to three times. Enabler.",
+        "additional_cost": "",
+        "short_description": "Every time you use a recovery, if your Intellect Pool isn't already full, you get 1 extra point to restore to your Intellect Pool."
+      },
+      {
+        "cost": 2,
+        "name": "Inspiring Suggestion",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "First action",
+        "content_id": "ccb.ability.nZP3m8U7",
+        "connections": [
+          "Natural Leader",
+          "Basic Follower"
+        ],
+        "description": "When you make a helpful suggestion to an ally, they have a better chance of succeeding at what they're doing. Choose an ally who can see and understand you, then suggest a specific action for them to take, such as \"attack the leader\" or \"climb the wall.\" If the ally chooses to take that exact action, they gain two assets on that task. First action.",
+        "additional_cost": "",
+        "short_description": "When you make a helpful suggestion to an ally, they have a better chance of succeeding at what they're doing."
+      },
+      {
+        "cost": 3,
+        "name": "Natural Leader",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.vW21cOd5",
+        "connections": [
+          "Advanced Command",
+          "Basic Follower"
+        ],
+        "description": "When you roll to bargain, bluff, charm, interrogate, or intimidate a character and your roll is less than a 9, treat the roll as a 9. (This means you don't get a GM intrusion if you roll a 1.) This ability renews when you take a recovery. Effort: Increase the minimum number rolled for this ability by 3. At tier 3: The minimum number rolled for this ability increases to 12. Enabler.",
+        "additional_cost": "+",
+        "short_description": "When you roll to bargain, bluff, charm, interrogate, or intimidate a character and your roll is less than a 9, treat the roll as a 9."
+      },
+      {
+        "cost": null,
+        "name": "Basic Follower",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.yO1FMhvq",
+        "repeatable": {
+          "max_selections": null
+        },
+        "connections": [
+          "Advanced Command",
+          "Expert Follower"
+        ],
+        "description": "You gain a level 2 follower who has two level 3 modifications (one of which is charm). You can take this ability multiple times, each time gaining another follower. Enabler.",
+        "additional_cost": "",
+        "short_description": "You gain a level 2 follower who has two level 3 modifications (one of which is charm)."
+      },
+      {
+        "cost": 4,
+        "name": "Advanced Command",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Action",
+        "content_id": "ccb.ability.51uFfGVR",
+        "connections": [
+          "Calm"
+        ],
+        "description": "You give a command to a creature within short range who can hear and understand you. If you succeed at an Intellect roll against them, they obey that command for one round. If the command would cause direct harm to them or their allies, the attack is hindered. Effort: Attempt to give them one command each following round (make an Intellect attack for each additional command); the ability ends when you fail the attack. Action.",
+        "additional_cost": "",
+        "short_description": "You give a command to a creature within short range who can hear and understand you."
+      },
+      {
+        "cost": null,
+        "name": "Expert Follower",
+        "pool": [],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.GSr1MF1b",
+        "repeatable": {
+          "max_selections": null
+        },
+        "connections": [
+          "Calm",
+          "Captivate or Inspire"
+        ],
+        "description": "You gain a level 3 follower who has three level 4 modifications of your choice. Instead of gaining a new level 3 follower, you can advance an existing follower to level 3 and gain a new level 2 follower. You can take this ability multiple times, each time gaining another follower. Enabler.",
+        "additional_cost": "",
+        "short_description": "You gain a level 3 follower who has three level 4 modifications of your choice."
+      },
+      {
+        "cost": 3,
+        "name": "Calm",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 4,
+        "activation": "Action",
+        "content_id": "ccb.ability.8Dqr6Drs",
+        "connections": [
+          "Stimulate"
+        ],
+        "description": "Through jokes, song, or other art, you prevent a living foe from attacking anyone or anything for one round. Action.",
+        "additional_cost": "",
+        "short_description": "Through jokes, song, or other art, you prevent a living foe from attacking anyone or anything for one round."
+      },
+      {
+        "cost": null,
+        "name": "Captivate or Inspire",
+        "pool": [],
+        "tier": 4,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.KRYTw3R3",
+        "connections": [
+          "Stimulate",
+          "Improved Follower"
+        ],
+        "description": "You can use this ability in one of two ways. Captivate: Your words keep the attention of all NPCs that hear them for as long as you speak. Inspire: Your words inspire all NPCs that hear them, allowing them to perform tasks as if one level higher until you use a one-hour or longer recovery. In either case, you choose which NPCs are affected. If anyone in the crowd is attacked while you're trying to speak to them, you lose the crowd's attention. Action to initiate.",
+        "additional_cost": "",
+        "short_description": "You can use this ability in one of two ways. Keep nearby NPCs' attention or inspire them to act as if one level higher."
+      },
+      {
+        "cost": 6,
+        "name": "Stimulate",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 5,
+        "activation": "Action",
+        "content_id": "ccb.ability.t7JehQQw",
+        "connections": [
+          "Mind of a Leader",
+          "Band of Followers"
+        ],
+        "description": "Your words encourage a target in immediate range who can understand you. The next action they take is eased by three steps. (For this task, the asset limit is three instead of two.) Action.",
+        "additional_cost": "",
+        "short_description": "Your words encourage a target in immediate range who can understand you."
+      },
+      {
+        "cost": null,
+        "name": "Improved Follower",
+        "pool": [],
+        "tier": 5,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.GMOulRsh",
+        "repeatable": {
+          "limit": "once_per_tier",
+          "max_selections": null
+        },
+        "connections": [
+          "Mind of a Leader",
+          "Band of Followers"
+        ],
+        "description": "One of your followers increases their overall power, knowledge, and ability. Choose one of your followers. Their level increases by 1, their existing modifications each increase by 1, and they gain a new modification (equal to their base level plus 1). You can take this ability once per tier, each time improving a follower (the same one or a different one). Enabler.",
+        "prerequisites": [
+          "Basic Follower",
+          "Expert Follower"
+        ],
+        "additional_cost": "",
+        "short_description": "One of your followers increases their overall power, knowledge, and ability."
+      },
+      {
+        "cost": 6,
+        "name": "Mind of a Leader",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 6,
+        "activation": "Action to initiate planning; enabler for asset",
+        "content_id": "ccb.ability.fsDngUZl",
+        "description": "When you develop a course of action to deal with a future situation, you can ask the GM one very general question about what is likely to happen if you carry out the plan, and you will get a simple, brief answer. Each of the allies who know the plan (including you) gain an asset to one roll of their choice related to that future situation, as long as the situation occurs within a few days of creating the plan. Action to initiate planning; enabler for asset.",
+        "additional_cost": "",
+        "short_description": "When you develop a course of action to deal with a future situation, you can ask the GM one very general question about what is likely to happen if you carry out the plan, and you will get a simple, brief answer."
+      },
+      {
+        "cost": null,
+        "name": "Band of Followers",
+        "pool": [],
+        "tier": 6,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.XUVOPVLS",
+        "description": "You gain four level 3 followers, each with three level 4 modifications of your choice. Instead of gaining four new level 3 followers, you can advance four existing level 2 followers to level 3 and gain a new level 2 follower in place of each of them. Enabler.",
+        "additional_cost": "",
+        "short_description": "You gain four level 3 followers, each with three level 4 modifications of your choice."
+      }
+    ],
+    "content_id": "ccb.focus.oNmNNG6K",
+    "description": "Your natural leadership capability allows you to command others, including a loyal band of followers.",
+    "genre_themes": [
+      "dungeon fantasy",
+      "swords & sorcery",
+      "epic fantasy",
+      "hard science fiction",
+      "space opera",
+      "postapocalypse",
+      "superhero",
+      "real_world"
+    ],
+    "gm_intrusions": [
+      "Followers fail, betray, lie, become corrupted, get kidnapped, or die",
+      "A political opponent becomes prominent",
+      "An ally becomes aware of a broken promise"
+    ],
+    "additional_equipment": ""
+  },
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": false,
+    "nameStyle": "modern",
+    "hasSpecies": false,
+    "tierReward": "skill",
+    "damageTrack": false,
+    "trainedSkills": 3,
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard"
+  },
+  "campaign_id": "37007045-3c97-43b8-82a9-6038f106cbb5",
+  "focus_content_id": "ccb.focus.oNmNNG6K",
+  "descriptor_content_id": "ccb.descriptor.WcRUUT8C",
+  "created_in_campaign_id": "37007045-3c97-43b8-82a9-6038f106cbb5"
+}

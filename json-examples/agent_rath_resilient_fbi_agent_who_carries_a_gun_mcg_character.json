@@ -1,0 +1,436 @@
+{
+  "export_version": 13,
+  "data_version": 13,
+  "name": "Agent Rath",
+  "descriptor": "Resilient",
+  "second_descriptor": "",
+  "species": "",
+  "character_type": "FBI Agent",
+  "focus": "Carries a Gun",
+  "second_focus": "",
+  "genre": "real_world",
+  "descriptor_display_name": "",
+  "second_descriptor_display_name": "",
+  "species_display_name": "",
+  "character_type_display_name": "",
+  "focus_display_name": "",
+  "second_focus_display_name": "",
+  "might": 13,
+  "might_pool": 13,
+  "might_edge": 0,
+  "might_defense": "practiced",
+  "might_pool_note": "",
+  "speed": 10,
+  "speed_pool": 10,
+  "speed_edge": 0,
+  "speed_defense": "practiced",
+  "speed_pool_note": "",
+  "intellect": 9,
+  "intellect_pool": 9,
+  "intellect_edge": 0,
+  "intellect_defense": "practiced",
+  "intellect_pool_note": "",
+  "tier": 1,
+  "effort": 1,
+  "experience_points": 0,
+  "alt_experience_points": 0,
+  "resource_points": 0,
+  "recovery_rest_time": 0,
+  "recovery_adj": 0,
+  "money": 0,
+  "cypher_carrying_capacity": 2,
+  "wounds": {
+    "minor_wounds": 0,
+    "minor_wounds_max": 3,
+    "moderate_wounds": 0,
+    "moderate_wounds_max": 3,
+    "major_wounds": 0,
+    "major_wounds_max": 3
+  },
+  "shield_wounds": {
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds": 0
+  },
+  "skills": [
+    {
+      "name": "Intimidation",
+      "description": "You're good at swaying others with threatening words and/or fearsome presence.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Initiative",
+      "description": "Your reactions are honed, giving you skill in initiative tasks during combat.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Recognizing Motive",
+      "description": "You're practiced at determining someone else's lies, motives, and disposition.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Athletics",
+      "description": "Regular training has improved your physical fitness, making you better at climbing, jumping, running long distances, and swimming tasks.",
+      "asset": 0,
+      "source": "Descriptor: Resilient",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    }
+  ],
+  "abilities": [
+    {
+      "content_id": "ccb.ability.kTJaESwe",
+      "name": "Keen Eye",
+      "description": "You can see perfectly well half again as far as normal. You ignore attack and perception penalties for fog, smoke, mist, dim light, and very dim light. Enabler.",
+      "short_description": "You can see perfectly well half again as far as normal.",
+      "tier": 1,
+      "source": "Focus: Carries a Gun",
+      "activation": "Enabler"
+    },
+    {
+      "content_id": "ccb.ability.hUe9YPtl",
+      "name": "Excellent Gunner",
+      "description": "You can freely use firearms and suffer no penalty when using one. You inflict an additional 1 damage with firearms. For one attack you make with a firearm, you can roll twice and use the better result. This ability renews when you make a ten-minute or longer recovery. Enabler.",
+      "short_description": "You can freely use firearms and suffer no penalty when using one.",
+      "tier": 1,
+      "source": "Focus: Carries a Gun",
+      "activation": "Enabler"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Medium handgun",
+      "type": "Medium",
+      "damage": 4,
+      "skill": "practiced",
+      "stat": "Speed",
+      "mod": 0,
+      "cost": "",
+      "distance": "Long",
+      "activation": "",
+      "description": "Medium weapon, long range",
+      "tags": []
+    }
+  ],
+  "cyphers": [
+    {
+      "content_id": "ccb.cypher.raqO6ebF",
+      "name": "Feat of Strength",
+      "level": 4,
+      "description": "For one task, you have three assets in an appropriate skill requiring a lot of physical strength, such as breaking down a door, carrying a heavy weight, lifting a bed above your head, pulling someone out of a hole, or pushing a car off a cliff. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll.",
+      "form": "",
+      "option": "",
+      "kind": "Cypher",
+      "activated": false
+    },
+    {
+      "content_id": "ccb.cypher.UZaqHpxy",
+      "name": "Disarm",
+      "level": 4,
+      "description": "After a successful attack, you attempt to disarm a foe as an extra action. Make an attack roll (using the same Pool as the original attack). If you succeed, they immediately drop whatever they are holding in a hand that you choose, and it lands an immediate distance away. Instead of allowing it to fall to the ground, if you apply a level of Effort on this attack and you have a free hand, you can grab or catch whatever the foe dropped.",
+      "form": "",
+      "option": "",
+      "kind": "Cypher",
+      "activated": false
+    }
+  ],
+  "tier_improvements": [
+    {
+      "pools": null,
+      "edge": null,
+      "effort": null,
+      "skill": null,
+      "other": null
+    }
+  ],
+  "equipment_rich_text": "Appropriate clothing\nA raincoat\nA used vehicle\nA smartphone\nA smartwatch or wireless earbuds\nA laptop or tablet computer\nA basic purse or wallet\nA sticky notes pad and pen\nA tin of breath fresheners\nA bottle of painkillers\nA penknife\nCurrency equivalent to a moderately priced item",
+  "armor_modifiers": "",
+  "background": "",
+  "notes": "",
+  "background_connection": "",
+  "focus_connection": "",
+  "creation_log": "",
+  "enable_alt_experience_points": false,
+  "campaign_name": "",
+  "use_full_descriptions_pdf_export": false,
+  "allowed_cypher_kind": "Any",
+  "only_search_my_genre": true,
+  "max_allowed_cypher_power": "Any",
+  "focus_tree": {
+    "name": "Carries a Gun",
+    "abilities": [
+      {
+        "cost": null,
+        "name": "Keen Eye",
+        "pool": [],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.kTJaESwe",
+        "connections": [
+          "Careful Shot",
+          "Reload",
+          "Concealed Carry"
+        ],
+        "description": "You can see perfectly well half again as far as normal. You ignore attack and perception penalties for fog, smoke, mist, dim light, and very dim light. Enabler.",
+        "additional_cost": "",
+        "short_description": "You can see perfectly well half again as far as normal."
+      },
+      {
+        "cost": null,
+        "name": "Concealed Carry",
+        "pool": [],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.pI8z0BId",
+        "connections": [
+          "Careful Shot",
+          "Reload",
+          "Sneak Attack",
+          "Excellent Gunner"
+        ],
+        "description": "You can easily hide a one-handed firearm on your person, drawing or holstering it as an extra action (a First action) on your turn. Tasks to hide this weapon (whether from someone looking at you or actually searching you) are eased by two steps. You gain an asset on any task to spin, twirl, quick draw, or do another trick task involving your firearm and its holster. You can perform skillful manipulations with your firearm, including gunspinning (twirling it around one finger), shooting an icon from a playing card at long range, shooting an object held in someone's hand at long range, shooting a coin tossed skyward at long range, and so on, after which you can reholster your firearm in the blink of an eye. These acts can't hurt or affect a creature (or their equipment); however, if you do this to impress or intimidate a foe, that task is eased. Enabler.",
+        "additional_cost": "",
+        "short_description": "You can easily hide a one-handed firearm on your person, drawing or holstering it as an extra action (a First action) on your turn."
+      },
+      {
+        "cost": null,
+        "name": "Excellent Gunner",
+        "pool": [],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.hUe9YPtl",
+        "connections": [
+          "Careful Shot",
+          "Reload",
+          "Sneak Attack"
+        ],
+        "description": "You can freely use firearms and suffer no penalty when using one. You inflict an additional 1 damage with firearms. For one attack you make with a firearm, you can roll twice and use the better result. This ability renews when you make a ten-minute or longer recovery. Enabler.",
+        "additional_cost": "",
+        "short_description": "You can freely use firearms and suffer no penalty when using one."
+      },
+      {
+        "cost": null,
+        "name": "Careful Shot",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.MTidx7VG",
+        "connections": [
+          "Damage Dealer"
+        ],
+        "description": "You can use Speed Effort or Intellect Effort to increase your ranged weapon damage. In addition, if you use an action to line up your shot, the attack on your next turn inflicts 2 additional damage per level of Effort applied to increase damage (5 damage total per level of Effort). Enabler.",
+        "additional_cost": "",
+        "short_description": "You can use Speed Effort or Intellect Effort to increase your ranged weapon damage."
+      },
+      {
+        "cost": 1,
+        "name": "Reload",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.iP6mTKoS",
+        "connections": [
+          "Damage Dealer",
+          "Spray"
+        ],
+        "description": "You can reload a firearm as an extra action on your turn. Enabler.",
+        "additional_cost": "",
+        "short_description": "You can reload a firearm as an extra action on your turn."
+      },
+      {
+        "cost": 1,
+        "name": "Sneak Attack",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 2,
+        "activation": "First action",
+        "content_id": "ccb.ability.4PTM1OsX",
+        "connections": [
+          "Spray"
+        ],
+        "description": "If you use a light weapon to attack a foe under one of the following conditions, your attack inflicts +5 damage. (This ability doesn't work with medium or heavy weapons.) You attack with surprise. An ally uses their action to ease your attack. Your foe's defenses are hindered due to some other ongoing direct distraction. Your foe is unable to take their next turn due to some disabling attack or situation. First action.",
+        "additional_cost": "",
+        "short_description": "If you use a light weapon to attack a foe under one of the following conditions, your attack inflicts +5 damage."
+      },
+      {
+        "cost": null,
+        "name": "Damage Dealer",
+        "pool": [],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.sc7THomy",
+        "connections": [
+          "Special Shot",
+          "Snap Shot"
+        ],
+        "description": "You've become better at killing with firearms, inflicting an additional 3 damage with them. Enabler.",
+        "additional_cost": "",
+        "short_description": "You've become better at killing with firearms, inflicting an additional 3 damage with them."
+      },
+      {
+        "cost": 2,
+        "name": "Spray",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 3,
+        "activation": "Action",
+        "content_id": "ccb.ability.gCHB898D",
+        "connections": [
+          "Special Shot",
+          "Snap Shot"
+        ],
+        "description": "If a weapon has the ability to fire rapid shots without reloading (usually called a rapid-fire weapon, such as a crank crossbow or submachine gun), you can spray multiple shots around your target to increase the chance of hitting, gaining an asset to the attack. This ability uses 1d6 + 1 attacks' worth of ammunition or power (or all of the weapon's stores, if it has less ammo or power than the number rolled). If the attack is successful, it deals 1 less damage than normal. You can also use this ability on multiple thrown weapons (such as stones, shuriken, daggers, and so on) if you're carrying them on your person or they are all within reach. Action.",
+        "additional_cost": "",
+        "short_description": "If a weapon has the ability to fire rapid shots without reloading (usually called a rapid-fire weapon, such as a crank crossbow or submachine gun), you can spray multiple shots around your target to increase the chance of hitting, gaining an asset to the attack."
+      },
+      {
+        "cost": null,
+        "name": "Special Shot",
+        "pool": [],
+        "tier": 4,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.nP8QI6i6",
+        "connections": [
+          "Arc Spray"
+        ],
+        "description": "When you hit a target with a firearm attack, you can choose to reduce the damage by 1 point but hit the target in a precise spot. Some of the possible effects include (but are not limited to) the following: \n-  Shoot an object out of someone's hand. \n-  Shoot the target's leg, wing, or other limb they use to move, reducing their maximum movement speed to immediate for a few days or until they receive expert medical care. \n-  Shoot a strap holding a backpack, armor, or a similarly strapped-on item so that it falls off. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you hit a target with a firearm attack, you can choose to reduce the damage by 1 point but hit the target in a precise spot."
+      },
+      {
+        "cost": null,
+        "name": "Snap Shot",
+        "pool": [],
+        "tier": 4,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.yvCfYDU4",
+        "connections": [
+          "Sniper"
+        ],
+        "description": "You can attack with your firearm and then attack again as an extra action on your turn. The second attack is hindered by two steps. Enabler.",
+        "additional_cost": "",
+        "short_description": "You can attack with your firearm and then attack again as an extra action on your turn."
+      },
+      {
+        "cost": 3,
+        "name": "Arc Spray",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 5,
+        "activation": "Action",
+        "content_id": "ccb.ability.38HeQDYr",
+        "connections": [
+          "Lethal Capability",
+          "Shot Collision",
+          "Sniper"
+        ],
+        "description": "If a weapon has the ability to fire rapid shots without reloading (usually called a rapid-fire weapon, such as a crank crossbow or submachine gun), you can fire your weapon at three targets (all next to one another) at once. Make a separate hindered attack roll against each target. Action.",
+        "additional_cost": "",
+        "short_description": "If a weapon has the ability to fire rapid shots without reloading (usually called a rapid-fire weapon, such as a crank crossbow or submachine gun), you can fire your weapon at three targets (all next to one another) at once."
+      },
+      {
+        "cost": null,
+        "name": "Sniper",
+        "pool": [],
+        "tier": 5,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.JY0y17Fn",
+        "connections": [
+          "Lethal Capability",
+          "Shot Collision"
+        ],
+        "description": "You are effective at much longer range than normal. Double the range of any firearm in your hands. If making a shot at very long range (or longer), you inflict an additional 1 damage. Enabler.",
+        "additional_cost": "",
+        "short_description": "You are effective at much longer range than normal."
+      },
+      {
+        "cost": null,
+        "name": "Lethal Capability",
+        "pool": [],
+        "tier": 6,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.jgUfOLLn",
+        "repeatable": {
+          "max_selections": null
+        },
+        "description": "You've mastered how to kill with a particular attack. You inflict an additional 5 damage with attacks of one specific type, such as your firearm, or some other specific attack you prefer. You can gain this ability more than once. Each time you do, choose a different specific attack. Enabler.",
+        "additional_cost": "",
+        "short_description": "You've mastered how to kill with a particular attack."
+      },
+      {
+        "cost": 4,
+        "name": "Shot Collision",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 6,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.dTz0T9Xq",
+        "description": "Once per round, if someone attacks you with a firearm, thrown weapon, or other physical projectile (such as an arrow, bullet, or crossbow bolt), instead of attempting a defense task, you can attempt to shoot the projectile out of the air. Make an attack against the projectile at the same difficulty as the defense task. If you hit, your shot deflects, destroys, or otherwise prevents the projectile from hitting you. If you wish, the successfully deflected object explosively shatters in an immediate radius you select between you and the attacker, dealing 2 damage to all creatures and objects in the area (roll a separate attack against each). If you apply Effort to increase the damage, you deal 2 additional damage per level of Effort (instead of 3); targets in the area take 1 damage even if you fail the attack roll. Enabler.",
+        "additional_cost": "+",
+        "short_description": "Once per round, if someone attacks you with a firearm, thrown weapon, or other physical projectile (such as an arrow, bullet, or crossbow bolt), instead of attempting a defense task, you can attempt to shoot the projectile out of the air."
+      }
+    ],
+    "content_id": "ccb.focus.oE6bpbi8",
+    "description": "You carry a firearm (whether a conventional gunpowder pistol or some kind of blaster or energy weapon) and you know how to use it in a fight.",
+    "genre_themes": [
+      "hard science fiction",
+      "space opera",
+      "postapocalypse",
+      "superhero",
+      "real_world"
+    ],
+    "gm_intrusions": [
+      "Weapons misfire or jam; the attack fails and the action is lost, plus an additional action is needed to fix the problem",
+      "An attack strikes sensitive equipment or an unintended target"
+    ],
+    "additional_equipment": ""
+  },
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": false,
+    "nameStyle": "modern",
+    "hasSpecies": false,
+    "tierReward": "skill",
+    "damageTrack": false,
+    "trainedSkills": 3,
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard"
+  },
+  "campaign_id": "37007045-3c97-43b8-82a9-6038f106cbb5",
+  "focus_content_id": "ccb.focus.oE6bpbi8",
+  "builder_genre_key": "real_world",
+  "descriptor_content_id": "ccb.descriptor.StTNtqi3"
+}

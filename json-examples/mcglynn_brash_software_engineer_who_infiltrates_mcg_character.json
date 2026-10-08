@@ -1,0 +1,446 @@
+{
+  "export_version": 13,
+  "data_version": 13,
+  "name": "McGlynn",
+  "descriptor": "Brash",
+  "second_descriptor": "",
+  "species": "",
+  "character_type": "Software Engineer",
+  "focus": "Infiltrates",
+  "second_focus": "",
+  "genre": null,
+  "descriptor_display_name": "",
+  "second_descriptor_display_name": "",
+  "species_display_name": "",
+  "character_type_display_name": "",
+  "focus_display_name": "",
+  "second_focus_display_name": "",
+  "might": 8,
+  "might_pool": 8,
+  "might_edge": 0,
+  "might_defense": "practiced",
+  "might_pool_note": "",
+  "speed": 12,
+  "speed_pool": 12,
+  "speed_edge": 0,
+  "speed_defense": "practiced",
+  "speed_pool_note": "",
+  "intellect": 12,
+  "intellect_pool": 12,
+  "intellect_edge": 0,
+  "intellect_defense": "practiced",
+  "intellect_pool_note": "",
+  "tier": 1,
+  "effort": 1,
+  "experience_points": 0,
+  "alt_experience_points": 0,
+  "resource_points": 0,
+  "recovery_rest_time": 0,
+  "recovery_adj": 0,
+  "money": 0,
+  "cypher_carrying_capacity": 2,
+  "wounds": {
+    "minor_wounds": 0,
+    "minor_wounds_max": 3,
+    "moderate_wounds": 0,
+    "moderate_wounds_max": 3,
+    "major_wounds": 0,
+    "major_wounds_max": 3
+  },
+  "shield_wounds": {
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds": 0
+  },
+  "skills": [
+    {
+      "name": "Deception",
+      "description": "You are a capable liar, able to use speech and the written word to deceive and misinform others. Any truthful, positive social interaction is covered by charm. Any untruthful, positive social interaction is covered by deception. Any negative social interaction is covered by intimidation.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Identifying",
+      "description": "Your analytical mind allows you to venture a guess regarding the origin of unfamiliar objects, texts, sounds, and so on.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Perception",
+      "description": "You have a better chance to notice what others miss in a physical environment when searching an area, listening closely, or using some other sense to discover what's hidden or not obvious.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Hacking",
+      "description": "You can exploit weaknesses in a computer or computerized machine to gain unauthorized access, manipulate its intended function, damage it, and/or otherwise contravene its regular operation. Hacking requires a connection and some way to manipulate the system, such as with a keyboard or more advanced interface, and requires at least a few rounds or even minutes of effort, and perhaps much longer, depending on the hack desired.",
+      "asset": 0,
+      "source": "Descriptor: Brash",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    }
+  ],
+  "abilities": [
+    {
+      "content_id": "ccb.ability.3FoYqXGU",
+      "name": "Fast Talk",
+      "description": "When speaking with an intelligent creature who can understand you and isn't hostile, you convince them to take one reasonable action in the next round. A reasonable action must be agreed upon by your GM; it should not put the creature or its allies in obvious danger or be wildly out of character. Action.",
+      "short_description": "When speaking with an intelligent creature who can understand you and isn't hostile, you convince them to take one reasonable action in the next round.",
+      "cost": "1",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Focus: Infiltrates",
+      "activation": "Action"
+    },
+    {
+      "content_id": "ccb.ability.qplwxnqk",
+      "name": "Letting Their Guard Down",
+      "description": "If you interact with an intelligent NPC and successfully use disguise or deception against them, they reveal some minor additional information, such as which door is never locked, how many guards are on the upper level, or which way the king plans on ruling on a matter before him. Enabler.",
+      "short_description": "If you interact with an intelligent NPC and successfully use disguise or deception against them, they reveal some minor additional information, such as which door is never locked, how many guards are on the upper level, or which way the king plans on ruling on a matter before him.",
+      "cost": "1",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Focus: Infiltrates",
+      "activation": "Enabler"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "Unarmed",
+      "type": "Light",
+      "damage": 2,
+      "skill": "practiced",
+      "stat": "Speed",
+      "mod": 0,
+      "cost": "",
+      "distance": "Immediate",
+      "activation": "",
+      "description": "",
+      "tags": []
+    }
+  ],
+  "cyphers": [
+    {
+      "content_id": "ccb.cypher.uKpxTBqw",
+      "name": "Fortuitous Moment",
+      "level": 4,
+      "description": "Something happens that makes the encounter (or specifically your next action) a little easier for you. You can call for a __player intrusion__ without spending any XP.",
+      "form": "",
+      "option": "",
+      "kind": "Cypher",
+      "activated": false
+    },
+    {
+      "content_id": "ccb.cypher.MJ499MHt",
+      "name": "Master Password",
+      "level": 4,
+      "description": "You have three assets on your computer or hacking task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll. If you succeed, your interaction with the device is better than you expected in some way. For example, you might gain access to a secure folder on a computer, the device might think you're an administrator, follow-up tasks with the device might be eased, or you might be able to use it for a longer time before it deactivates or you get locked out of the system.",
+      "form": "",
+      "option": "",
+      "kind": "Cypher",
+      "activated": false,
+      "power": "Nonstandard"
+    }
+  ],
+  "tier_improvements": [
+    {
+      "pools": null,
+      "edge": null,
+      "effort": null,
+      "skill": null,
+      "other": null
+    }
+  ],
+  "equipment_rich_text": "Appropriate clothing\nA raincoat\nA used vehicle\nA smartphone\nA smartwatch or wireless earbuds\nA laptop or tablet computer\nA basic purse or wallet\nA sticky notes pad and pen\nA tin of breath fresheners\nA bottle of painkillers\nA penknife\nCurrency equivalent to a moderately priced item",
+  "armor_modifiers": "",
+  "background": "",
+  "notes": "",
+  "background_connection": "",
+  "focus_connection": "",
+  "creation_log": "",
+  "enable_alt_experience_points": false,
+  "campaign_name": "",
+  "use_full_descriptions_pdf_export": false,
+  "allowed_cypher_kind": "Any",
+  "only_search_my_genre": true,
+  "max_allowed_cypher_power": "Any",
+  "focus_tree": {
+    "name": "Infiltrates",
+    "abilities": [
+      {
+        "cost": 1,
+        "name": "Letting Their Guard Down",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.qplwxnqk",
+        "connections": [
+          "Natural Sneak"
+        ],
+        "description": "If you interact with an intelligent NPC and successfully use disguise or deception against them, they reveal some minor additional information, such as which door is never locked, how many guards are on the upper level, or which way the king plans on ruling on a matter before him. Enabler.",
+        "additional_cost": "",
+        "short_description": "If you interact with an intelligent NPC and successfully use disguise or deception against them, they reveal some minor additional information, such as which door is never locked, how many guards are on the upper level, or which way the king plans on ruling on a matter before him."
+      },
+      {
+        "cost": 2,
+        "name": "Natural Sneak",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.04A9L13g",
+        "connections": [
+          "Flight Not Fight",
+          "Awareness",
+          "Master of Disguise"
+        ],
+        "description": "When you roll for a lockpicking, perception, pickpocketing, or stealth task and your roll is less than a 6, treat the roll as a 6. (This means you don't get a GM intrusion if you roll a 1.) This ability renews when you take a recovery. Effort: Increase the minimum number rolled for this ability by 3. At tier 3: The minimum number rolled for this ability increases to 9. Enabler.",
+        "additional_cost": "+",
+        "short_description": "When you roll for a lockpicking, perception, pickpocketing, or stealth task and your roll is less than a 6, treat the roll as a 6."
+      },
+      {
+        "cost": 2,
+        "name": "Master of Disguise",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Last action",
+        "content_id": "ccb.ability.Jz5lOAcV",
+        "connections": [
+          "Flight Not Fight",
+          "Awareness",
+          "Fast Talk"
+        ],
+        "description": "You disguise yourself in well under half the time-one Last action-rather than the minute or more normally required when attempting a disguise task, and if the disguise comes under direct scrutiny or challenge, you gain an additional asset to your disguise tasks to maintain the deception. Last action.",
+        "additional_cost": "",
+        "short_description": "You disguise yourself in well under half the time-one Last action-rather than the minute or more normally required when attempting a disguise task, and if the disguise comes under direct scrutiny or challenge, you gain an additional asset to your disguise tasks to maintain the deception."
+      },
+      {
+        "cost": 1,
+        "name": "Fast Talk",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Action",
+        "content_id": "ccb.ability.3FoYqXGU",
+        "description": "When speaking with an intelligent creature who can understand you and isn't hostile, you convince them to take one reasonable action in the next round. A reasonable action must be agreed upon by your GM; it should not put the creature or its allies in obvious danger or be wildly out of character. Action.",
+        "additional_cost": "",
+        "short_description": "When speaking with an intelligent creature who can understand you and isn't hostile, you convince them to take one reasonable action in the next round."
+      },
+      {
+        "cost": null,
+        "name": "Flight Not Fight",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.mAKTsKwT",
+        "connections": [
+          "Blend In",
+          "Scrutinize Defenses"
+        ],
+        "description": "If you use your action only to move, your dodge tasks are eased until your next turn. Enabler.",
+        "additional_cost": "",
+        "short_description": "If you use your action only to move, your dodge tasks are eased until your next turn."
+      },
+      {
+        "cost": 3,
+        "name": "Awareness",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 2,
+        "activation": "Action",
+        "content_id": "ccb.ability.kA8utzAR",
+        "connections": [
+          "Scrutinize Defenses",
+          "Defend and Respond"
+        ],
+        "description": "You become hyperaware of your surroundings until you use a ten-minute or longer recovery. You are aware of all living things within long range (including their general position). By using an action to concentrate, you can choose one of them and attempt to learn their general health and power level. Action.",
+        "additional_cost": "",
+        "short_description": "You become hyperaware of your surroundings until you use a ten-minute or longer recovery."
+      },
+      {
+        "cost": 4,
+        "name": "Blend In",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.i2iHNuz6",
+        "connections": [
+          "Scrutinize Defenses"
+        ],
+        "description": "By changing your posture, your facial expression, and perhaps your clothing, you make yourself appear unimportant but not out of place for wherever you are. For example, you could look like a janitor in an office building, an orderly in a hospital, or a clerk in a police station. People can still see you, but those of level 3 or less attach no importance to your presence. If a higher-level creature notices you, you can attempt an Intellect task against their level to retain your unimportant-seeming status. While blending in, you gain two assets to dodge and stealth tasks. This effect ends if you do something to call attention to your presence or position-attacking, using an ability, moving a large object, and so on-or if you use a ten-minute or longer recovery. This ability works even if the NPC observes you through a security camera or similar device. Attempting to fool an animal (such as a guard dog or police dog) is hindered. Action to initiate.",
+        "additional_cost": "",
+        "short_description": "By changing your posture, your facial expression, and perhaps your clothing, you make yourself appear unimportant but not out of place for wherever you are."
+      },
+      {
+        "cost": 3,
+        "name": "Scrutinize Defenses",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Action to initiate; one hour to complete",
+        "content_id": "ccb.ability.7mivTtBr",
+        "connections": [
+          "Convenient Device",
+          "Defend and Respond"
+        ],
+        "description": "When you spend an hour or so thoroughly exploring an area (whether directly, through surveillance footage or a blueprint, or questioning people familiar with the area) no larger than a long distance in diameter, you can ask the GM one question about the area's defensive systems and procedures. The GM must answer you truthfully. For example, you could ask how often guards pass by a particular spot, what the guards are armed with (if anything), or if there are electronic or magical alarms. This ability resets when you use a ten-hour recovery. Effort: Ask an additional question. Action to initiate; one hour to complete.",
+        "additional_cost": "+",
+        "short_description": "When you spend an hour or so thoroughly exploring an area (whether directly, through surveillance footage or a blueprint, or questioning people familiar with the area) no larger than a long distance in diameter, you can ask the GM one question about the area's defensive systems and procedures."
+      },
+      {
+        "cost": 3,
+        "name": "Defend and Respond",
+        "pool": [
+          "Might",
+          "Speed"
+        ],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.OW8DQun0",
+        "description": "If you block or dodge a melee attack, you can immediately make a melee attack against your attacker. You can't use this ability more than once per turn. Enabler.",
+        "additional_cost": "",
+        "short_description": "If you block or dodge a melee attack, you can immediately make a melee attack against your attacker."
+      },
+      {
+        "cost": null,
+        "name": "Convenient Device",
+        "pool": [],
+        "tier": 4,
+        "activation": "Action",
+        "content_id": "ccb.ability.iAsNH4Qo",
+        "connections": [
+          "Persistence Training",
+          "Invisibility"
+        ],
+        "description": "Because you planned ahead or were given a special tool to overcome an obstacle, you produce a piece of equipment that removes one harmful or negative condition affecting you or an ally within immediate range. For example, if you are poisoned, you have an antidote. If an ally is blinded by pepper spray, you have a salve that negates the irritant. If you are handcuffed, you have a miniature lockpick or a pen laser that cuts metal. The device works only once (but you can use this ability again to produce another one). The Intellect cost for using this ability is equal to the level of effect you're trying to overcome. Action.",
+        "additional_cost": "variable Intellect",
+        "short_description": "Because you planned ahead or were given a special tool to overcome an obstacle, you produce a piece of equipment that removes one harmful or negative condition affecting you or an ally within immediate range."
+      },
+      {
+        "cost": 5,
+        "name": "Persistence Training",
+        "pool": [
+          "Might"
+        ],
+        "tier": 5,
+        "activation": "Enabler for yourself; action for another",
+        "content_id": "ccb.ability.DIsak7sM",
+        "connections": [
+          "Brainwashing"
+        ],
+        "description": "You immediately end mind control affecting you. You also regain your ability to take your next turn normally and/or take it without hindrance by shaking off a lingering disabling effect. Effort: Use this ability on an ally within immediate range instead of yourself. Enabler for yourself; action for another.",
+        "additional_cost": "+",
+        "short_description": "You immediately end mind control affecting you."
+      },
+      {
+        "cost": 4,
+        "name": "Invisibility",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 5,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.mCfTjgbb",
+        "connections": [
+          "Spring Away"
+        ],
+        "description": "You become invisible. This effect ends if you do something to reveal your presence or position-attacking, using an ability, moving a large object, and so on. Effort: Use this ability on a creature you touch instead of yourself; it lasts until they do something to reveal their presence or until you (not they) use a ten-minute or longer recovery. Action to initiate.",
+        "additional_cost": "+",
+        "short_description": "You become invisible."
+      },
+      {
+        "cost": 6,
+        "name": "Brainwashing",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 6,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.ACLPSX2a",
+        "description": "You use trickery, well-spoken lies, and mind-affecting chemicals (or other means, like magic or high technology, as appropriate to your genre) to control the actions of another creature you touch. The creature must be level 3 or lower and you must succeed at an Intellect attack against them. Control lasts until you use a ten-minute or longer recovery, and if you can see them you decide on a case-by-case basis if they follow your orders or if they can act freely. When the duration ends, the creature doesn't remember being controlled or anything it did while under your command. Effort: Increase the maximum level of the creature you can affect by 1. Action to initiate.",
+        "additional_cost": "+",
+        "short_description": "You use trickery, well-spoken lies, and mind-affecting chemicals (or other means, like magic or high technology, as appropriate to your genre) to control the actions of another creature you touch."
+      },
+      {
+        "cost": 5,
+        "name": "Spring Away",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 6,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.oSZSCob8",
+        "description": "After successfully dodging an attack or some other danger, you can immediately move up to a short distance. (This movement doesn't hinder your tasks.) Once you use this ability, you can't use it again until your next turn. Enabler.",
+        "additional_cost": "",
+        "short_description": "After successfully dodging an attack or some other danger, you can immediately move up to a short distance."
+      }
+    ],
+    "content_id": "ccb.focus.EVH3yJgn",
+    "description": "Subtlety, guile, and stealth allow you to get in where others can't.",
+    "genre_themes": [
+      "dungeon fantasy",
+      "swords & sorcery",
+      "epic fantasy",
+      "hard science fiction",
+      "space opera",
+      "postapocalypse",
+      "superhero",
+      "real_world"
+    ],
+    "gm_intrusions": [
+      "Spies are treated harshly when caught",
+      "Allies disavow infiltrators who get caught",
+      "Some secrets are better left unknown"
+    ],
+    "additional_equipment": ""
+  },
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": false,
+    "nameStyle": "modern",
+    "hasSpecies": false,
+    "tierReward": "skill",
+    "damageTrack": false,
+    "trainedSkills": 3,
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard"
+  },
+  "campaign_id": "37007045-3c97-43b8-82a9-6038f106cbb5",
+  "focus_content_id": "ccb.focus.EVH3yJgn",
+  "descriptor_content_id": "ccb.descriptor.tOJj2hni",
+  "created_in_campaign_id": "37007045-3c97-43b8-82a9-6038f106cbb5"
+}

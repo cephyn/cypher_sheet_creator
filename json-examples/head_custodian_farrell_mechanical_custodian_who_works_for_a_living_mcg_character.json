@@ -1,0 +1,388 @@
+{
+  "export_version": 13,
+  "data_version": 13,
+  "name": "Head Custodian Farrell",
+  "descriptor": "Mechanical",
+  "second_descriptor": "",
+  "species": "",
+  "character_type": "Custodian",
+  "focus": "Works for a Living",
+  "second_focus": "",
+  "genre": null,
+  "descriptor_display_name": "",
+  "second_descriptor_display_name": "",
+  "species_display_name": "",
+  "character_type_display_name": "",
+  "focus_display_name": "",
+  "second_focus_display_name": "",
+  "might": 11,
+  "might_pool": 11,
+  "might_edge": 0,
+  "might_defense": "practiced",
+  "might_pool_note": "",
+  "speed": 11,
+  "speed_pool": 11,
+  "speed_edge": 0,
+  "speed_defense": "practiced",
+  "speed_pool_note": "",
+  "intellect": 10,
+  "intellect_pool": 10,
+  "intellect_edge": 0,
+  "intellect_defense": "practiced",
+  "intellect_pool_note": "",
+  "tier": 1,
+  "effort": 1,
+  "experience_points": 0,
+  "alt_experience_points": 0,
+  "resource_points": 0,
+  "recovery_rest_time": 0,
+  "recovery_adj": 0,
+  "money": 0,
+  "cypher_carrying_capacity": 2,
+  "wounds": {
+    "minor_wounds": 0,
+    "minor_wounds_max": 3,
+    "moderate_wounds": 0,
+    "moderate_wounds_max": 3,
+    "major_wounds": 0,
+    "major_wounds_max": 3
+  },
+  "shield_wounds": {
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds": 0
+  },
+  "skills": [
+    {
+      "name": "Firefighting",
+      "description": "You are proficient in methods to contain fires and know the best ways to use axes, hoses, fire extinguishers, and other tools to directly suppress fire.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Mechanics",
+      "description": "You can diagnose, repair, maintain, and (with the right tools and parts) build engines and various machines appropriate to your game's setting.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Scavenging",
+      "description": "You're experienced in scavenging for food, water, shelter, and when you're especially lucky, a random piece of postapocalyptic equipment. A scavenging task attempt usually requires a minimum of ten minutes but could stretch to two to four hours spent searching through the rubble and ruins.",
+      "asset": 0,
+      "source": "Core Character",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Crafting",
+      "description": "You're well-versed in one aspect of crafting, as appropriate to your game's setting. Options include cooking; weaving; metalworking or blacksmithing; leatherworking; brewing, vinting, and/or distilling; woodworking; pottery; gun and ammunition smithing; or something else available for the genre.",
+      "asset": 0,
+      "source": "Focus: Works for a Living",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Heavy Equipment Operation",
+      "description": "You're proficient in operating various heavy machinery used in construction projects, such as bulldozers, cranes, excavators, pavers, rollers, and other equipment appropriate to your game's setting.",
+      "asset": 0,
+      "source": "Descriptor: Mechanical",
+      "inability": false,
+      "practiced": true,
+      "trained": true,
+      "specialized": false,
+      "expert": false,
+      "is_proficiency": false
+    }
+  ],
+  "abilities": [
+    {
+      "content_id": "ccb.ability.wDHwTPOr",
+      "name": "Handy",
+      "description": "You're trained in crafting. Anytime you gain resource points, you gain 1 additional point, but that point can only be spent on repairing or crafting. Enabler.",
+      "short_description": "You're trained in crafting.",
+      "tier": 1,
+      "source": "Focus: Works for a Living",
+      "activation": "Enabler"
+    },
+    {
+      "content_id": "ccb.ability.jIG0SgGk",
+      "name": "Fitting In",
+      "description": "You can blend in among any intelligent creatures other than the upper classes or the authorities. Working or common people can still see you, but those of level 3 or less attach no importance to your presence. If a higher-level creature notices you, you can attempt an Intellect task against their level to retain your unimportant-seeming status. This effect ends if you do something to call attention to your presence or position-attacking, using an ability, moving a large object, and so on-or if you use a ten-minute or longer recovery. Action to initiate.",
+      "short_description": "You can blend in among any intelligent creatures other than the upper classes or the authorities.",
+      "cost": "2",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Focus: Works for a Living",
+      "activation": "Action to initiate"
+    }
+  ],
+  "weapons": [],
+  "cyphers": [],
+  "tier_improvements": [
+    {
+      "pools": null,
+      "edge": null,
+      "effort": null,
+      "skill": null,
+      "other": null
+    }
+  ],
+  "equipment_rich_text": "Appropriate clothing\nA raincoat\nA used vehicle\nA smartphone\nA smartwatch or wireless earbuds\nA laptop or tablet computer\nA basic purse or wallet\nA sticky notes pad and pen\nA tin of breath fresheners\nA bottle of painkillers\nA penknife\nCurrency equivalent to a moderately priced item",
+  "armor_modifiers": "",
+  "background": "",
+  "notes": "",
+  "background_connection": "",
+  "focus_connection": "",
+  "creation_log": "",
+  "enable_alt_experience_points": false,
+  "campaign_name": "",
+  "use_full_descriptions_pdf_export": false,
+  "allowed_cypher_kind": "Any",
+  "only_search_my_genre": true,
+  "max_allowed_cypher_power": "Any",
+  "focus_tree": {
+    "name": "Works for a Living",
+    "abilities": [
+      {
+        "cost": null,
+        "name": "Handy",
+        "pool": [],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.wDHwTPOr",
+        "connections": [
+          "Endurance",
+          "Fitting In"
+        ],
+        "description": "You're trained in crafting. Anytime you gain resource points, you gain 1 additional point, but that point can only be spent on repairing or crafting. Enabler.",
+        "additional_cost": "",
+        "short_description": "You're trained in crafting."
+      },
+      {
+        "cost": 2,
+        "name": "Fitting In",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.jIG0SgGk",
+        "connections": [
+          "Endurance",
+          "Danger Instinct",
+          "Muscles of Iron"
+        ],
+        "description": "You can blend in among any intelligent creatures other than the upper classes or the authorities. Working or common people can still see you, but those of level 3 or less attach no importance to your presence. If a higher-level creature notices you, you can attempt an Intellect task against their level to retain your unimportant-seeming status. This effect ends if you do something to call attention to your presence or position-attacking, using an ability, moving a large object, and so on-or if you use a ten-minute or longer recovery. Action to initiate.",
+        "additional_cost": "",
+        "short_description": "You can blend in among any intelligent creatures other than the upper classes or the authorities."
+      },
+      {
+        "cost": 2,
+        "name": "Muscles of Iron",
+        "pool": [
+          "Might"
+        ],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.GmV62cp4",
+        "connections": [
+          "Danger Instinct"
+        ],
+        "description": "Until you use a ten-minute or longer recovery, all Might actions other than attack rolls that you attempt are eased. Enabler.",
+        "additional_cost": "",
+        "short_description": "Until you use a ten-minute or longer recovery, all Might actions other than attack rolls that you attempt are eased."
+      },
+      {
+        "cost": null,
+        "name": "Endurance",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.XR2oR1so",
+        "connections": [
+          "Eye for Detail",
+          "Improvise"
+        ],
+        "description": "Any duration dealing with physical actions is either doubled or halved, whichever is better for you. For example, if the typical person can hold their breath for thirty seconds, you can hold it for one minute. If the typical person can march for four hours without stopping, you can do so for eight hours. In terms of harmful effects, if a poison paralyzes its victims for one minute, you are paralyzed for thirty seconds. The minimum duration is always one round. Enabler.",
+        "additional_cost": "",
+        "short_description": "Any duration dealing with physical actions is either doubled or halved, whichever is better for you."
+      },
+      {
+        "cost": 3,
+        "name": "Danger Instinct",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.rWxasZdt",
+        "connections": [
+          "Eye for Detail",
+          "Improvise"
+        ],
+        "description": "If you are attacked by surprise, whether by a creature, a device, or simply an environmental hazard (such as a tree falling on you), you can move an immediate distance before the attack occurs. If moving prevents the attack, you are safe. If the attack can still potentially affect you-if the attacking creature can move to keep pace, if the attack fills an area too big to escape, and so on-your defense against it is eased. Enabler.",
+        "additional_cost": "",
+        "short_description": "If you are attacked by surprise, whether by a creature, a device, or simply an environmental hazard (such as a tree falling on you), you can move an immediate distance before the attack occurs."
+      },
+      {
+        "cost": 2,
+        "name": "Eye for Detail",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Five minutes to explore the area or object",
+        "content_id": "ccb.ability.CmMusEbQ",
+        "connections": [
+          "Device Insight"
+        ],
+        "description": "When you spend five minutes or so thoroughly exploring an area no larger than a short distance in diameter or an object you have direct access to, you can ask the GM one question about the area or object. The GM must answer you truthfully. This ability resets when you use a ten-hour recovery. Five minutes to explore the area or object.",
+        "additional_cost": "",
+        "short_description": "When you spend five minutes or so thoroughly exploring an area no larger than a short distance in diameter or an object you have direct access to, you can ask the GM one question about the area or object."
+      },
+      {
+        "cost": 3,
+        "name": "Improvise",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.ldI8Xpy4",
+        "connections": [
+          "Hard-Won Resilience"
+        ],
+        "description": "If you aren't trained in a task, you can improvise to gain an asset on that task-a tool you cobble together, a sudden insight, or just dumb luck. The asset lasts until you use a ten-minute or longer recovery. Enabler.",
+        "additional_cost": "",
+        "short_description": "If you aren't trained in a task, you can improvise to gain an asset on that task-a tool you cobble together, a sudden insight, or just dumb luck."
+      },
+      {
+        "cost": 3,
+        "name": "Device Insight",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 4,
+        "activation": "Action",
+        "content_id": "ccb.ability.uhtqbh1L",
+        "connections": [
+          "Polymath"
+        ],
+        "description": "When examining any unknown, alien, supernatural, or high-technology device, you can ask the GM one question to gain an idea of its capabilities, how it functions, how it can be activated or deactivated, what its weaknesses are (if any), how it can be repaired, or any other similar query. This insight is for difficult or strange things beyond those readily identified by using the appropriate knowledge or technical skill. Action.",
+        "additional_cost": "",
+        "short_description": "When examining any unknown, alien, supernatural, or high-technology device, you can ask the GM one question to gain an idea of its capabilities, how it functions, how it can be activated or deactivated, what its weaknesses are (if any), how it can be repaired, or any other similar query."
+      },
+      {
+        "cost": null,
+        "name": "Hard-Won Resilience",
+        "pool": [],
+        "tier": 4,
+        "effects": [
+          {
+            "kind": "wound_capacity",
+            "amount": 1,
+            "severity": "moderate"
+          }
+        ],
+        "activation": "Enabler",
+        "content_id": "ccb.ability.ZbDqBGEW",
+        "connections": [
+          "Polymath"
+        ],
+        "description": "Due to your experiences, you've been exposed to all sorts of terrible things and are developing a general resistance. You can take one more moderate wound than normal. Enabler.",
+        "additional_cost": "",
+        "short_description": "Due to your experiences, you've been exposed to all sorts of terrible things and are developing a general resistance."
+      },
+      {
+        "cost": null,
+        "name": "Polymath",
+        "pool": [],
+        "tier": 5,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.ljbGqHkN",
+        "connections": [
+          "Expert Handyman",
+          "On the Crew"
+        ],
+        "description": "When you roll on a task you're trained in (other than an attack or defense task) and your roll is less than a 12, treat the roll as a 12. (This means you don't get a GM intrusion if you roll a 1.) Effort: Increase the minimum number rolled for this ability by 3. At tier 3: The minimum number rolled for this ability increases to 15. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you roll on a task you're trained in (other than an attack or defense task) and your roll is less than a 12, treat the roll as a 12."
+      },
+      {
+        "cost": null,
+        "name": "Expert Handyman",
+        "pool": [],
+        "tier": 6,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.GrEsz7N3",
+        "description": "When you use resource points to craft, repair, or build something, the resulting object is superior to other objects of a similar kind. Work with the GM to determine exactly how that manifests, but typically they are 2 levels higher than they'd otherwise be. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you use resource points to craft, repair, or build something, the resulting object is superior to other objects of a similar kind."
+      },
+      {
+        "cost": 4,
+        "name": "On the Crew",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 6,
+        "activation": "Last action to initiate",
+        "content_id": "ccb.ability.ExMYpWuB",
+        "description": "While you are working with a team of at least two other allies, you give them a short pep talk and grant yourself and them one of the following abilities until you use a ten-minute or longer recovery. \n-  +1 damage on attacks \n-  Ignore the first minor wound they take \n-  Add +6 to their next recovery\nLast action to initiate.",
+        "additional_cost": "+",
+        "short_description": "While you are working with a team of at least two other allies, you give them a short pep talk and grant yourself and them one of the following abilities until you use a ten-minute or longer recovery."
+      }
+    ],
+    "content_id": "ccb.focus.wmCX0YuK",
+    "description": "You take great satisfaction in a job well done, whether it's coding, building houses, or mining asteroids.",
+    "genre_themes": [
+      "hard science fiction",
+      "space opera",
+      "superhero",
+      "real_world"
+    ],
+    "gm_intrusions": [
+      "Repairs sometimes fail",
+      "Wiring can be tricky to decipher and still carry an electrical charge",
+      "Some people are rude to those who work for a living"
+    ],
+    "additional_equipment": ""
+  },
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": false,
+    "nameStyle": "modern",
+    "hasSpecies": false,
+    "tierReward": "skill",
+    "damageTrack": false,
+    "trainedSkills": 3,
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard"
+  },
+  "campaign_id": "37007045-3c97-43b8-82a9-6038f106cbb5",
+  "focus_content_id": "ccb.focus.wmCX0YuK",
+  "descriptor_content_id": "ccb.descriptor.6jwTq6sT",
+  "created_in_campaign_id": "37007045-3c97-43b8-82a9-6038f106cbb5"
+}
