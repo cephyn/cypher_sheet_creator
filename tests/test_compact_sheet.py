@@ -129,3 +129,14 @@ class CompactSheetTests(unittest.TestCase):
             for i in range(40)]})
         with TemporaryDirectory() as tmp:
             self.assertGreaterEqual(len(render(data, tmp)), 2)
+
+    def test_cli_generates_pdfs_from_json(self):
+        import subprocess, sys
+        root = Path(__file__).resolve().parents[1]
+        with TemporaryDirectory() as tmp:
+            result = subprocess.run(
+                [sys.executable, "main.py", "-i", str(EXAMPLES), "-p", "*_character.json", "-o", tmp],
+                cwd=root, capture_output=True, text=True,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertEqual(len(list(Path(tmp).glob("*.pdf"))), 8, result.stdout)

@@ -9,6 +9,8 @@ from pathlib import Path
 from src.parser import CharacterSheetParser
 from src.pdf_generator import CypherCharacterSheetPDF
 from src.renderer import pdf_to_pngs, analyze_pdf_whitespace
+from src.json_loader import load_character
+from src.compact_pdf_generator import CompactSheetPDF
 import argparse
 
 
@@ -22,7 +24,7 @@ def _parse_args() -> argparse.Namespace:
         "--input",
         type=str,
         default="examples",
-        help="Input directory containing .txt files, or a single .txt file",
+        help="Input directory containing .txt or 2nd edition .json files, or a single .txt/.json file",
     )
     parser.add_argument(
         "-o",
@@ -36,7 +38,7 @@ def _parse_args() -> argparse.Namespace:
         "--pattern",
         type=str,
         default="*.txt",
-        help="Glob pattern to match input files when --input is a directory",
+        help='Glob pattern to match input files when --input is a directory (e.g. "*.json" for 2nd edition JSON)',
     )
     parser.add_argument(
         "--debug",
@@ -44,6 +46,12 @@ def _parse_args() -> argparse.Namespace:
         help="Generate debug PNG previews and whitespace metrics (slower)",
     )
     return parser.parse_args()
+
+
+def _make_generator(source: Path, data, pdf_path: Path):
+    if source.suffix.lower() == ".json":
+        return CompactSheetPDF(data, str(pdf_path))
+    return CypherCharacterSheetPDF(data, str(pdf_path))
 
 
 def main():
@@ -65,11 +73,11 @@ def main():
     # Resolve input files (directory glob or single file)
     if input_path.is_dir():
         text_files = list(input_path.glob(args.pattern))
-    elif input_path.is_file() and input_path.suffix.lower() == ".txt":
+    elif input_path.is_file() and input_path.suffix.lower() in (".txt", ".json"):
         text_files = [input_path]
     else:
         print(f"Input not found or unsupported: {input_path}")
-        print("Provide a directory of .txt files or a single .txt file path.")
+        print("Provide a directory of .txt/.json files or a single file.")
         sys.exit(1)
 
     if not text_files:
@@ -84,13 +92,12 @@ def main():
         print(f"Processing: {text_file.name}")
 
         try:
-            # Read the file
-            with open(text_file, "r", encoding="utf-8") as f:
-                content = f.read()
-
-            # Parse the character sheet
-            parser = CharacterSheetParser(content)
-            data = parser.parse()
+            if text_file.suffix.lower() == ".json":
+                data = load_character(text_file)
+            else:
+                with open(text_file, "r", encoding="utf-8") as f:
+                    content = f.read()
+                data = CharacterSheetParser(content).parse()
 
             # Paths and generation
             final_pdf_name = text_file.stem + ".pdf"
@@ -108,7 +115,7 @@ def main():
                     png_out_dir = png_debug_root / text_file.stem
 
                 # Generate to a temporary PDF first (so we can preview to PNG)
-                pdf_generator = CypherCharacterSheetPDF(data, str(tmp_pdf_path))
+                pdf_generator = _make_generator(text_file, data, tmp_pdf_path)
                 pdf_generator.generate()
 
                 # Create PNG previews and whitespace metrics
@@ -127,7 +134,7 @@ def main():
 
             else:
                 # Generate directly to final output (no debug assets)
-                pdf_generator = CypherCharacterSheetPDF(data, str(final_pdf_path))
+                pdf_generator = _make_generator(text_file, data, final_pdf_path)
                 pdf_generator.generate()
 
             print(f"  Generated: {final_pdf_path}")
