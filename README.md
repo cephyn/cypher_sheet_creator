@@ -80,6 +80,21 @@ When debug is enabled, PNGs are written to `<output>/png_debug/` and temporary P
 - Content flows in two columns (60/40 split) with denser spacing to reduce page count and empty areas.
 - Section headers are understated; long sections wrap and split across columns/pages cleanly.
 
+## 2nd Edition JSON (compact sheet)
+
+Cypher System 2nd edition character exports (`*_character.json`) are rendered as a compact, printer-friendly sheet:
+
+```bash
+python main.py -i json-examples -p "*_character.json"
+```
+
+`.json` files are detected automatically; `.txt` sheets keep using the original renderer. Add `--debug` for PNG previews.
+
+- **Contents**: name and identity, tier/effort/XP, recovery, Might/Speed/Intellect pools with edge and a "current" box, wound tracks, then three flowing columns: skills, attacks, armor & modifiers, special abilities, cyphers (with blank lines for unfilled slots), equipment, background and notes. Empty sections are omitted.
+- **Text selection**: abilities and cyphers show `short_description` when present, otherwise `description` (HTML is stripped); attacks show their `description`. Skills show only their name and training level, with no description. `__italic__` and `**bold**` markers in the text are rendered as emphasis.
+- **Auto font scaling**: the largest body size from 11pt down to 6.5pt that keeps the sheet on one page is used, so short characters get larger text.
+- **Overflow**: a second page is added only if the content does not fit at 6.5pt.
+
 ## Character Sheet Format
 
 The application expects text files with the following structure:

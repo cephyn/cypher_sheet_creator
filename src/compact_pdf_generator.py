@@ -1,5 +1,6 @@
 """Compact, printer-friendly one-page renderer for Cypher 2nd edition characters."""
 
+import re
 from io import BytesIO
 from typing import List
 from xml.sax.saxutils import escape
@@ -37,7 +38,7 @@ COLS = 3
 LEFT_W = 3.0 * inch
 WOUND_W = 2.45 * inch
 # Largest size that keeps the sheet on one page wins; 6.5 is the legibility floor.
-FONT_SIZES = (9.5, 9, 8.5, 8, 7.5, 7, 6.5)
+FONT_SIZES = (11, 10.5, 10, 9.5, 9, 8.5, 8, 7.5, 7, 6.5)
 
 
 class WritingLines(Flowable):
@@ -60,6 +61,20 @@ class WritingLines(Flowable):
         for i in range(self.count):
             y = self.height - (i + 1) * self.pitch
             self.canv.line(0, y, self.width, y)
+
+
+_BOLD_RE = re.compile(r"(?<![\w*])\*\*(?=\S)(.+?)(?<=\S)\*\*(?![\w*])")
+_ITALIC_RE = re.compile(r"(?<![\w_])__(?=\S)(.+?)(?<=\S)__(?![\w_])")
+
+
+def rich_text(text: str) -> str:
+    """Escape text for ReportLab, then turn __italic__ and **bold** markers into tags.
+
+    Unmatched markers are left as literal text.
+    """
+    html = escape(text)
+    html = _BOLD_RE.sub(r"<b>\1</b>", html)
+    return _ITALIC_RE.sub(r"<i>\1</i>", html)
 
 
 def _fit(text: str, font: str, size: float, width: float, floor: float = 6) -> float:
@@ -177,7 +192,7 @@ class CompactSheetPDF:
                 meta.append(w.distance)
             if w.mod:
                 meta.append(f"{w.mod:+d} to attack")
-            desc = f" {escape(w.description)}" if w.description else ""
+            desc = f" {rich_text(w.description)}" if w.description else ""
             weapons.append(para(f"<b>{escape(w.name)}</b> <i>({escape(', '.join(meta))})</i>{desc}"))
         block("Attacks", weapons)
 
@@ -191,11 +206,11 @@ class CompactSheetPDF:
             if a.activation:
                 meta.append(a.activation)
             meta_html = f" <i>({escape('; '.join(meta))})</i>" if meta else ""
-            abilities.append(para(f"<b>{escape(a.name)}</b>{meta_html} {escape(a.text)}"))
+            abilities.append(para(f"<b>{escape(a.name)}</b>{meta_html} {rich_text(a.text)}"))
         block("Special Abilities", abilities)
 
         cyphers = [
-            para(f"<b>{escape(c.name)}</b> <i>(Level {c.level}, {escape(c.kind)})</i> {escape(c.text)}")
+            para(f"<b>{escape(c.name)}</b> <i>(Level {c.level}, {escape(c.kind)})</i> {rich_text(c.text)}")
             for c in d.cyphers
         ]
         spare = min(3, max(0, d.cypher_limit - len(d.cyphers)))

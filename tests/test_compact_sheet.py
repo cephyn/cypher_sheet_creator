@@ -7,7 +7,7 @@ from pypdfium2 import PdfDocument
 import pypdfium2.raw as pdfium_raw
 
 from src.compact_pdf_generator import (
-    BAND_H, LEFT_W, MARGIN, PAGE_H, PAGE_W, WOUND_W, CompactSheetPDF,
+    BAND_H, FONT_SIZES, LEFT_W, MARGIN, PAGE_H, PAGE_W, WOUND_W, CompactSheetPDF, rich_text,
 )
 from src.json_loader import load_character, parse_character
 
@@ -49,12 +49,12 @@ class CompactSheetTests(unittest.TestCase):
     def test_long_background_paragraph_does_not_force_smaller_font(self):
         data = parse_character({"name": "T", "abilities": [
             {"name": f"Ability {i}", "description": "word " * 40, "cost": "2", "pool": "Might"}
-            for i in range(8)],
+            for i in range(3)],
             "background": " ".join(f"w{i}" for i in range(600))})
         with TemporaryDirectory() as tmp:
             doc, generator = render(data, tmp, with_generator=True)
             self.assertEqual(len(doc), 1)
-            self.assertEqual(generator.font_size, 9.5)
+            self.assertEqual(generator.font_size, FONT_SIZES[0])
 
     def test_shrink_path_picks_smaller_font_on_one_page(self):
         data = parse_character({"name": "T", "abilities": [
@@ -63,7 +63,8 @@ class CompactSheetTests(unittest.TestCase):
         with TemporaryDirectory() as tmp:
             doc, generator = render(data, tmp, with_generator=True)
             self.assertEqual(len(doc), 1)
-            self.assertLess(generator.font_size, 9.5)
+            self.assertLess(generator.font_size, FONT_SIZES[0])
+            self.assertGreaterEqual(generator.font_size, FONT_SIZES[-1])
 
     def test_long_identity_stays_clear_of_pool_boxes(self):
         data = parse_character({"name": "Bartholomew Maximilian Fitzgerald-Montgomery of Westmarch Keep",
@@ -122,6 +123,29 @@ class CompactSheetTests(unittest.TestCase):
             self.assertIn("A & B <x>", text)
             self.assertIn("R&D", text)
             self.assertIn("2 < 3 & more", text)
+
+    def test_font_sizes_are_descending_and_capped(self):
+        self.assertEqual(list(FONT_SIZES), sorted(FONT_SIZES, reverse=True))
+        self.assertLessEqual(FONT_SIZES[0], 11)
+
+    def test_rich_text_converts_emphasis_markers(self):
+        self.assertEqual(rich_text("a __player intrusion__ b"), "a <i>player intrusion</i> b")
+        self.assertEqual(rich_text("a **bold** b"), "a <b>bold</b> b")
+        self.assertEqual(rich_text("__a__ and __b__"), "<i>a</i> and <i>b</i>")
+
+    def test_rich_text_leaves_unmatched_markers_and_escapes_html(self):
+        for text in ("snake__case__name", "2 ** 3", "dangling __marker", "a ____ b", "x ** y ** z"):
+            self.assertEqual(rich_text(text), text, text)
+        self.assertEqual(rich_text("<b>__x__</b> & y"), "&lt;b&gt;<i>x</i>&lt;/b&gt; &amp; y")
+
+    def test_emphasis_renders_without_literal_markers(self):
+        data = parse_character({"name": "E", "abilities": [
+            {"name": "A", "description": "Call a __player intrusion__ and **act** now"}]})
+        with TemporaryDirectory() as tmp:
+            text = render(data, tmp)[0].get_textpage().get_text_bounded()
+            self.assertIn("player intrusion", text)
+            self.assertNotIn("__", text)
+            self.assertNotIn("**", text)
 
     def test_overflow_spills_to_second_page(self):
         data = parse_character({"name": "Big", "abilities": [
