@@ -1,0 +1,563 @@
+{
+  "export_version": 13,
+  "source_character_id": "4e9503d5-ad5c-4020-b32a-3683edd90c7b",
+  "name": "Kad Orviel",
+  "tier": 1,
+  "focus": "Hunts",
+  "genre": null,
+  "might": 10,
+  "money": 0,
+  "notes": "",
+  "speed": 16,
+  "effort": 1,
+  "skills": [
+    {
+      "name": "Athletics",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "Regular training has improved your physical fitness, making you better at climbing, jumping, running long distances, and swimming tasks.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Attacking: Medium Ranged",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Archer",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Initiative",
+      "asset": 0,
+      "expert": false,
+      "source": "Descriptor: Fast",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "Your reactions are honed, giving you skill in initiative tasks during combat.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Outdoor Survival",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You know the basics of hunting, trapping, fishing, and other ways to find (and prepare) game and vegetation for food, as well as locating drinkable water and shelter in wilderness areas.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Stealth",
+      "asset": 0,
+      "expert": false,
+      "source": "Species: Elf",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're adept at sneaking and hiding, staying out of sight, and keeping all noise of your presence to a minimum. (if in forested areas)",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Freely use light and medium weapons",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Archer",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": [
+        "light",
+        "medium"
+      ]
+    },
+    {
+      "name": "Freely use light armor",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Archer",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": [
+        "light"
+      ]
+    }
+  ],
+  "wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds_max": 3,
+    "minor_wounds_max": 5,
+    "moderate_wounds_max": 4
+  },
+  "cyphers": [
+    {
+      "form": "",
+      "kind": "Cypher",
+      "name": "Bleed",
+      "level": 4,
+      "power": "",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.SoZHrghW",
+      "description": "Your successful physical attack gives your foe a bleeding wound that inflicts an additional 3 damage (ignores armor) on your next turn. The foe can prevent this additional damage by using any ability that heals them or using their action to stop the bleeding. You can use this cypher before or after you roll. If you use Effort on the attack specifically for this cypher, the bleeding wound lasts an additional round for each level of Effort you use this way."
+    },
+    {
+      "form": "",
+      "kind": "Manifest Cypher",
+      "name": "Zone of Privacy",
+      "level": 6,
+      "power": "Low",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.AWruHJeW",
+      "description": "Until you use a one-hour or longer recovery, an area within immediate range of you becomes shielded against effects outside the area that attempt to see, hear, or otherwise sense what occurs inside. Any attempts to do so allow you to roll an Intellect defense task; success means the area appears as a blur to any sense applied.",
+      "display_name": "Amulet Of Nondetection"
+    }
+  ],
+  "species": "Elf",
+  "weapons": [
+    {
+      "mod": 0,
+      "name": "Bow",
+      "stat": "Speed",
+      "tags": [
+        "Arrows x24",
+        "Species bonus damage +1"
+      ],
+      "type": "Medium",
+      "skill": "practiced",
+      "damage": 5,
+      "distance": "Immediate"
+    }
+  ],
+  "abilities": [
+    {
+      "name": "No GM intrusion on a natural 1 for Intellect defense rolls",
+      "tier": 1,
+      "source": "Species: Elf",
+      "activation": "Enabler",
+      "description": ""
+    },
+    {
+      "name": "Expert Combatant",
+      "tier": 1,
+      "source": "Type: Archer",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.U5HlWS6p",
+      "description": "You are trained in a specific weapon attack of your choice, such as swords, axes, or bows; or in a broader category of attacks such as light bashing weapons, light bladed weapons, light ranged weapons, medium bashing weapons, medium bladed weapons, medium ranged weapons, and so on. At tier 2, you can choose to become specialized in the same attack method you chose at tier 1, but you must gain the skill normally (such as from a character advancement). At tier 6, you can become an expert in a specific attack method (either the one you chose at tier 1 or another weapon skill you're already specialized in), but you must gain the skill normally. Enabler. Chosen attack type: Medium ranged.",
+      "short_description": "You are trained in a specific weapon attack of your choice, such as swords, axes, or bows; or in a broader category of attacks such as light bashing weapons, light bladed weapons, light ranged weapons, medium bashing weapons, medium bladed weapons, medium ranged weapons, and so on. Chosen attack type: Medium ranged."
+    },
+    {
+      "cost": "2",
+      "name": "Overwatch",
+      "pool": "Speed",
+      "tier": 1,
+      "source": "Type: Archer",
+      "activation": "Action",
+      "content_id": "ccb.ability.IBMPTh6x",
+      "description": "You use a ranged weapon to target a limited area (such as a doorway, a hallway, or the eastern side of the clearing you're in); as soon as a viable target enters the area, you can attack them. This works like delaying, but you also negate any benefit the target would have from cover, position, surprise, range, illumination, or visibility. Your attack inflicts +1 damage. You can remain on overwatch as long as you wish, within reason. Alternatively, you can use this ability against a target already in the limited area on your turn. Action.",
+      "short_description": "You use a ranged weapon to target a limited area (such as a doorway, a hallway, or the eastern side of the clearing you're in); as soon as a viable target enters the area, you can attack them."
+    },
+    {
+      "cost": "2",
+      "name": "Quick Draw",
+      "pool": "Speed",
+      "tier": 1,
+      "source": "Type: Archer",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.nPOdHaNX",
+      "description": "If you take down a foe with your medium or heavy ranged attack, you can immediately make another attack on that same turn against a new foe within short range as an extra action on your turn. Enabler.",
+      "short_description": "If you take down a foe with your medium or heavy ranged attack, you can immediately make another attack on that same turn against a new foe within short range as an extra action on your turn."
+    },
+    {
+      "name": "Hunter’s Determination",
+      "tier": 1,
+      "source": "Focus: Hunts",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.nG54bMbH",
+      "description": "When you attack a foe and miss, you gain an asset on your attacks and defenses against that foe. If you miss them again, you gain a second asset against them. You lose these assets if you change targets or the combat ends. Enabler.",
+      "short_description": "When you attack a foe and miss, you gain an asset on your attacks and defenses against that foe."
+    },
+    {
+      "cost": "1",
+      "name": "Sneak Attack",
+      "pool": "Speed",
+      "tier": 1,
+      "source": "Focus: Hunts",
+      "activation": "First action",
+      "content_id": "ccb.ability.JcAfVG8E",
+      "description": "If you use a light weapon to attack a foe under one of the following conditions, your attack inflicts +5 damage. (This ability doesn't work with medium or heavy weapons.) You attack with surprise. An ally uses their action to ease your attack. Your foe's defenses are hindered due to some other ongoing direct distraction. Your foe is unable to take their next turn due to some disabling attack or situation. First action.",
+      "short_description": "If you use a light weapon to attack a foe under one of the following conditions, your attack inflicts +5 damage."
+    },
+    {
+      "name": "Inflict +1 damage with bows",
+      "tier": 1,
+      "source": "Species: Elf",
+      "activation": "Enabler",
+      "description": "Applied to Bow."
+    }
+  ],
+  "artifacts": [],
+  "intellect": 10,
+  "background": "",
+  "descriptor": "Fast",
+  "focus_tree": {
+    "name": "Hunts",
+    "abilities": [
+      {
+        "cost": null,
+        "name": "Hunter’s Determination",
+        "pool": [],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.nG54bMbH",
+        "connections": [
+          "Quarry",
+          "Fast Kill",
+          "Knowledge of Nature"
+        ],
+        "description": "When you attack a foe and miss, you gain an asset on your attacks and defenses against that foe. If you miss them again, you gain a second asset against them. You lose these assets if you change targets or the combat ends. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you attack a foe and miss, you gain an asset on your attacks and defenses against that foe."
+      },
+      {
+        "cost": null,
+        "name": "Knowledge of Nature",
+        "pool": [],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.LGOt9Jk1",
+        "connections": [
+          "Sneak Attack"
+        ],
+        "description": "While in the wilderness, you can always find edible food of some kind and potable water if it exists. Likewise, you can find medicinal herbs or natural remedies that grant you an asset on treatments to heal wounds, disease, or poison. Enabler.",
+        "additional_cost": "",
+        "short_description": "While in the wilderness, you can always find edible food of some kind and potable water if it exists."
+      },
+      {
+        "cost": 1,
+        "name": "Sneak Attack",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 1,
+        "activation": "First action",
+        "content_id": "ccb.ability.JcAfVG8E",
+        "connections": [
+          "Quarry",
+          "Fast Kill"
+        ],
+        "description": "If you use a light weapon to attack a foe under one of the following conditions, your attack inflicts +5 damage. (This ability doesn't work with medium or heavy weapons.) You attack with surprise. An ally uses their action to ease your attack. Your foe's defenses are hindered due to some other ongoing direct distraction. Your foe is unable to take their next turn due to some disabling attack or situation. First action.",
+        "additional_cost": "",
+        "short_description": "If you use a light weapon to attack a foe under one of the following conditions, your attack inflicts +5 damage."
+      },
+      {
+        "cost": 2,
+        "name": "Quarry",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 2,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.bo55yjrc",
+        "connections": [
+          "Poison Crafter",
+          "Horde Fighting"
+        ],
+        "description": "You pick a creature and focus your intention on pursuing them. Choose one creature you can see to become your quarry. You gain an asset on all tasks involving following, understanding, interacting with, attacking, or defending against your quarry. This asset includes hunting-related tasks, if appropriate, such as skinning, dressing, the best way to prepare and preserve any resulting game meat, and so on. You can have only one quarry at a time. Action to initiate.",
+        "additional_cost": "",
+        "short_description": "You pick a creature and focus your intention on pursuing them."
+      },
+      {
+        "cost": 2,
+        "name": "Fast Kill",
+        "pool": [
+          "Might",
+          "Speed"
+        ],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.PVdX1Lin",
+        "connections": [
+          "Horde Fighting",
+          "Awareness"
+        ],
+        "description": "When you hit with a melee or ranged attack, you deal an additional 4 damage. You can't use this ability in two consecutive rounds. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you hit with a melee or ranged attack, you deal an additional 4 damage."
+      },
+      {
+        "cost": null,
+        "name": "Poison Crafter",
+        "pool": [],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.ZbtnVY2w",
+        "connections": [
+          "Sprint and Grab"
+        ],
+        "description": "If you have about an hour, you can use your resources to craft one dose of poison you can use as a contact poison on a weapon. A weapon coated with the poison (requiring a Last action to carefully apply) inflicts an additional 2 damage until you use a one-hour or longer recovery. Your experience with poison gives you some additional related benefits. You gain an asset on detecting, identifying, and resisting poison. Your defense rolls against poison are eased, and you take 2 less Speed damage from poison (if the poison inflicts Speed damage) or reduce wounds from poison by one step (major to moderate, moderate to minor, minor to none). For example, if you are hit by an attack that adds a moderate wound from poison, you only take a minor wound from the poison. Enabler.",
+        "additional_cost": "",
+        "short_description": "If you have about an hour, you can use your resources to craft one dose of poison you can use as a contact poison on a weapon."
+      },
+      {
+        "cost": null,
+        "name": "Horde Fighting",
+        "pool": [],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.aPGVQ2Sr",
+        "connections": [
+          "Sprint and Grab",
+          "Better Sneak Attack"
+        ],
+        "description": "When two or more foes attack you at once in melee, you can use them against each other. Each round, choose whether you gain an asset to block and dodge rolls against them or to attack rolls against them. Enabler.",
+        "additional_cost": "",
+        "short_description": "When two or more foes attack you at once in melee, you can use them against each other."
+      },
+      {
+        "cost": 3,
+        "name": "Awareness",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Action",
+        "content_id": "ccb.ability.Vc8IUzAM",
+        "connections": [
+          "Better Sneak Attack"
+        ],
+        "description": "You become hyperaware of your surroundings until you use a ten-minute or longer recovery. You are aware of all living things within long range (including their general position). By using an action to concentrate, you can choose one of them and attempt to learn their general health and power level. Action.",
+        "additional_cost": "",
+        "short_description": "You become hyperaware of your surroundings until you use a ten-minute or longer recovery."
+      },
+      {
+        "cost": 2,
+        "name": "Sprint and Grab",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 4,
+        "activation": "Action",
+        "content_id": "ccb.ability.0gxMfpko",
+        "connections": [
+          "Hunter's Drive",
+          "Damage Dealer",
+          "Better Sneak Attack"
+        ],
+        "description": "You move a short distance and make a melee attack to grab a foe of your size or smaller. (Unlike a normal situation of taking an action and moving a short distance, this doesn't hinder your tasks.) A successful attack means you grab the foe and bring it to a halt if it was moving (this can be treated as a tackle, if appropriate). Action.",
+        "additional_cost": "",
+        "short_description": "You move a short distance and make a melee attack to grab a foe of your size or smaller."
+      },
+      {
+        "cost": null,
+        "name": "Better Sneak Attack",
+        "pool": [],
+        "tier": 4,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.ZdFZG4Us",
+        "connections": [
+          "Damage Dealer"
+        ],
+        "description": "When using Sneak Attack, you gain an asset on the attack. On your next turn, your target takes an additional 5 damage (ignores armor). The target can prevent this additional damage by taking a recovery, using any ability that heals it, or using its action to attend to the injury. Enabler.",
+        "prerequisites": [
+          "Sneak Attack"
+        ],
+        "additional_cost": "",
+        "short_description": "When using Sneak Attack, you gain an asset on the attack."
+      },
+      {
+        "cost": 5,
+        "name": "Hunter's Drive",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 5,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.9M4CBvK5",
+        "connections": [
+          "Multiple Quarries",
+          "Lethal Strike",
+          "Escape Plan"
+        ],
+        "description": "You gain greater prowess in the hunt. If your quarry is within 10 miles (16 km) of you, your movement rate is doubled if you are trying to reach them. You gain an additional asset on tasks related to your quarry. This ability lasts until you use a ten-minute or longer recovery. Enabler.",
+        "prerequisites": [
+          "Quarry"
+        ],
+        "additional_cost": "",
+        "short_description": "You gain greater prowess in the hunt."
+      },
+      {
+        "cost": null,
+        "name": "Damage Dealer",
+        "pool": [],
+        "tier": 5,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.k0NWs5VD",
+        "repeatable": {
+          "max_selections": 2
+        },
+        "connections": [
+          "Lethal Strike",
+          "Escape Plan"
+        ],
+        "description": "You've become better at killing with one kind of weapon. Choose one melee or ranged weapon. You inflict an additional 3 damage with this weapon. You can select this ability up to two times for any particular weapon (for a total of 6 damage). Enabler.",
+        "additional_cost": "",
+        "short_description": "You've become better at killing with one kind of weapon."
+      },
+      {
+        "cost": null,
+        "name": "Multiple Quarries",
+        "pool": [],
+        "tier": 6,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.6OpEITXI",
+        "description": "When you activate Quarry, you can select four creatures you can see to be your quarry instead of just one. Each additional quarry you select adds 2 Intellect to the cost of Quarry. Enabler.",
+        "prerequisites": [
+          "Quarry"
+        ],
+        "additional_cost": "",
+        "short_description": "When you activate Quarry, you can select four creatures you can see to be your quarry instead of just one."
+      },
+      {
+        "cost": 6,
+        "name": "Lethal Strike",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 6,
+        "activation": "Action",
+        "content_id": "ccb.ability.slLBtZtO",
+        "description": "With a swift and sudden melee or ranged weapon attack, you strike a foe in a vital spot. If you hit, you inflict an additional 7 damage. Action.",
+        "additional_cost": "",
+        "short_description": "With a swift and sudden melee or ranged weapon attack, you strike a foe in a vital spot."
+      },
+      {
+        "cost": null,
+        "name": "Escape Plan",
+        "pool": [],
+        "tier": 6,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.T1jTE6DH",
+        "description": "When you kill a foe, you can attempt a stealth task as an extra action on your turn to hide from anyone around, assuming that a suitable hiding place is nearby. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you kill a foe, you can attempt a stealth task as an extra action on your turn to hide from anyone around, assuming that a suitable hiding place is nearby."
+      }
+    ],
+    "content_id": "ccb.focus.9uDDLrZM",
+    "description": "You are a stalking hunter who excels at bringing down your selected quarry, whether person or beast.",
+    "genre_themes": [
+      "dungeon fantasy",
+      "swords & sorcery",
+      "epic fantasy",
+      "hard science fiction",
+      "space opera",
+      "postapocalypse",
+      "superhero",
+      "real_world"
+    ],
+    "gm_intrusions": [
+      "Your target notices you",
+      "The target isn't as vulnerable as it seemed",
+      "Someone reacts poorly to knowing you hunt"
+    ],
+    "additional_equipment": ""
+  },
+  "might_edge": 0,
+  "might_pool": 10,
+  "speed_edge": 1,
+  "speed_pool": 16,
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": true,
+    "nameStyle": "fantasy",
+    "hasSpecies": true,
+    "tierReward": "ability",
+    "damageTrack": false,
+    "rulebookOrder": false,
+    "trainedSkills": 2,
+    "focusAbilities": "chosen",
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard",
+    "supernaturalStress": false
+  },
+  "campaign_id": "1e5795a0-ec6b-422d-a9b8-064701f0c8e6",
+  "creation_log": "",
+  "data_version": 13,
+  "recovery_adj": 0,
+  "second_focus": "",
+  "campaign_name": "",
+  "might_defense": "practiced",
+  "shield_wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0
+  },
+  "speed_defense": "practiced",
+  "character_type": "Archer",
+  "intellect_edge": 0,
+  "intellect_pool": 10,
+  "armor_modifiers": "",
+  "might_pool_note": "",
+  "resource_points": 0,
+  "speed_pool_note": "",
+  "focus_connection": "",
+  "focus_content_id": "ccb.focus.9uDDLrZM",
+  "experience_points": 0,
+  "intellect_defense": "practiced",
+  "second_descriptor": "",
+  "tier_improvements": [
+    {
+      "edge": null,
+      "other": null,
+      "pools": null,
+      "skill": null,
+      "effort": null
+    }
+  ],
+  "focus_display_name": "",
+  "recovery_rest_time": 0,
+  "species_content_id": "ccb.species.TGEA7QQf",
+  "allowed_cypher_kind": "Any",
+  "equipment_rich_text": "A bow and quiver of 24 arrows\nappropriate clothing\na bag of light tools (which include tools for fletching arrows and extra bowstrings)\na backpack\na bedroll\n50 feet (16 m) of rope\na tent\na hand mirror\nthree torches\nrations and water for three days\na tinderbox\nenough extra currency to buy a moderately priced item.",
+  "intellect_pool_note": "",
+  "only_search_my_genre": true,
+  "species_display_name": "",
+  "alt_experience_points": 0,
+  "background_connection": "",
+  "descriptor_content_id": "ccb.descriptor.TAr0djkP",
+  "created_in_campaign_id": "1e5795a0-ec6b-422d-a9b8-064701f0c8e6",
+  "descriptor_display_name": "",
+  "cypher_carrying_capacity": 2,
+  "max_allowed_cypher_power": "Any",
+  "character_type_content_id": "ccb.type.fFOn9d4H",
+  "second_focus_display_name": "",
+  "character_type_display_name": "",
+  "enable_alt_experience_points": false,
+  "second_descriptor_display_name": "",
+  "use_full_descriptions_pdf_export": false
+}

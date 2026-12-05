@@ -1,0 +1,431 @@
+{
+  "export_version": 13,
+  "source_character_id": "0f92140c-960b-4ce3-818f-078015d5b26e",
+  "data_version": 13,
+  "name": "Tillingsworth",
+  "descriptor": "Skeptical",
+  "second_descriptor": "",
+  "species": "",
+  "character_type": "Doctor",
+  "focus": "Solves Mysteries",
+  "second_focus": "",
+  "genre": null,
+  "descriptor_display_name": "",
+  "second_descriptor_display_name": "",
+  "species_display_name": "",
+  "character_type_display_name": "",
+  "focus_display_name": "",
+  "second_focus_display_name": "",
+  "might": 9,
+  "might_pool": 9,
+  "might_edge": 0,
+  "might_defense": "practiced",
+  "might_pool_note": "",
+  "speed": 9,
+  "speed_pool": 9,
+  "speed_edge": 0,
+  "speed_defense": "practiced",
+  "speed_pool_note": "",
+  "intellect": 14,
+  "intellect_pool": 14,
+  "intellect_edge": 0,
+  "intellect_defense": "practiced",
+  "intellect_pool_note": "",
+  "tier": 1,
+  "effort": 1,
+  "experience_points": 0,
+  "alt_experience_points": 0,
+  "resource_points": 0,
+  "recovery_rest_time": 0,
+  "recovery_adj": 0,
+  "money": 0,
+  "cypher_carrying_capacity": 2,
+  "wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds_max": 3,
+    "minor_wounds_max": 3,
+    "moderate_wounds_max": 3
+  },
+  "shield_wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0
+  },
+  "skills": [
+    {
+      "name": "Biology",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You have a deep working knowledge of living systems, including animals, plants, and insects appropriate to your game's setting.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Healing",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're experienced in diagnosing and dealing with sickness, bruises, cuts, breaks, and other injuries, and are proficient with healing tasks. Your background might include a medical specialty such as nursing, dentistry, optometry, audiology, or something similar. Treatment uses this skill.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Identifying",
+      "asset": 0,
+      "expert": false,
+      "source": "Descriptor: Skeptical",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "Your analytical mind allows you to venture a guess regarding the origin of unfamiliar objects, texts, sounds, and so on.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Psychology",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're conversant with the study of behavior and therapies developed to address mental health.",
+      "specialized": false,
+      "is_proficiency": false
+    }
+  ],
+  "abilities": [
+    {
+      "cost": "2",
+      "name": "Sense Weakness",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Focus: Solves Mysteries",
+      "activation": "Action to initiate",
+      "content_id": "ccb.ability.oKRqf1Vb",
+      "description": "After observing a creature for one round, you know of any special weaknesses they may have and your attacks inflict an additional 1 damage against them. Action to initiate.",
+      "short_description": "After observing a creature for one round, you know of any special weaknesses they may have and your attacks inflict an additional 1 damage against them."
+    },
+    {
+      "cost": "3",
+      "name": "Sleuthing",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Focus: Solves Mysteries",
+      "activation": "Action",
+      "content_id": "ccb.ability.2MnGL0iL",
+      "description": "When you're tracking a target of interest, looking for anything out of the ordinary (such as a clue or a single piece of evidence) at the scene of interest, or otherwise attempting to learn something about a mystery, you can ask the GM one question about the task and get a very short helpful answer that might be obvious to the character, but not to the player who doesn't have their character's experience. Action.",
+      "short_description": "When you're tracking a target of interest, looking for anything out of the ordinary (such as a clue or a single piece of evidence) at the scene of interest, or otherwise attempting to learn something about a mystery, you can ask the GM one question about the task and get a very short helpful answer that might be obvious to the character, but not to the player who doesn't have their character's experience."
+    }
+  ],
+  "weapons": [
+    {
+      "mod": 0,
+      "cost": "",
+      "name": "Unarmed",
+      "tags": [],
+      "type": "Light",
+      "skill": "practiced",
+      "damage": 2,
+      "distance": "Immediate",
+      "activation": "",
+      "description": "Punches, kicks and other unarmed attacks count as a light weapon."
+    },
+    {
+      "mod": 0,
+      "cost": "",
+      "name": "Knife, simple",
+      "tags": [],
+      "type": "Light",
+      "skill": "practiced",
+      "damage": 2,
+      "distance": "Immediate",
+      "activation": "",
+      "description": "Light weapon; easily destroyed"
+    }
+  ],
+  "cyphers": [
+    {
+      "form": "",
+      "kind": "Cypher",
+      "name": "Amazing Effort",
+      "level": 4,
+      "power": "",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.FGpiah8R",
+      "description": "You add two __free levels of Effort__ to your task. You can use this cypher before or after you roll."
+    },
+    {
+      "form": "",
+      "kind": "Cypher",
+      "name": "Motivated Aid",
+      "level": 4,
+      "power": "",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.mJ3tozP7",
+      "description": "If you use your action to __help__ someone, they gain a total of three assets on their task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after they roll."
+    }
+  ],
+  "artifacts": [],
+  "tier_improvements": [
+    {
+      "edge": null,
+      "other": null,
+      "pools": null,
+      "skill": null,
+      "effort": null
+    }
+  ],
+  "equipment_rich_text": "Appropriate clothing\nA raincoat\nA used vehicle\nA smartphone\nA smartwatch or wireless earbuds\nA laptop or tablet computer\nA basic purse or wallet\nA sticky notes pad and pen\nA tin of breath fresheners\nA bottle of painkillers\nA penknife\nCurrency equivalent to a moderately priced item",
+  "armor_modifiers": "",
+  "background": "",
+  "notes": "",
+  "background_connection": "",
+  "focus_connection": "",
+  "creation_log": "",
+  "enable_alt_experience_points": false,
+  "campaign_name": "",
+  "use_full_descriptions_pdf_export": false,
+  "allowed_cypher_kind": "Any",
+  "only_search_my_genre": true,
+  "max_allowed_cypher_power": "Any",
+  "focus_tree": {
+    "name": "Solves Mysteries",
+    "abilities": [
+      {
+        "cost": 3,
+        "name": "Sleuthing",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Action",
+        "content_id": "ccb.ability.2MnGL0iL",
+        "connections": [
+          "Out of Harm's Way",
+          "Sense Weakness"
+        ],
+        "description": "When you're tracking a target of interest, looking for anything out of the ordinary (such as a clue or a single piece of evidence) at the scene of interest, or otherwise attempting to learn something about a mystery, you can ask the GM one question about the task and get a very short helpful answer that might be obvious to the character, but not to the player who doesn't have their character's experience. Action.",
+        "additional_cost": "",
+        "short_description": "When you're tracking a target of interest, looking for anything out of the ordinary (such as a clue or a single piece of evidence) at the scene of interest, or otherwise attempting to learn something about a mystery, you can ask the GM one question about the task and get a very short helpful answer that might be obvious to the character, but not to the player who doesn't have their character's experience."
+      },
+      {
+        "cost": 2,
+        "name": "Sense Weakness",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.oKRqf1Vb",
+        "connections": [
+          "Out of Harm's Way",
+          "Master of Disguise",
+          "Investigative Knack"
+        ],
+        "description": "After observing a creature for one round, you know of any special weaknesses they may have and your attacks inflict an additional 1 damage against them. Action to initiate.",
+        "additional_cost": "",
+        "short_description": "After observing a creature for one round, you know of any special weaknesses they may have and your attacks inflict an additional 1 damage against them."
+      },
+      {
+        "cost": 2,
+        "name": "Investigative Knack",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.nvxWvYJT",
+        "connections": [
+          "Master of Disguise"
+        ],
+        "description": "You have a keen eye for detail and can pick up subtle cues that indicate someone is lying or withholding information. When you study an area for clues or converse with (or interrogate) someone for information, if you roll a 9 or less on your perception, interaction, or recognizing motive task, treat the roll as a 9. (This means you don't get a GM intrusion if you roll a 1.) This ability lasts until you use a ten-minute or longer recovery. Effort: Increase the minimum number rolled for this ability by 3. At tier 3: The minimum number rolled for this ability increases to 12. Action to initiate.",
+        "additional_cost": "+",
+        "short_description": "You have a keen eye for detail and can pick up subtle cues that indicate someone is lying or withholding information."
+      },
+      {
+        "cost": 2,
+        "name": "Out of Harm's Way",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.31oY8lvI",
+        "connections": [
+          "Combat Prowess",
+          "Ditch Assumption"
+        ],
+        "description": "When you succeed on a dodge task, you can immediately move an immediate distance even though it's not your turn. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you succeed on a dodge task, you can immediately move an immediate distance even though it's not your turn."
+      },
+      {
+        "cost": 2,
+        "name": "Master of Disguise",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.Pu6xF6sL",
+        "connections": [
+          "Combat Prowess",
+          "Ditch Assumption"
+        ],
+        "description": "You can create a disguise as a Last action instead of the minute or more typically required. When you roll on a disguise task and your roll is less than a 6, treat the roll as a 6. (This means you don't get a GM intrusion if you roll a 1.) This ability renews when you take a recovery. Effort: Increase the minimum number rolled for this ability by 3. At tier 3: The minimum number rolled for this ability increases to 9. Enabler.",
+        "additional_cost": "+",
+        "short_description": "You can create a disguise as a Last action instead of the minute or more typically required."
+      },
+      {
+        "cost": null,
+        "name": "Combat Prowess",
+        "pool": [],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.ivAoUv97",
+        "connections": [
+          "Defend and Respond"
+        ],
+        "description": "You add +1 damage to one type of weapon attack of your choice: melee weapon attacks or ranged weapon attacks. Enabler.",
+        "additional_cost": "",
+        "short_description": "You add +1 damage to one type of weapon attack of your choice: melee weapon attacks or ranged weapon attacks."
+      },
+      {
+        "cost": 4,
+        "name": "Ditch Assumption",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Ten minutes to initiate",
+        "content_id": "ccb.ability.jqPWmM1W",
+        "connections": [
+          "Lead by Inquiry"
+        ],
+        "description": "After careful observation and investigation (questioning one or more NPCs on a topic, searching an area or a file, reassessing your prior beliefs, or similar activity), you gain clarity on a topic-the GM identifies one false assumption you have regarding your current investigation. For instance, if you have come to mistakenly believe a fact, the GM lets you know. Alternatively, if you have several possible suspects for a crime, the GM eliminates one. However, if you're not operating with false information or running down a red herring, and you don't have incorrect suspects to eliminate, you learn nothing. This ability renews after you take a ten-hour recovery. Ten minutes to initiate.",
+        "additional_cost": "",
+        "short_description": "After careful observation and investigation (questioning one or more NPCs on a topic, searching an area or a file, reassessing your prior beliefs, or similar activity), you gain clarity on a topic-the GM identifies one false assumption you have regarding your current investigation."
+      },
+      {
+        "cost": 3,
+        "name": "Defend and Respond",
+        "pool": [
+          "Might",
+          "Speed"
+        ],
+        "tier": 4,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.nNeLQRaY",
+        "connections": [
+          "Defuse Situation"
+        ],
+        "description": "If you block or dodge a melee attack, you can immediately make a melee attack against your attacker. You can't use this ability more than once per turn. Enabler.",
+        "additional_cost": "",
+        "short_description": "If you block or dodge a melee attack, you can immediately make a melee attack against your attacker."
+      },
+      {
+        "cost": null,
+        "name": "Lead by Inquiry",
+        "pool": [],
+        "tier": 4,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.fnZjEVKR",
+        "connections": [
+          "Defuse Situation"
+        ],
+        "description": "When you and any number of allies spend a ten-hour recovery together (yours or theirs), the allies are treated as if trained in perception and recognizing motive. This benefit remains while you remain within a long distance of them. The benefit is suspended at greater distances, but resumes automatically if you get within range. The benefit ends if you use a ten-hour recovery while away from the allies. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you and any number of allies spend a ten-hour recovery together (yours or theirs), the allies are treated as if trained in perception and recognizing motive."
+      },
+      {
+        "cost": 4,
+        "name": "Defuse Situation",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 5,
+        "activation": "Action",
+        "content_id": "ccb.ability.wsObainb",
+        "connections": [
+          "Infer Thoughts",
+          "Knowing the Unknown"
+        ],
+        "description": "During the course of an investigation, your questions sometimes elicit an angry or even violent response. Through dissembling, verbal distraction, or similar evasion, you prevent a living foe from attacking anyone or anything for one round if you succeed on a charm, deception, intimidation, or other interaction task. Action.",
+        "additional_cost": "",
+        "short_description": "During the course of an investigation, your questions sometimes elicit an angry or even violent response."
+      },
+      {
+        "cost": 4,
+        "name": "Infer Thoughts",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 6,
+        "activation": "Action to prepare; action to initiate",
+        "content_id": "ccb.ability.k4PG9a8b",
+        "description": "If you interact with or study a target of level 4 or less for at least a round, you gain so much insight into its surface thoughts that you're essentially reading its mind (no roll required), even if the subject doesn't want you to. You must be able to see the target. Once you have gained a sense of what it's thinking-through its body language, its speech, and what it does and doesn't say-you can continue to infer the target's surface thoughts until you use a ten-minute or longer recovery as long as you can still see and hear the target. Effort: Increase the maximum level of a target you can affect by 1. Action to prepare; action to initiate.",
+        "additional_cost": "+",
+        "short_description": "If you interact with or study a target of level 4 or less for at least a round, you gain so much insight into its surface thoughts that you're essentially reading its mind (no roll required), even if the subject doesn't want you to."
+      },
+      {
+        "cost": 6,
+        "name": "Knowing the Unknown",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 6,
+        "activation": "Action",
+        "content_id": "ccb.ability.81rZMcCM",
+        "description": "By accessing the resources appropriate to your character, you can ask the GM one question and get a general answer. The GM assigns a level to the question, so the more obscure the answer, the more difficult the task. Generally, knowledge that you could find by looking somewhere other than your current location is level 1, and obscure knowledge of the past is level 7. Gaining knowledge of the future is impossible. Action.",
+        "additional_cost": "",
+        "short_description": "By accessing the resources appropriate to your character, you can ask the GM one question and get a general answer."
+      }
+    ],
+    "content_id": "ccb.focus.o2jZje0o",
+    "description": "You're a master of deduction, using evidence to find the answer.",
+    "genre_themes": [
+      "hard science fiction",
+      "space opera",
+      "postapocalypse",
+      "superhero",
+      "real_world"
+    ],
+    "gm_intrusions": [
+      "Evidence disappears, red herrings confuse, and witnesses lie",
+      "Initial research can be faulty"
+    ],
+    "additional_equipment": ""
+  },
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": false,
+    "nameStyle": "modern",
+    "hasSpecies": false,
+    "tierReward": "skill",
+    "damageTrack": false,
+    "rulebookOrder": false,
+    "trainedSkills": 3,
+    "focusAbilities": "chosen",
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard",
+    "supernaturalStress": false
+  },
+  "campaign_id": "fa8825f7-e695-41ab-81a0-d370f8f4349a",
+  "focus_content_id": "ccb.focus.o2jZje0o",
+  "descriptor_content_id": "ccb.descriptor.h9PHEytF",
+  "created_in_campaign_id": "fa8825f7-e695-41ab-81a0-d370f8f4349a"
+}

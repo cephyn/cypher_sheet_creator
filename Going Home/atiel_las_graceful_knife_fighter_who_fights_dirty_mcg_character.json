@@ -1,0 +1,552 @@
+{
+  "export_version": 13,
+  "source_character_id": "74aa393f-5f64-4404-8aa6-3da0ca8e9314",
+  "name": "Atiel Las",
+  "tier": 1,
+  "focus": "Fights Dirty",
+  "genre": null,
+  "might": 9,
+  "money": 0,
+  "notes": "",
+  "speed": 17,
+  "effort": 1,
+  "skills": [
+    {
+      "name": "Attacking: Light Bladed",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Knife Fighter",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Crafting",
+      "asset": 0,
+      "expert": false,
+      "source": "Species: Gnome",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're well-versed in one aspect of crafting, as appropriate to your game's setting. Options include cooking; weaving; metalworking or blacksmithing; leatherworking; brewing, vinting, and/or distilling; woodworking; pottery; gun and ammunition smithing; or something else available for the genre.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Gymnastics",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "Regular training has improved your balance, easing your tasks to avoid losing your footing, as well as attempts to roll, dive, flip, and pull off similar feats that require grace and agility such as precision jumping, sprints, swinging from ropes or handholds, dancing, skiing, or ice skating.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Initiative",
+      "asset": 0,
+      "expert": false,
+      "source": "Descriptor: Graceful",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "Your reactions are honed, giving you skill in initiative tasks during combat.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Stealth",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're adept at sneaking and hiding, staying out of sight, and keeping all noise of your presence to a minimum.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Freely use all knives",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Knife Fighter",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": [
+        "all knives"
+      ]
+    },
+    {
+      "name": "Freely use light armor",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Knife Fighter",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": [
+        "light"
+      ]
+    },
+    {
+      "name": "Freely use light weapons",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Knife Fighter",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": [
+        "light"
+      ]
+    }
+  ],
+  "wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds_max": 3,
+    "minor_wounds_max": 6,
+    "moderate_wounds_max": 4
+  },
+  "cyphers": [
+    {
+      "form": "",
+      "kind": "Cypher",
+      "name": "Speed Replenisher",
+      "level": 4,
+      "power": "",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.IM6RAnh1",
+      "description": "You restore 4 points to your Speed Pool."
+    },
+    {
+      "form": "",
+      "kind": "Cypher",
+      "name": "Focus Fire",
+      "level": 4,
+      "power": "",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.jDIiiP5H",
+      "description": "If you attack a foe that your ally attacked this turn, you gain an asset on the attack, and if you hit you inflict an additional 5 damage. You can use this cypher before or after you roll."
+    }
+  ],
+  "species": "Gnome",
+  "weapons": [
+    {
+      "mod": 0,
+      "name": "Dagger x5",
+      "stat": "Speed",
+      "type": "Light",
+      "skill": "practiced",
+      "damage": 2,
+      "distance": "Immediate"
+    }
+  ],
+  "abilities": [
+    {
+      "name": "No GM intrusion on a natural 1 for dodge rolls",
+      "tier": 1,
+      "source": "Species: Gnome",
+      "activation": "Enabler",
+      "description": ""
+    },
+    {
+      "name": "Expert Combatant",
+      "tier": 1,
+      "source": "Type: Knife Fighter",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.MAbzcmIR",
+      "description": "You are trained in a specific weapon attack of your choice, such as swords, axes, or bows; or in a broader category of attacks such as light bashing weapons, light bladed weapons, light ranged weapons, medium bashing weapons, medium bladed weapons, medium ranged weapons, and so on. At tier 2, you can choose to become specialized in the same attack method you chose at tier 1, but you must gain the skill normally (such as from a character advancement). At tier 6, you can become an expert in a specific attack method (either the one you chose at tier 1 or another weapon skill you're already specialized in), but you must gain the skill normally. Enabler. Chosen attack type: Light bladed.",
+      "short_description": "You are trained in a specific weapon attack of your choice, such as swords, axes, or bows; or in a broader category of attacks such as light bashing weapons, light bladed weapons, light ranged weapons, medium bashing weapons, medium bladed weapons, medium ranged weapons, and so on. Chosen attack type: Light bladed."
+    },
+    {
+      "cost": "1",
+      "name": "Gut Ripper",
+      "pool": "Speed",
+      "tier": 1,
+      "source": "Type: Knife Fighter",
+      "activation": "Action",
+      "content_id": "ccb.ability.LVNrn9y5",
+      "description": "You attack with a knife in a way that has a greater risk of making an error but gains an additional benefit. Your GM intrusion range for this attack increases by 2 (from 1 on a d20 to 1-3 on a d20), but if you hit you can choose one of the following additional effects: Deep Slice: The foe takes +2 damage. Let Them Bleed: The wound bleeds; on your next turn, the foe takes 2 damage that ignores armor. Action.",
+      "short_description": "You attack with a knife in a way that has a greater risk of making an error but gains an additional benefit."
+    },
+    {
+      "cost": "3",
+      "name": "Hindering Throw",
+      "pool": "Speed",
+      "tier": 1,
+      "source": "Type: Knife Fighter",
+      "activation": "Action",
+      "content_id": "ccb.ability.NHwKRzEV",
+      "description": "Your successful ranged knife attack sticks in the target, catching in their clothing, their flesh, the floor, or another adjacent surface in a way that deals normal damage and hinders their tasks on their next turn. Action.",
+      "short_description": "Your successful ranged knife attack sticks in the target, catching in their clothing, their flesh, the floor, or another adjacent surface in a way that deals normal damage and hinders their tasks on their next turn."
+    },
+    {
+      "cost": "1",
+      "name": "Scratching and Kicking",
+      "pool": "Speed",
+      "tier": 1,
+      "source": "Focus: Fights Dirty",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.vpE3GjCV",
+      "description": "Your melee attack deals an additional 1 damage due to it including some combination of scratching, kicking, and/or biting. Enabler.",
+      "short_description": "Your melee attack deals an additional 1 damage due to it including some combination of scratching, kicking, and/or biting."
+    },
+    {
+      "cost": "2",
+      "name": "Go for the Eyes",
+      "pool": "Speed",
+      "tier": 1,
+      "source": "Focus: Fights Dirty",
+      "activation": "Action",
+      "content_id": "ccb.ability.3ryUuLJZ",
+      "description": "You attempt to injure your foe's eye, such as by gouging it or throwing dirt in their face. Make a hindered melee attack; success means their vision is impaired until you use a ten-minute or longer recovery, hindering their tasks that rely on sight (which is most tasks). Action.",
+      "short_description": "You attempt to injure your foe's eye, such as by gouging it or throwing dirt in their face."
+    },
+    {
+      "name": "Inflict +1 damage with light melee weapons",
+      "tier": 1,
+      "source": "Species: Gnome",
+      "activation": "Enabler",
+      "description": "Not auto-applied to Dagger."
+    }
+  ],
+  "artifacts": [],
+  "intellect": 10,
+  "background": "",
+  "descriptor": "Graceful",
+  "focus_tree": {
+    "name": "Fights Dirty",
+    "abilities": [
+      {
+        "cost": 1,
+        "name": "Scratching and Kicking",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.vpE3GjCV",
+        "connections": [
+          "Dirty Trick"
+        ],
+        "description": "Your melee attack deals an additional 1 damage due to it including some combination of scratching, kicking, and/or biting. Enabler.",
+        "additional_cost": "",
+        "short_description": "Your melee attack deals an additional 1 damage due to it including some combination of scratching, kicking, and/or biting."
+      },
+      {
+        "cost": 1,
+        "name": "Dirty Trick",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.Xymv45FD",
+        "connections": [
+          "When the Deal Bombs",
+          "Sneak Attack",
+          "Despite My Wounds",
+          "Go for the Eyes"
+        ],
+        "description": "You attempt to distract your foe (by getting them to look elsewhere, making a clumsy feint to set up your real strike, and so on) so you can follow up with an attack. Make an Intellect attack to deceive your foe; success means their defense against your melee attack this round is hindered. Because your foes catch on that you're tricky, each time after the first that you use this ability in a combat encounter, the Intellect attack is hindered by one step.\n\nInstead of following up with an attack, you can follow up with some other action, and if you succeed at an eased bluffing task against them, they don't realize what you did. For example, you could distract a foe and then press the button that opens all of the lion cages, throw an incriminating object into a trash can, or even attempt to pickpocket them.\n\nEnabler.",
+        "additional_cost": "",
+        "short_description": "You attempt to distract your foe (by getting them to look elsewhere, making a clumsy feint to set up your real strike, and so on) so you can follow up with an attack."
+      },
+      {
+        "cost": 2,
+        "name": "Go for the Eyes",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 1,
+        "activation": "Action",
+        "content_id": "ccb.ability.3ryUuLJZ",
+        "description": "You attempt to injure your foe's eye, such as by gouging it or throwing dirt in their face. Make a hindered melee attack; success means their vision is impaired until you use a ten-minute or longer recovery, hindering their tasks that rely on sight (which is most tasks). Action.",
+        "additional_cost": "",
+        "short_description": "You attempt to injure your foe's eye, such as by gouging it or throwing dirt in their face."
+      },
+      {
+        "cost": null,
+        "name": "When the Deal Bombs",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.805Y7zMU",
+        "connections": [
+          "Incapacitating Attack"
+        ],
+        "description": "There's always a risk that someone you deal with will try to turn on you. After successfully charming, deceiving, interacting positively with, or successfully using Fast Talk or a similar ability on a creature, if they become hostile to you within a day or so, you automatically reduce the wound severity of their first successful attack against you by one step. At tier 3: Instead of reducing the wound's severity, you ignore it completely (no damage). Enabler.",
+        "additional_cost": "",
+        "short_description": "There's always a risk that someone you deal with will try to turn on you."
+      },
+      {
+        "cost": 1,
+        "name": "Sneak Attack",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 2,
+        "activation": "First action",
+        "content_id": "ccb.ability.TYFHaL4s",
+        "connections": [
+          "Incapacitating Attack",
+          "Fast Kill"
+        ],
+        "description": "If you use a light weapon to attack a foe under one of the following conditions, your attack inflicts +5 damage. (This ability doesn't work with medium or heavy weapons.) You attack with surprise. An ally uses their action to ease your attack. Your foe's defenses are hindered due to some other ongoing direct distraction. Your foe is unable to take their next turn due to some disabling attack or situation. First action.",
+        "additional_cost": "",
+        "short_description": "If you use a light weapon to attack a foe under one of the following conditions, your attack inflicts +5 damage."
+      },
+      {
+        "cost": null,
+        "name": "Despite My Wounds",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.LEsNAzR8",
+        "connections": [
+          "Fast Kill"
+        ],
+        "description": "While you have two or more moderate wounds or one major wound, you get a free reroll on one action each round (as if you had spent 1 XP). Enabler.",
+        "additional_cost": "",
+        "short_description": "While you have two or more moderate wounds or one major wound, you get a free reroll on one action each round (as if you had spent 1 XP)."
+      },
+      {
+        "cost": 4,
+        "name": "Incapacitating Attack",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.PE6HJ5J3",
+        "connections": [
+          "Mind Games"
+        ],
+        "description": "Your successful attack also briefly incapacitates the target. Until you use a ten-minute or longer recovery (or until someone uses an action to give them aid), they are prone, unable to stand or crawl more than an immediate distance each round, and their defenses are hindered. Enabler.",
+        "additional_cost": "",
+        "short_description": "Your successful attack also briefly incapacitates the target."
+      },
+      {
+        "cost": 2,
+        "name": "Fast Kill",
+        "pool": [
+          "Might",
+          "Speed"
+        ],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.b42WvFnB",
+        "connections": [
+          "Feint"
+        ],
+        "description": "When you hit with a melee or ranged attack, you deal an additional 4 damage. You can't use this ability in two consecutive rounds. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you hit with a melee or ranged attack, you deal an additional 4 damage."
+      },
+      {
+        "cost": 4,
+        "name": "Mind Games",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 4,
+        "activation": "Action",
+        "content_id": "ccb.ability.RaXXrow6",
+        "connections": [
+          "Using the Environment"
+        ],
+        "description": "You use lies and trickery, mockery, and perhaps even hateful, obscene language against a foe that can understand you. If you succeed, the foe is confused, enraged, or otherwise distracted enough that they lose their next turn, and on the turn thereafter, their tasks are hindered. Action.",
+        "additional_cost": "",
+        "short_description": "You use lies and trickery, mockery, and perhaps even hateful, obscene language against a foe that can understand you."
+      },
+      {
+        "cost": 2,
+        "name": "Feint",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 4,
+        "activation": "Action",
+        "content_id": "ccb.ability.0C7zGLPf",
+        "connections": [
+          "Knock Out"
+        ],
+        "description": "If you use one action creating a misdirection or diversion, in the next round you can take advantage of your opponent's lowered defenses. Make a melee attack roll against that opponent. You gain an asset on this attack. If your attack is successful, it inflicts an additional 4 damage. Action.",
+        "additional_cost": "",
+        "short_description": "If you use one action creating a misdirection or diversion, in the next round you can take advantage of your opponent's lowered defenses."
+      },
+      {
+        "cost": 4,
+        "name": "Using the Environment",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 5,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.Myf8hRsA",
+        "connections": [
+          "Twisting the Knife",
+          "Lethal Strike"
+        ],
+        "description": "You can use the environment to your advantage. If there is something within immediate distance that plausibly could provide cover (a table, chandelier, banister, second foe, and so on), you have cover and an asset on your melee attacks. It is a routine task (no roll required) for you to move anywhere that it is physically possible for you to reach as part of normal movement, climbing, or jumping, and you ignore obstacles and difficult terrain when you do so. For example, you could climb up a tapestry to a balcony or slide down a ship's sail, but not slip through an arrow slit or enter a locked cage. This ability lasts until you use a ten-minute or longer recovery. Enabler.",
+        "additional_cost": "",
+        "short_description": "You can use the environment to your advantage."
+      },
+      {
+        "cost": 5,
+        "name": "Knock Out",
+        "pool": [
+          "Might"
+        ],
+        "tier": 5,
+        "activation": "Action",
+        "content_id": "ccb.ability.ugREIIXk",
+        "connections": [
+          "Twisting the Knife",
+          "Lethal Strike"
+        ],
+        "description": "Make a hindered melee attack against a foe of level 3 or lower. If the attack hits, instead of inflicting damage you knock them unconscious until you use a ten-minute or longer recovery (or someone uses an action to bring them back around). Effort: Increase the maximum level of the foe you can affect by 1. Action.",
+        "additional_cost": "+",
+        "short_description": "Make a hindered melee attack against a foe of level 3 or lower."
+      },
+      {
+        "cost": 4,
+        "name": "Twisting the Knife",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 6,
+        "activation": "Action",
+        "content_id": "ccb.ability.8lwWtymc",
+        "description": "If you've hit a foe with a melee weapon in this combat, you automatically hit them again with that same weapon (no roll required), dealing normal damage. You can't use this ability with a special attack or if you want to use Effort to increase damage, but abilities that automatically affect your damage do apply to this attack. Action.",
+        "additional_cost": "",
+        "short_description": "If you've hit a foe with a melee weapon in this combat, you automatically hit them again with that same weapon (no roll required), dealing normal damage."
+      },
+      {
+        "cost": 6,
+        "name": "Lethal Strike",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 6,
+        "activation": "Action",
+        "content_id": "ccb.ability.teRSGzxs",
+        "description": "With a swift and sudden melee or ranged weapon attack, you strike a foe in a vital spot. If you hit, you inflict an additional 7 damage. Action.",
+        "additional_cost": "",
+        "short_description": "With a swift and sudden melee or ranged weapon attack, you strike a foe in a vital spot."
+      }
+    ],
+    "content_id": "ccb.focus.aM2mUJ3I",
+    "description": "You'll do anything to win a fight: bite, scratch, kick, trick, and worse.",
+    "genre_themes": [
+      "dungeon fantasy",
+      "swords & sorcery",
+      "epic fantasy",
+      "hard science fiction",
+      "space opera",
+      "postapocalypse",
+      "superhero",
+      "real_world"
+    ],
+    "gm_intrusions": [
+      "People look poorly upon those who cheat or fight without honor",
+      "Sometimes a dirty trick backfires"
+    ],
+    "additional_equipment": ""
+  },
+  "might_edge": 0,
+  "might_pool": 9,
+  "speed_edge": 1,
+  "speed_pool": 17,
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": true,
+    "nameStyle": "fantasy",
+    "hasSpecies": true,
+    "tierReward": "ability",
+    "damageTrack": false,
+    "rulebookOrder": false,
+    "trainedSkills": 2,
+    "focusAbilities": "chosen",
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard",
+    "supernaturalStress": false
+  },
+  "campaign_id": "1e5795a0-ec6b-422d-a9b8-064701f0c8e6",
+  "creation_log": "",
+  "data_version": 13,
+  "recovery_adj": 0,
+  "second_focus": "",
+  "campaign_name": "",
+  "might_defense": "practiced",
+  "shield_wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0
+  },
+  "speed_defense": "practiced",
+  "character_type": "Knife Fighter",
+  "intellect_edge": 0,
+  "intellect_pool": 10,
+  "armor_modifiers": "",
+  "might_pool_note": "",
+  "resource_points": 0,
+  "speed_pool_note": "",
+  "focus_connection": "",
+  "focus_content_id": "ccb.focus.aM2mUJ3I",
+  "experience_points": 0,
+  "intellect_defense": "practiced",
+  "second_descriptor": "",
+  "tier_improvements": [
+    {
+      "edge": null,
+      "other": null,
+      "pools": null,
+      "skill": null,
+      "effort": null
+    }
+  ],
+  "focus_display_name": "",
+  "recovery_rest_time": 0,
+  "species_content_id": "ccb.species.r6f5V8BS",
+  "allowed_cypher_kind": "Any",
+  "equipment_rich_text": "Five daggers\nappropriate clothing\na backpack\na bedroll\n50 feet (16 m) of rope\na knife belt\nthree torches\nrations and water for three days\na tinderbox\nenough extra currency to buy a moderately priced item.",
+  "intellect_pool_note": "",
+  "only_search_my_genre": true,
+  "species_display_name": "",
+  "alt_experience_points": 0,
+  "background_connection": "",
+  "descriptor_content_id": "ccb.descriptor.jjKkiUg6",
+  "created_in_campaign_id": "1e5795a0-ec6b-422d-a9b8-064701f0c8e6",
+  "descriptor_display_name": "",
+  "cypher_carrying_capacity": 2,
+  "max_allowed_cypher_power": "Any",
+  "character_type_content_id": "ccb.type.lWINrG6x",
+  "second_focus_display_name": "",
+  "character_type_display_name": "",
+  "enable_alt_experience_points": false,
+  "second_descriptor_display_name": "",
+  "use_full_descriptions_pdf_export": false
+}

@@ -1,0 +1,434 @@
+{
+  "export_version": 13,
+  "source_character_id": "2c578344-d692-478a-b2ff-bfd331e6dd86",
+  "data_version": 13,
+  "name": "Tumblington",
+  "descriptor": "Guarded",
+  "second_descriptor": "",
+  "species": "",
+  "character_type": "Noble",
+  "focus": "Entertains",
+  "second_focus": "",
+  "genre": null,
+  "descriptor_display_name": "",
+  "second_descriptor_display_name": "",
+  "species_display_name": "",
+  "character_type_display_name": "",
+  "focus_display_name": "",
+  "second_focus_display_name": "",
+  "might": 9,
+  "might_pool": 9,
+  "might_edge": 0,
+  "might_defense": "practiced",
+  "might_pool_note": "",
+  "speed": 10,
+  "speed_pool": 10,
+  "speed_edge": 0,
+  "speed_defense": "practiced",
+  "speed_pool_note": "",
+  "intellect": 13,
+  "intellect_pool": 13,
+  "intellect_edge": 0,
+  "intellect_defense": "practiced",
+  "intellect_pool_note": "",
+  "tier": 1,
+  "effort": 1,
+  "experience_points": 0,
+  "alt_experience_points": 0,
+  "resource_points": 0,
+  "recovery_rest_time": 0,
+  "recovery_adj": 0,
+  "money": 0,
+  "cypher_carrying_capacity": 2,
+  "wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds_max": 3,
+    "minor_wounds_max": 3,
+    "moderate_wounds_max": 3
+  },
+  "shield_wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0
+  },
+  "skills": [
+    {
+      "name": "Charm",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You know how to interact with people to get them to react to you positively. In a disagreement, you're adept at getting them to agree with your position.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Deception",
+      "asset": 0,
+      "expert": false,
+      "source": "Descriptor: Guarded",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You are a capable liar, able to use speech and the written word to deceive and misinform others. Any truthful, positive social interaction is covered by charm. Any untruthful, positive social interaction is covered by deception. Any negative social interaction is covered by intimidation.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Perception",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You have a better chance to notice what others miss in a physical environment when searching an area, listening closely, or using some other sense to discover what's hidden or not obvious.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Philosophy",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're conversant with critically analyzing questions regarding existence, knowledge, ethics, and similar fundamental issues.",
+      "specialized": false,
+      "is_proficiency": false
+    }
+  ],
+  "abilities": [
+    {
+      "cost": "2",
+      "name": "Anecdote",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Focus: Entertains",
+      "activation": "Action to initiate; one minute to complete",
+      "content_id": "ccb.ability.uXdKsmem",
+      "description": "You can lift the spirits of a group of creatures and help them bond together by entertaining them with an uplifting or pointed anecdote. Choose one task (other than an attack or defense task) related to your anecdote. Until you use a one-hour or longer recovery, those who pay attention to your story are trained in that task. Alternatively, you can spend time interacting with a group of people within short range. As long as they are at least neutral toward you (rather than hostile), they become friendly toward you until you use a one-hour or longer recovery. Action to initiate; one minute to complete.",
+      "short_description": "You can lift the spirits of a group of creatures and help them bond together by entertaining them with an uplifting or pointed anecdote."
+    },
+    {
+      "cost": "2",
+      "name": "Inspiring Suggestion",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Focus: Entertains",
+      "activation": "First action",
+      "content_id": "ccb.ability.dDfizGe1",
+      "description": "When you make a helpful suggestion to an ally, they have a better chance of succeeding at what they're doing. Choose an ally who can see and understand you, then suggest a specific action for them to take, such as \"attack the leader\" or \"climb the wall.\" If the ally chooses to take that exact action, they gain two assets on that task. First action.",
+      "short_description": "When you make a helpful suggestion to an ally, they have a better chance of succeeding at what they're doing."
+    }
+  ],
+  "weapons": [
+    {
+      "mod": 0,
+      "cost": "",
+      "name": "Unarmed",
+      "tags": [],
+      "type": "Light",
+      "skill": "practiced",
+      "damage": 2,
+      "distance": "Immediate",
+      "activation": "",
+      "description": "Punches, kicks and other unarmed attacks count as a light weapon."
+    },
+    {
+      "mod": 0,
+      "cost": "",
+      "name": "Light handgun",
+      "tags": [],
+      "type": "Light",
+      "skill": "practiced",
+      "damage": 2,
+      "distance": "Short",
+      "activation": "",
+      "description": "Light weapon, short range"
+    }
+  ],
+  "cyphers": [
+    {
+      "form": "",
+      "kind": "Cypher",
+      "name": "Offensive Object Break",
+      "level": 4,
+      "power": "",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.NNKLfJ0n",
+      "description": "A common nearby object (one that is close enough for you to touch) harms a foe within immediate range of it, either by striking them or by breaking and its pieces hitting them. This automatically inflicts 4 damage if the foe's level is 4 or less, or 1 damage if the foe of level 5 or higher. This can't affect objects that are fixed in place or held by another creature. Explanation: You tipped over the vase. You smashed the glass pitcher. You shoved the sculpture."
+    },
+    {
+      "form": "",
+      "kind": "Cypher",
+      "name": "Improved Dodging",
+      "level": 4,
+      "power": "",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.WGvS3Io3",
+      "description": "You have three assets on your dodge task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after you roll."
+    }
+  ],
+  "artifacts": [],
+  "tier_improvements": [
+    {
+      "edge": null,
+      "other": null,
+      "pools": null,
+      "skill": null,
+      "effort": null
+    }
+  ],
+  "equipment_rich_text": "Appropriate clothing\nA raincoat\nA used vehicle\nA smartphone\nA smartwatch or wireless earbuds\nA laptop or tablet computer\nA basic purse or wallet\nA sticky notes pad and pen\nA tin of breath fresheners\nA bottle of painkillers\nA penknife\nCurrency equivalent to a moderately priced item",
+  "armor_modifiers": "",
+  "background": "",
+  "notes": "",
+  "background_connection": "",
+  "focus_connection": "",
+  "creation_log": "",
+  "enable_alt_experience_points": false,
+  "campaign_name": "",
+  "use_full_descriptions_pdf_export": false,
+  "allowed_cypher_kind": "Any",
+  "only_search_my_genre": true,
+  "max_allowed_cypher_power": "Any",
+  "focus_tree": {
+    "name": "Entertains",
+    "abilities": [
+      {
+        "cost": 2,
+        "name": "Inspiring Suggestion",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "First action",
+        "content_id": "ccb.ability.dDfizGe1",
+        "connections": [
+          "Inspiring Ease",
+          "Knowing the Audience"
+        ],
+        "description": "When you make a helpful suggestion to an ally, they have a better chance of succeeding at what they're doing. Choose an ally who can see and understand you, then suggest a specific action for them to take, such as \"attack the leader\" or \"climb the wall.\" If the ally chooses to take that exact action, they gain two assets on that task. First action.",
+        "additional_cost": "",
+        "short_description": "When you make a helpful suggestion to an ally, they have a better chance of succeeding at what they're doing."
+      },
+      {
+        "cost": 1,
+        "name": "Knowing the Audience",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Last action",
+        "content_id": "ccb.ability.v6yQkCCR",
+        "connections": [
+          "Inspiring Ease",
+          "Rising Courage",
+          "Anecdote"
+        ],
+        "description": "You ascertain the general mood of a group of people within short range. If they are trying to conceal that information, you may attempt a difficulty 3 task to learn the truth of their attitude. On the following round, you also gain an asset to a single recognizing motive task regarding one person in that group to gain more detail and information about that individual. Last action.",
+        "additional_cost": "",
+        "short_description": "You ascertain the general mood of a group of people within short range."
+      },
+      {
+        "cost": 2,
+        "name": "Anecdote",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Action to initiate; one minute to complete",
+        "content_id": "ccb.ability.uXdKsmem",
+        "connections": [
+          "Rising Courage"
+        ],
+        "description": "You can lift the spirits of a group of creatures and help them bond together by entertaining them with an uplifting or pointed anecdote. Choose one task (other than an attack or defense task) related to your anecdote. Until you use a one-hour or longer recovery, those who pay attention to your story are trained in that task. Alternatively, you can spend time interacting with a group of people within short range. As long as they are at least neutral toward you (rather than hostile), they become friendly toward you until you use a one-hour or longer recovery. Action to initiate; one minute to complete.",
+        "additional_cost": "",
+        "short_description": "You can lift the spirits of a group of creatures and help them bond together by entertaining them with an uplifting or pointed anecdote."
+      },
+      {
+        "cost": null,
+        "name": "Inspiring Ease",
+        "pool": [],
+        "tier": 2,
+        "activation": "Ten-hour recovery to initiate",
+        "content_id": "ccb.ability.X3c769Rf",
+        "connections": [
+          "Find Motivation"
+        ],
+        "description": "Through stories, songs, art, or other forms of entertainment, you inspire your allies. When you and any number of allies spend a ten-hour recovery together (yours or theirs), the allies are inspired by you. Once per day, each inspired ally can ease one task. This inspiration remains while you remain within a long distance of them. The inspiration is suspended at greater distances, but resumes automatically if you get within range. The inspiration ends if you use a ten-hour recovery while away from the ally. Ten-hour recovery to initiate.",
+        "additional_cost": "",
+        "short_description": "Through stories, songs, art, or other forms of entertainment, you inspire your allies."
+      },
+      {
+        "cost": 2,
+        "name": "Rising Courage",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.fKnzlvDq",
+        "connections": [
+          "Perfect Stranger"
+        ],
+        "description": "A target you choose within immediate range has an asset to their next Intellect defense task and next initiative task. Enabler.",
+        "additional_cost": "",
+        "short_description": "A target you choose within immediate range has an asset to their next Intellect defense task and next initiative task."
+      },
+      {
+        "cost": 3,
+        "name": "Find Motivation",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.AVoeuc8q",
+        "connections": [
+          "Calm",
+          "Captivate or Inspire"
+        ],
+        "description": "When your mind would be negatively affected by an effect of level 4 or less (psychic commands, illness, fear, boredom, mind control, and so on), you can ignore the effect. If the effect lasts for a while (such as fear or mind control), it has no power over you until you use a ten-minute or longer recovery. If the effect is instantaneous (such as a psychic blast that inflicts damage), it doesn't affect you at all. Effort: Increase the maximum effect level you can ignore by 1. Enabler.",
+        "additional_cost": "+",
+        "short_description": "When your mind would be negatively affected by an effect of level 4 or less (psychic commands, illness, fear, boredom, mind control, and so on), you can ignore the effect."
+      },
+      {
+        "cost": 3,
+        "name": "Perfect Stranger",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.GoVm1JCl",
+        "connections": [
+          "Calm",
+          "Captivate or Inspire"
+        ],
+        "description": "You completely throw yourself into a role, becoming almost unrecognizable until you use a one-hour or longer recovery. This often involves altering your voice, posture, accent, or clothing to \"sell\" this new guise. All tasks to pretend to be someone other than yourself are eased. Three times while this ability is active, if you use Effort on an interaction or knowledge task related to this role, you gain a free level of Effort. Action to initiate.",
+        "additional_cost": "",
+        "short_description": "You completely throw yourself into a role, becoming almost unrecognizable until you use a one-hour or longer recovery."
+      },
+      {
+        "cost": 3,
+        "name": "Calm",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 4,
+        "activation": "Action",
+        "content_id": "ccb.ability.hz0duepT",
+        "connections": [
+          "Willing Sacrifice"
+        ],
+        "description": "If you succeed on an Intellect attack against a living foe who can see and hear you, you prevent them from attacking anyone or anything for one round by way of your jokes, song, or other performance. Action.",
+        "additional_cost": "",
+        "short_description": "If you succeed on an Intellect attack against a living foe who can see and hear you, you prevent them from attacking anyone or anything for one round by way of your jokes, song, or other performance."
+      },
+      {
+        "cost": null,
+        "name": "Captivate or Inspire",
+        "pool": [],
+        "tier": 4,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.5tVyMLbK",
+        "connections": [
+          "Willing Sacrifice"
+        ],
+        "description": "You can use this ability in one of two ways. Captivate: Your words keep the attention of all NPCs in immediate range that hear them for as long as you speak, if you succeed on a persuasion, deception, or intimidation skill roll against a difficulty level equal to the highest level of an NPC in the crowd. Inspire: Your words inspire all NPCs that hear them, allowing them to perform tasks as if one level higher until you use a one-hour or longer recovery. In either case, you choose which NPCs are affected. If anyone in the crowd is attacked while you're trying to speak to them, you lose the crowd's attention. Action to initiate.",
+        "additional_cost": "",
+        "short_description": "You can use this ability in one of two ways. Keep nearby NPCs' attention or inspire them to act as if one level higher."
+      },
+      {
+        "cost": null,
+        "name": "Willing Sacrifice",
+        "pool": [],
+        "tier": 5,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.jqAXvDpd",
+        "connections": [
+          "Master Entertainer",
+          "Vindictive Performance"
+        ],
+        "description": "When you successfully draw the attack or take the attack meant for another character and you fail to dodge or block the attack, reduce the severity of the attack's wound by one step (major to moderate, moderate to minor, minor to none). You can draw or take more than one attack in a given round if all of the attacks were meant for one target. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you successfully draw the attack or take the attack meant for another character and you fail to dodge or block the attack, reduce the severity of the attack's wound by one step (major to moderate, moderate to minor, minor to none)."
+      },
+      {
+        "cost": null,
+        "name": "Master Entertainer",
+        "pool": [],
+        "tier": 6,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.uIyWKhq9",
+        "description": "Your allies affected by Inspiring Ease can ease a second task each day, or ease one task by two steps instead of just one. Enabler.",
+        "prerequisites": [
+          "Inspiring Ease"
+        ],
+        "additional_cost": "",
+        "short_description": "Your allies affected by Inspiring Ease can ease a second task each day, or ease one task by two steps instead of just one."
+      },
+      {
+        "cost": 5,
+        "name": "Vindictive Performance",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 6,
+        "activation": "One or more actions to initiate",
+        "content_id": "ccb.ability.G8MWfxkN",
+        "description": "When you tell a joke, perform a song or poem, draw a picture, relate an anecdote, or otherwise provide entertainment, you can select one creature within short range who is able to understand you. During your performance, you heap indirect but biting derision on this creature. If you succeed, the creature doesn't realize that they've become the victim of your performance until you wrap up the entertainment at a moment you choose in a way that strikes home. The creature takes 6 Intellect damage (ignores armor) and loses their next turn. One or more actions to initiate.",
+        "additional_cost": "",
+        "short_description": "When you tell a joke, perform a song or poem, draw a picture, relate an anecdote, or otherwise provide entertainment, you can select one creature within short range who is able to understand you."
+      }
+    ],
+    "content_id": "ccb.focus.aw9eler8",
+    "description": "You perform, mostly for the benefit of others.",
+    "genre_themes": [
+      "dungeon fantasy",
+      "swords & sorcery",
+      "epic fantasy",
+      "hard science fiction",
+      "space opera",
+      "postapocalypse",
+      "superhero",
+      "real_world"
+    ],
+    "gm_intrusions": [
+      "The audience is annoyed or offended",
+      "Musical instruments break",
+      "Paints dry in their pots",
+      "The words to a poem or song are forgotten"
+    ],
+    "additional_equipment": ""
+  },
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": false,
+    "nameStyle": "modern",
+    "hasSpecies": false,
+    "tierReward": "skill",
+    "damageTrack": false,
+    "rulebookOrder": false,
+    "trainedSkills": 3,
+    "focusAbilities": "chosen",
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard",
+    "supernaturalStress": false
+  },
+  "campaign_id": "fa8825f7-e695-41ab-81a0-d370f8f4349a",
+  "focus_content_id": "ccb.focus.aw9eler8",
+  "descriptor_content_id": "ccb.descriptor.HMssEu6O",
+  "created_in_campaign_id": "fa8825f7-e695-41ab-81a0-d370f8f4349a"
+}

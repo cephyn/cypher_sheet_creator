@@ -1,0 +1,467 @@
+{
+  "export_version": 13,
+  "source_character_id": "f1630353-77f1-4dda-8cb0-a2635593c2be",
+  "name": "Naras Loilurv",
+  "tier": 1,
+  "focus": "Wears a Sheen of Ice",
+  "genre": null,
+  "might": 10,
+  "money": 0,
+  "notes": "",
+  "speed": 13,
+  "effort": 1,
+  "skills": [
+    {
+      "name": "Escaping",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're talented at slipping restraints, squeezing through bars, breaking the grip of a creature holding you, pulling free from sucking quicksand, or some similar circumstance.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Gymnastics",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "Regular training has improved your balance, easing your tasks to avoid losing your footing, as well as attempts to roll, dive, flip, and pull off similar feats that require grace and agility such as precision jumping, sprints, swinging from ropes or handholds, dancing, skiing, or ice skating.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Intimidation",
+      "asset": 0,
+      "expert": false,
+      "source": "Species: Dragonfolk",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're good at swaying others with threatening words and/or fearsome presence. (except against other dragonfolk and dragons)",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Stealth",
+      "asset": 0,
+      "expert": false,
+      "source": "Descriptor: Mysterious",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're adept at sneaking and hiding, staying out of sight, and keeping all noise of your presence to a minimum.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Cannot freely use any armor",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Monk",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": []
+    },
+    {
+      "name": "Freely use light weapons",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Monk",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": [
+        "light"
+      ]
+    }
+  ],
+  "wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds_max": 3,
+    "minor_wounds_max": 6,
+    "moderate_wounds_max": 4
+  },
+  "cyphers": [
+    {
+      "form": "",
+      "kind": "Manifest Cypher",
+      "name": "Gravity Bomb",
+      "level": 6,
+      "power": "Advanced",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.IKp1eAW1",
+      "description": "Creates an immediate-radius explosion of increased gravity up to a short distance away. Make separate Speed attacks against each creature in the area. Success means they take 3 damage, are knocked to the ground, and can't take physical actions for one round. Failure means they still take 1 damage but are not knocked down and can act normally.",
+      "display_name": "Lodestone"
+    },
+    {
+      "form": "",
+      "kind": "Manifest Cypher",
+      "name": "Frost Wall",
+      "level": 6,
+      "power": "Medium",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.MBjsNTgy",
+      "description": "You create a wall of swirling frost up to a short distance away, lasting until you use a ten-minute or longer recovery. The wall is up to 30 feet by 30 feet by 1 foot (9 m by 9 m by 30 cm) and it conforms to the space available. Anything passing through it takes 3 damage.",
+      "display_name": "Frost Diamond"
+    }
+  ],
+  "species": "Dragonfolk",
+  "weapons": [],
+  "abilities": [
+    {
+      "name": "No GM intrusion on a natural 1 for block tasks",
+      "tier": 1,
+      "source": "Species: Dragonfolk",
+      "activation": "Enabler",
+      "description": ""
+    },
+    {
+      "cost": "2",
+      "name": "Flurry",
+      "pool": "Speed",
+      "tier": 1,
+      "source": "Type: Monk",
+      "activation": "Action",
+      "content_id": "ccb.ability.624JlhTA",
+      "description": "After making a light unarmed attack, as an extra action on your turn you make another light unarmed attack against the same target or a different one. At tier 3, you can make a third light unarmed attack as a third action on your turn. Note: A few character abilities allow you to treat your unarmed attack as a medium weapon instead of a light weapon. You can't use Flurry with a medium unarmed attack. Action.",
+      "short_description": "After making a light unarmed attack, as an extra action on your turn you make another light unarmed attack against the same target or a different one."
+    },
+    {
+      "cost": "2",
+      "name": "Nimble",
+      "pool": "Speed",
+      "tier": 1,
+      "source": "Type: Monk",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.oQIyIvh2",
+      "description": "As a First action, you move up to a short distance and then can take another First action, such as attacking with a light weapon or opening a door (the movement happens before the First action, not the other way around). (Unlike a normal situation of taking an action and moving a short distance, this movement doesn't hinder your tasks.) Enabler.",
+      "short_description": "As a First action, you move up to a short distance and then can take another First action, such as attacking with a light weapon or opening a door (the movement happens before the First action, not the other way around)."
+    },
+    {
+      "name": "No Need for Weapons",
+      "tier": 1,
+      "source": "Type: Monk",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.JGGlwld2",
+      "description": "Your unarmed attacks (such as punches, kicks, elbows, or knees) inflict an additional 2 damage. Enabler.",
+      "short_description": "Your unarmed attacks (such as punches, kicks, elbows, or knees) inflict an additional 2 damage."
+    },
+    {
+      "cost": "1",
+      "name": "Lower Temperature",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Focus: Wears a Sheen of Ice",
+      "activation": "Action to initiate",
+      "content_id": "ccb.ability.WHEZHr1F",
+      "description": "You can make it up to 20 degrees cooler in an immediate area until you make a ten-minute or longer recovery (this reduces wound severity from warm temperature environments by two steps). This effect is centered on you and moves with you. Action to initiate.",
+      "short_description": "You can make it up to 20 degrees cooler in an immediate area until you make a ten-minute or longer recovery (this reduces wound severity from warm temperature environments by two steps)."
+    },
+    {
+      "cost": "1",
+      "name": "Ice Armor",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Focus: Wears a Sheen of Ice",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.PoqRuFKi",
+      "description": "You cover your body in a sheen of ice until you use a ten-minute or longer recovery, easing your Might defense rolls to block attacks. In addition, reduce the severity of wounds from cold and ice effects used against you by one step (major to moderate, moderate to minor, minor to none). For example, if you are hit by a blast of cold that causes a moderate wound, you instead take a minor wound. You can make a \"cold touch\" light unarmed attack against a foe, inflicting 2 cold damage from the ice armor if your attack succeeds. Enabler.",
+      "short_description": "You cover your body in a sheen of ice until you use a ten-minute or longer recovery, easing your Might defense rolls to block attacks."
+    },
+    {
+      "name": "Choose an energy (acid, cold, fire, etc.); you inflict +1 damage when attacking with this energy",
+      "tier": 1,
+      "source": "Species: Dragonfolk",
+      "activation": "Enabler",
+      "description": "Choice: cold. No selected weapon to auto-apply."
+    }
+  ],
+  "artifacts": [],
+  "intellect": 13,
+  "background": "",
+  "descriptor": "Mysterious",
+  "focus_tree": {
+    "name": "Wears a Sheen of Ice",
+    "abilities": [
+      {
+        "cost": 1,
+        "name": "Lower Temperature",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.WHEZHr1F",
+        "connections": [
+          "Ice Slide",
+          "Ice Armor"
+        ],
+        "description": "You can make it up to 20 degrees cooler in an immediate area until you make a ten-minute or longer recovery (this reduces wound severity from warm temperature environments by two steps). This effect is centered on you and moves with you. Action to initiate.",
+        "additional_cost": "",
+        "short_description": "You can make it up to 20 degrees cooler in an immediate area until you make a ten-minute or longer recovery (this reduces wound severity from warm temperature environments by two steps)."
+      },
+      {
+        "cost": 1,
+        "name": "Ice Armor",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.PoqRuFKi",
+        "connections": [
+          "Ice Slide",
+          "Frost Bolt",
+          "Cool Water"
+        ],
+        "description": "You cover your body in a sheen of ice until you use a ten-minute or longer recovery, easing your Might defense rolls to block attacks. In addition, reduce the severity of wounds from cold and ice effects used against you by one step (major to moderate, moderate to minor, minor to none). For example, if you are hit by a blast of cold that causes a moderate wound, you instead take a minor wound. You can make a \"cold touch\" light unarmed attack against a foe, inflicting 2 cold damage from the ice armor if your attack succeeds. Enabler.",
+        "additional_cost": "",
+        "short_description": "You cover your body in a sheen of ice until you use a ten-minute or longer recovery, easing your Might defense rolls to block attacks."
+      },
+      {
+        "cost": 1,
+        "name": "Cool Water",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Action",
+        "content_id": "ccb.ability.Ehfl5zTZ",
+        "connections": [
+          "Frost Bolt"
+        ],
+        "description": "You cause water in the air to condense, creating enough potable cold water to sustain five creatures for one day. Action.",
+        "additional_cost": "",
+        "short_description": "You cause water in the air to condense, creating enough potable cold water to sustain five creatures for one day."
+      },
+      {
+        "cost": 2,
+        "name": "Ice Slide",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 2,
+        "activation": "Action",
+        "content_id": "ccb.ability.JRk8lfQY",
+        "connections": [
+          "Winter's Grip",
+          "Ice Creation"
+        ],
+        "description": "You create a path of smooth ice from yourself to a location within long range and safely slide to there. You must have a clear and unobstructed path to that location, but otherwise it can be above, below, or even across a gap. The ice melts away after a few seconds. Action.",
+        "additional_cost": "",
+        "short_description": "You create a path of smooth ice from yourself to a location within long range and safely slide to there."
+      },
+      {
+        "cost": 2,
+        "name": "Frost Bolt",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 2,
+        "activation": "Action; action to initiate more intense cold",
+        "content_id": "ccb.ability.D5B2fOAX",
+        "connections": [
+          "Winter's Grip",
+          "Ice Creation"
+        ],
+        "description": "You emit a ray of intense cold at a foe within short range. If it hits, it inflicts 4 damage from cold. Instead of attacking with a ray, you can increase the intensity of the cold that Ice Armor has on your hands, adding 2 damage to your cold touch and to your melee and ranged weapon damage. This aspect of this ability lasts until you use a ten-minute or longer recovery. Action; action to initiate more intense cold.",
+        "additional_cost": "",
+        "short_description": "You emit a ray of intense cold at a foe within short range."
+      },
+      {
+        "cost": 3,
+        "name": "Winter's Grip",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Action",
+        "content_id": "ccb.ability.YZrbrdcX",
+        "connections": [
+          "Improved Ice Armor"
+        ],
+        "description": "Make an Intellect attack against a foe within short range. Success means they are restrained by a layer of ice until you use a ten-minute or longer recovery or until they use an action to break free. The foe can't move from their current position, and their physical tasks (including attacks and defense) are hindered. If Ice Armor is active and you instead touch the foe, the Intellect attack is eased and you add the 2 damage from your cold touch. Effort: Inflict 3 damage from cold on the round the foe is first held. Action.",
+        "additional_cost": "+",
+        "short_description": "Make an Intellect attack against a foe within short range."
+      },
+      {
+        "cost": 4,
+        "name": "Ice Creation",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Action",
+        "content_id": "ccb.ability.7Sczi03l",
+        "repeatable": {
+          "max_selections": null
+        },
+        "connections": [
+          "Improved Ice Armor"
+        ],
+        "description": "You create an object of your size or smaller that is made of level 3 ice. It is crude and can have no moving parts, so you can make a sword, a shield, a small wall, a short ladder, and so on. If you aren't within short range of the object, it breaks or melts once you use a ten-minute or longer recovery. You can choose this ability multiple times. Each additional time you choose it, you double the base size of the object you can create. Effort: Double the maximum size of the object you can create. Increase the distance the object can be from you by one range category. Action.",
+        "additional_cost": "+",
+        "short_description": "You create an object of your size or smaller that is made of level 3 ice."
+      },
+      {
+        "cost": null,
+        "name": "Improved Ice Armor",
+        "pool": [],
+        "tier": 4,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.vz1Tzrj9",
+        "connections": [
+          "Cold Burst"
+        ],
+        "description": "Your Ice Armor eases your Might defense rolls to block attacks by an additional step. The damage from your Ice Armor's cold touch, Frost Bolt, and Winter's Grip increases by 1. Enabler.",
+        "additional_cost": "",
+        "short_description": "Your Ice Armor eases your Might defense rolls to block attacks by an additional step."
+      },
+      {
+        "cost": 5,
+        "name": "Cold Burst",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 5,
+        "activation": "Action",
+        "content_id": "ccb.ability.JNVtm4QF",
+        "connections": [
+          "Ice Monster",
+          "Winter Gauntlets"
+        ],
+        "description": "You emit a short-range burst of cold in all directions from yourself. Make an Intellect attack against any number of creatures in range; success means they take 5 damage from cold. Each level of Effort you use for extra damage increases the damage by 2 points, or 1 point on a failed attack. Effort: Attempt to blind all targets you successfully hit (a successful second attack roll against a target means they are blinded, hindering all vision-based tasks by two steps, until you use a ten-minute or longer recovery). Action.",
+        "additional_cost": "+",
+        "short_description": "You emit a short-range burst of cold in all directions from yourself."
+      },
+      {
+        "cost": 6,
+        "name": "Ice Monster",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 6,
+        "activation": "Action to create; action to direct",
+        "content_id": "ccb.ability.Xs8DFjTv",
+        "description": "You create an automaton made of snow or ice that is your general shape and size, lasting until you use a ten-minute or longer recovery. This NPC ally acts as you direct each round. Directing the monster is an action, and you can command it only when you are within long range of it. Without a command, the monster continues to follow your previous command. You can also give it a simple programmed action, such as \"Wait here and attack anyone who comes within short range until they're dead.\" Action to create; action to direct. ",
+        "additional_cost": "",
+        "short_description": "You create an automaton made of snow or ice that is your general shape and size, lasting until you use a ten-minute or longer recovery."
+      },
+      {
+        "cost": null,
+        "name": "Winter Gauntlets",
+        "pool": [],
+        "tier": 6,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.FYoot7cz",
+        "description": "Your Frost Bolt ray inflicts an additional 3 damage, or an additional 3 damage as part of a touch or weapon attack. Any creature you hit with Frost Bolt, cold touch, or a cold-enhanced weapon attack is restrained in place (as Winter's Grip). Enabler.",
+        "additional_cost": "",
+        "short_description": "Your Frost Bolt ray inflicts an additional 3 damage, or an additional 3 damage as part of a touch or weapon attack."
+      }
+    ],
+    "content_id": "ccb.focus.vyMzzSZ7",
+    "description": "You command the wintry power of cold and ice.",
+    "genre_themes": [
+      "dungeon fantasy",
+      "space opera",
+      "superhero"
+    ],
+    "gm_intrusions": [
+      "Ice makes surfaces slippery",
+      "Extreme cold causes objects to crack and break"
+    ],
+    "additional_equipment": ""
+  },
+  "might_edge": 0,
+  "might_pool": 10,
+  "speed_edge": 1,
+  "speed_pool": 13,
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": true,
+    "nameStyle": "fantasy",
+    "hasSpecies": true,
+    "tierReward": "ability",
+    "damageTrack": false,
+    "rulebookOrder": false,
+    "trainedSkills": 2,
+    "focusAbilities": "chosen",
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard",
+    "supernaturalStress": false
+  },
+  "campaign_id": "1e5795a0-ec6b-422d-a9b8-064701f0c8e6",
+  "creation_log": "",
+  "data_version": 13,
+  "recovery_adj": 0,
+  "second_focus": "",
+  "campaign_name": "",
+  "might_defense": "practiced",
+  "shield_wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0
+  },
+  "speed_defense": "practiced",
+  "character_type": "Monk",
+  "intellect_edge": 0,
+  "intellect_pool": 13,
+  "armor_modifiers": "",
+  "might_pool_note": "",
+  "resource_points": 0,
+  "speed_pool_note": "",
+  "focus_connection": "",
+  "focus_content_id": "ccb.focus.vyMzzSZ7",
+  "experience_points": 0,
+  "intellect_defense": "practiced",
+  "second_descriptor": "",
+  "tier_improvements": [
+    {
+      "edge": null,
+      "other": null,
+      "pools": null,
+      "skill": null,
+      "effort": null
+    }
+  ],
+  "focus_display_name": "",
+  "recovery_rest_time": 0,
+  "species_content_id": "ccb.species.QrtXu75z",
+  "allowed_cypher_kind": "Any",
+  "equipment_rich_text": "Appropriate clothing\na backpack\na bedroll\n50 feet (16 m) of rope\na meditation mat\nthree torches\nthree days of rations and water\na tinderbox\nenough extra currency to buy an expensive item.",
+  "intellect_pool_note": "",
+  "only_search_my_genre": true,
+  "species_display_name": "",
+  "alt_experience_points": 0,
+  "background_connection": "",
+  "descriptor_content_id": "ccb.descriptor.ih4cCUJ2",
+  "created_in_campaign_id": "1e5795a0-ec6b-422d-a9b8-064701f0c8e6",
+  "descriptor_display_name": "",
+  "cypher_carrying_capacity": 2,
+  "max_allowed_cypher_power": "Any",
+  "character_type_content_id": "ccb.type.CTf61YSG",
+  "second_focus_display_name": "",
+  "character_type_display_name": "",
+  "enable_alt_experience_points": false,
+  "second_descriptor_display_name": "",
+  "use_full_descriptions_pdf_export": false
+}

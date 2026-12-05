@@ -1,0 +1,442 @@
+{
+  "export_version": 13,
+  "source_character_id": "8e5b74cb-1248-48a7-8595-db0212d34191",
+  "data_version": 13,
+  "name": "Waterford",
+  "descriptor": "Tough",
+  "second_descriptor": "",
+  "species": "",
+  "character_type": "Soldier",
+  "focus": "Never Says Die",
+  "second_focus": "",
+  "genre": null,
+  "descriptor_display_name": "",
+  "second_descriptor_display_name": "",
+  "species_display_name": "",
+  "character_type_display_name": "",
+  "focus_display_name": "",
+  "second_focus_display_name": "",
+  "might": 14,
+  "might_pool": 14,
+  "might_edge": 0,
+  "might_defense": "practiced",
+  "might_pool_note": "",
+  "speed": 9,
+  "speed_pool": 9,
+  "speed_edge": 0,
+  "speed_defense": "practiced",
+  "speed_pool_note": "",
+  "intellect": 9,
+  "intellect_pool": 9,
+  "intellect_edge": 0,
+  "intellect_defense": "practiced",
+  "intellect_pool_note": "",
+  "tier": 1,
+  "effort": 1,
+  "experience_points": 0,
+  "alt_experience_points": 0,
+  "resource_points": 0,
+  "recovery_rest_time": 0,
+  "recovery_adj": 0,
+  "money": 0,
+  "cypher_carrying_capacity": 2,
+  "wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds_max": 3,
+    "minor_wounds_max": 3,
+    "moderate_wounds_max": 4
+  },
+  "shield_wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0
+  },
+  "skills": [
+    {
+      "name": "Athletics",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "Regular training has improved your physical fitness, making you better at climbing, jumping, running long distances, and swimming tasks.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Initiative",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "Your reactions are honed, giving you skill in initiative tasks during combat.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Intimidation",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're good at swaying others with threatening words and/or fearsome presence.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Outdoor Survival",
+      "asset": 0,
+      "expert": false,
+      "source": "Descriptor: Tough",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You know the basics of hunting, trapping, fishing, and other ways to find (and prepare) game and vegetation for food, as well as locating drinkable water and shelter in wilderness areas.",
+      "specialized": false,
+      "is_proficiency": false
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Determination",
+      "tier": 1,
+      "source": "Focus: Never Says Die",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.vAbYafyq",
+      "description": "When you retry a failed task, in addition to the required level of Effort you must use, you gain a free level of Effort. You cannot use this ability again until after you have taken a recovery. Enabler.",
+      "short_description": "When you retry a failed task, in addition to the required level of Effort you must use, you gain a free level of Effort."
+    },
+    {
+      "name": "Push on Through",
+      "tier": 1,
+      "source": "Focus: Never Says Die",
+      "effects": [
+        {
+          "kind": "wound_capacity",
+          "amount": 1,
+          "severity": "moderate"
+        },
+        {
+          "kind": "extra_recovery",
+          "amount": 1,
+          "replaces": "ten_minutes"
+        }
+      ],
+      "activation": "Enabler",
+      "content_id": "ccb.ability.lxRA8UqV",
+      "description": "Instead of a ten-minute recovery, you have a second one-action recovery. Thus, your first two recoveries are one action, the third is one hour, and the fourth is ten hours. You can take one more moderate wound than normal. You can use one of your one-action recoveries to allow an ally to use one of their ten-minute recoveries as an action. Enabler.",
+      "short_description": "Instead of a ten-minute recovery, you have a second one-action recovery."
+    }
+  ],
+  "weapons": [
+    {
+      "mod": 0,
+      "cost": "",
+      "name": "Unarmed",
+      "tags": [],
+      "type": "Light",
+      "skill": "practiced",
+      "damage": 2,
+      "distance": "Immediate",
+      "activation": "",
+      "description": "Punches, kicks and other unarmed attacks count as a light weapon."
+    },
+    {
+      "mod": 0,
+      "cost": "",
+      "name": "Medium handgun",
+      "tags": [],
+      "type": "Medium",
+      "skill": "practiced",
+      "damage": 4,
+      "distance": "Long",
+      "activation": "",
+      "description": "Medium weapon, long range"
+    }
+  ],
+  "cyphers": [
+    {
+      "form": "",
+      "kind": "Cypher",
+      "name": "Counterattack",
+      "level": 4,
+      "power": "",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.Cf6oBOqW",
+      "description": "In response to being hit with an attack, you immediately make an eased attack against that foe with an attack of your own, even though it is not your turn. Your attack must be of the same kind (melee or ranged) as the attack that hit you."
+    },
+    {
+      "form": "",
+      "kind": "Cypher",
+      "name": "Double Attack",
+      "level": 4,
+      "power": "",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.Qb7gzQSy",
+      "description": "In place of one attack, you make two hindered attacks with the same weapon."
+    }
+  ],
+  "artifacts": [],
+  "tier_improvements": [
+    {
+      "edge": null,
+      "other": null,
+      "pools": null,
+      "skill": null,
+      "effort": null
+    }
+  ],
+  "equipment_rich_text": "Appropriate clothing\nA raincoat\nA used vehicle\nA smartphone\nA smartwatch or wireless earbuds\nA laptop or tablet computer\nA basic purse or wallet\nA sticky notes pad and pen\nA tin of breath fresheners\nA bottle of painkillers\nA penknife\nCurrency equivalent to a moderately priced item",
+  "armor_modifiers": "",
+  "background": "",
+  "notes": "",
+  "background_connection": "",
+  "focus_connection": "",
+  "creation_log": "",
+  "enable_alt_experience_points": false,
+  "campaign_name": "",
+  "use_full_descriptions_pdf_export": false,
+  "allowed_cypher_kind": "Any",
+  "only_search_my_genre": true,
+  "max_allowed_cypher_power": "Any",
+  "focus_tree": {
+    "name": "Never Says Die",
+    "abilities": [
+      {
+        "cost": null,
+        "name": "Push on Through",
+        "pool": [],
+        "tier": 1,
+        "effects": [
+          {
+            "kind": "wound_capacity",
+            "amount": 1,
+            "severity": "moderate"
+          },
+          {
+            "kind": "extra_recovery",
+            "amount": 1,
+            "replaces": "ten_minutes"
+          }
+        ],
+        "activation": "Enabler",
+        "content_id": "ccb.ability.lxRA8UqV",
+        "connections": [
+          "Always Mighty",
+          "Ignore the Pain",
+          "Determination"
+        ],
+        "description": "Instead of a ten-minute recovery, you have a second one-action recovery. Thus, your first two recoveries are one action, the third is one hour, and the fourth is ten hours. You can take one more moderate wound than normal. You can use one of your one-action recoveries to allow an ally to use one of their ten-minute recoveries as an action. Enabler.",
+        "additional_cost": "",
+        "short_description": "Instead of a ten-minute recovery, you have a second one-action recovery."
+      },
+      {
+        "cost": null,
+        "name": "Determination",
+        "pool": [],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.vAbYafyq",
+        "connections": [
+          "Safe Fall"
+        ],
+        "description": "When you retry a failed task, in addition to the required level of Effort you must use, you gain a free level of Effort. You cannot use this ability again until after you have taken a recovery. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you retry a failed task, in addition to the required level of Effort you must use, you gain a free level of Effort."
+      },
+      {
+        "cost": null,
+        "name": "Safe Fall",
+        "pool": [],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.fOm2Us5s",
+        "connections": [
+          "Always Mighty",
+          "Ignore the Pain"
+        ],
+        "description": "When you take a wound from a fall, reduce its severity by one step. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you take a wound from a fall, reduce its severity by one step."
+      },
+      {
+        "cost": null,
+        "name": "Always Mighty",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.RwPHvX5U",
+        "repeatable": {
+          "max_selections": 3
+        },
+        "connections": [
+          "Hidden Reserves"
+        ],
+        "description": "Every time you use a recovery, if your Might Pool isn't already full, you get 1 extra point to restore to your Might Pool. You can select this ability up to three times. Enabler.",
+        "additional_cost": "",
+        "short_description": "Every time you use a recovery, if your Might Pool isn't already full, you get 1 extra point to restore to your Might Pool."
+      },
+      {
+        "cost": null,
+        "name": "Ignore the Pain",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.OXjJHHoW",
+        "repeatable": {
+          "max_selections": 3
+        },
+        "connections": [
+          "Blood Fever"
+        ],
+        "description": "You ignore one step of hindrance from one major wound or from having taken all your moderate wounds. You can choose this ability up to three times. Each time you choose it, it allows you to ignore another step of hindrance caused by wounds. Enabler.",
+        "additional_cost": "",
+        "short_description": "You ignore one step of hindrance from one major wound or from having taken all your moderate wounds."
+      },
+      {
+        "cost": null,
+        "name": "Hidden Reserves",
+        "pool": [],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.kcFr9l4e",
+        "connections": [
+          "Outlast the Foe",
+          "Blood Fever"
+        ],
+        "description": "When you use a one-action recovery, you add +1 to your Might Edge and your Speed Edge until you use a ten-minute or longer recovery. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you use a one-action recovery, you add +1 to your Might Edge and your Speed Edge until you use a ten-minute or longer recovery."
+      },
+      {
+        "cost": null,
+        "name": "Blood Fever",
+        "pool": [],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.IkTh8hKu",
+        "connections": [
+          "Increasing Determination"
+        ],
+        "description": "While at least one of your Pools has no points, or while you have at least two moderate wounds or one major wound, you gain an asset to attacks or defense rolls (your choice), as well as to intimidation rolls. Enabler.",
+        "additional_cost": "",
+        "short_description": "While at least one of your Pools has no points, or while you have at least two moderate wounds or one major wound, you gain an asset to attacks or defense rolls (your choice), as well as to intimidation rolls."
+      },
+      {
+        "cost": null,
+        "name": "Outlast the Foe",
+        "pool": [],
+        "tier": 4,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.GeZI1Nl1",
+        "connections": [
+          "Not Dead Yet"
+        ],
+        "description": "If you have been in combat for five full rounds, you have an asset for all tasks in the remainder of the combat, and you deal an additional 1 damage per attack. Enabler.",
+        "additional_cost": "",
+        "short_description": "If you have been in combat for five full rounds, you have an asset for all tasks in the remainder of the combat, and you deal an additional 1 damage per attack."
+      },
+      {
+        "cost": null,
+        "name": "Increasing Determination",
+        "pool": [],
+        "tier": 4,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.huXKbFlN",
+        "connections": [
+          "Not Dead Yet"
+        ],
+        "description": "If you fail at a noncombat physical task (pushing open a door or climbing a cliff, for example) and then retry the task, the task is eased. If you fail again, you gain no special benefits. Enabler.",
+        "additional_cost": "",
+        "short_description": "If you fail at a noncombat physical task (pushing open a door or climbing a cliff, for example) and then retry the task, the task is eased."
+      },
+      {
+        "cost": null,
+        "name": "Not Dead Yet",
+        "pool": [],
+        "tier": 5,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.L3o5yN0o",
+        "repeatable": {
+          "max_selections": 2
+        },
+        "connections": [
+          "Final Defiance",
+          "Ignore Affliction"
+        ],
+        "description": "When you would normally be dead, you instead fall unconscious for one round and then awaken. When you awaken this way, you immediately gain 1d6 + 6 points to restore your stat Pools, and you remove one moderate wound and one major wound. Once you use this ability, your tasks are hindered until you use a ten-hour recovery. If you die again before you use your ten-hour recovery, you are truly dead. You can select this ability twice. The second time you select it, the healing increases to 1d6 + 12 and you remove double the number of wounds. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you would normally be dead, you instead fall unconscious for one round and then awaken."
+      },
+      {
+        "cost": null,
+        "name": "Final Defiance",
+        "pool": [],
+        "tier": 6,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.KvWuSqO5",
+        "description": "When you would normally be dead, you instead remain conscious and active for one more round. (This ability activates before Not Dead Yet activates.) As an extra action on your turn each round thereafter, you can attempt a difficulty 5 Might task to remain alive for one additional round. During these extra rounds of life, all your tasks are hindered. If by the last round you're alive you do not receive healing, gain points in a Pool, or otherwise rally or remove a wound that killed you, Not Dead Yet activates. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you would normally be dead, you instead remain conscious and active for one more round."
+      },
+      {
+        "cost": 5,
+        "name": "Ignore Affliction",
+        "pool": [
+          "Might"
+        ],
+        "tier": 6,
+        "activation": "Action",
+        "content_id": "ccb.ability.UcH6jjOO",
+        "description": "Until you use a one-hour or longer recovery, you ignore any unwanted condition or affliction (such as disease, paralysis, mind control, broken limb, and so on, but not damage) and act as if it does not affect you. If the condition would normally last less than an hour, it is entirely negated. You can use this ability even if the condition prevents you from taking actions. Action.",
+        "additional_cost": "",
+        "short_description": "Until you use a one-hour or longer recovery, you ignore any unwanted condition or affliction (such as disease, paralysis, mind control, broken limb, and so on, but not damage) and act as if it does not affect you."
+      }
+    ],
+    "content_id": "ccb.focus.1hio57s6",
+    "description": "You never quit, can shrug off a beating, and always come back for more.",
+    "genre_themes": [
+      "dungeon fantasy",
+      "swords & sorcery",
+      "epic fantasy",
+      "hard science fiction",
+      "space opera",
+      "postapocalypse",
+      "superhero",
+      "real_world"
+    ],
+    "gm_intrusions": [
+      "Sometimes, it's equipment or weapons that give out"
+    ],
+    "additional_equipment": ""
+  },
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": false,
+    "nameStyle": "modern",
+    "hasSpecies": false,
+    "tierReward": "skill",
+    "damageTrack": false,
+    "rulebookOrder": false,
+    "trainedSkills": 3,
+    "focusAbilities": "chosen",
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard",
+    "supernaturalStress": false
+  },
+  "campaign_id": "fa8825f7-e695-41ab-81a0-d370f8f4349a",
+  "focus_content_id": "ccb.focus.1hio57s6",
+  "descriptor_content_id": "ccb.descriptor.HuCDmnlK",
+  "created_in_campaign_id": "fa8825f7-e695-41ab-81a0-d370f8f4349a"
+}

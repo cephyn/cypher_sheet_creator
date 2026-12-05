@@ -1,0 +1,524 @@
+{
+  "export_version": 13,
+  "source_character_id": "ede58593-1aa4-4f80-ad7b-142842ff2d8e",
+  "name": "Ssoebead Tahsaderb",
+  "tier": 1,
+  "focus": "Rides the Lightning",
+  "genre": null,
+  "might": 10,
+  "money": 0,
+  "notes": "",
+  "speed": 10,
+  "effort": 1,
+  "skills": [
+    {
+      "name": "Charm",
+      "asset": 0,
+      "expert": false,
+      "source": "Descriptor: Appealing; Second Descriptor: Strong-Willed",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You know how to interact with people to get them to react to you positively. In a disagreement, you're adept at getting them to agree with your position.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Deception",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You are a capable liar, able to use speech and the written word to deceive and misinform others. Any truthful, positive social interaction is covered by charm. Any untruthful, positive social interaction is covered by deception. Any negative social interaction is covered by intimidation.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Psychic Lore",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're cognizant of the many varieties of psychic talent; of the leagues, agencies, and other groups that employ entities with psionic power; and of other related topics. Your lore helps you identify psychic activity, objects, or the purpose of a particular psychic working, or gain some similar insight.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Freely use light and medium weapons",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Sorcerer",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": [
+        "light",
+        "medium"
+      ]
+    },
+    {
+      "name": "Freely use light armor",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Sorcerer",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": [
+        "light"
+      ]
+    }
+  ],
+  "wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds_max": 3,
+    "minor_wounds_max": 5,
+    "moderate_wounds_max": 4
+  },
+  "cyphers": [
+    {
+      "form": "",
+      "kind": "Manifest Cypher",
+      "name": "Fear",
+      "level": 6,
+      "power": "Low",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.5Gw71kU7",
+      "description": "Make an Intellect attack against a foe within short range. If you succeed, they are filled with fear of you and attempt to flee the area, remaining away until you use a ten-minute or longer recovery. If they can't get away, all their tasks against you are hindered until you use a ten-minute or longer recovery.",
+      "display_name": "Rune Of Fear"
+    },
+    {
+      "form": "",
+      "kind": "Cypher",
+      "name": "Ignite",
+      "level": 4,
+      "power": "Nonstandard",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.VCrU6Gli",
+      "description": "An __object__ within immediate range ignites in flame, taking 5 damage each round. If the object's level is 4 or less, the fire destroys it within a few rounds; a higher-level object instead has its level reduced by 1 to 3. Nearby objects may catch on fire as it burns."
+    }
+  ],
+  "species": "Human",
+  "weapons": [
+    {
+      "mod": 0,
+      "name": "Dagger",
+      "stat": "Speed",
+      "type": "Light",
+      "skill": "practiced",
+      "damage": 2,
+      "distance": "Immediate"
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Cypher Use",
+      "tier": 1,
+      "source": "Type: Sorcerer",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.JGUIC3FI",
+      "description": "You can bear one additional cypher at a time. Enabler.",
+      "short_description": "You can bear one additional cypher at a time."
+    },
+    {
+      "cost": "2",
+      "name": "Open Inner Eye",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Type: Sorcerer",
+      "activation": "Ten minutes to activate (one minute to activate at tier 3 and higher)",
+      "content_id": "ccb.ability.ZS8m5au3",
+      "description": "After a ten-minute ritual that concludes by you or an ally puncturing your forehead with a blade (inflicting a minor wound), you can peer into the spiritual realm until you use a ten-hour recovery. While your inner eye is open, your perception tasks in physical reality are hindered, but you gain additional abilities.\n\nWhile your inner eye is open, you can use any of the following abilities, paying the Pool point cost for each use.\n- Detect Spirit (2+ Intellect): Make an Intellect roll to scan for mental presences of living creatures and undead spirits within short range. You detect any such creature whose level is equal to or less than the level of your result. Barriers of higher level than the level of your result block this sense. Effort: Until your next turn you can pinpoint those presences in physical space. Action.\n- Mindslice (1 Intellect): You mentally attack a target you can see within short range, focusing your mind to blast their thoughts for 2 damage (ignores armor). Creatures without minds (such as relatively mindless undead) might be immune. Action.\n- Sorcerous Suggestion (2 Intellect): If you succeed on an Intellect attack against a creature with a mind, on their next turn they attempt one of the following actions that you specify: identify themself, say why they are present, close or open a door or container, drop something or pick something up, move an immediate distance, pass something they're holding to you, or just stand quietly and do nothing. Action.\n\nTen minutes to activate (one minute to activate at tier 3 and higher).\n\nAt tier 3: The time you need to activate the ritual is reduced to one minute and your perception tasks in the real world are no longer hindered.",
+      "additional_cost": "+",
+      "short_description": "After a ten-minute ritual that concludes by you or an ally puncturing your forehead with a blade (inflicting a minor wound), you can peer into the spiritual realm until you use a ten-hour recovery."
+    },
+    {
+      "cost": "2",
+      "name": "Detect Spirit",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Ability: Open Inner Eye",
+      "activation": "Action",
+      "description": "Usable only while your inner eye is open. Make an Intellect roll to scan for mental presences of living creatures and undead spirits within short range. You detect any such creature whose level is equal to or less than the level of your result. Barriers of higher level than the level of your result block this sense. Effort: Until your next turn you can pinpoint those presences in physical space. Action.",
+      "additional_cost": "+",
+      "short_description": "Usable only while your inner eye is open. Make an Intellect roll to scan for mental presences of living creatures and undead spirits within short range."
+    },
+    {
+      "cost": "1",
+      "name": "Mindslice",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Ability: Open Inner Eye",
+      "activation": "Action",
+      "description": "Usable only while your inner eye is open. You mentally attack a target you can see within short range, focusing your mind to blast their thoughts for 2 damage (ignores armor). Creatures without minds (such as relatively mindless undead) might be immune. Action.",
+      "short_description": "Usable only while your inner eye is open. You mentally attack a target you can see within short range, focusing your mind to blast their thoughts for 2 damage (ignores armor)."
+    },
+    {
+      "cost": "2",
+      "name": "Sorcerous Suggestion",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Ability: Open Inner Eye",
+      "activation": "Action",
+      "description": "Usable only while your inner eye is open. If you succeed on an Intellect attack against a creature with a mind, on their next turn they attempt one of the following actions that you specify: identify themself, say why they are present, close or open a door or container, drop something or pick something up, move an immediate distance, pass something they're holding to you, or just stand quietly and do nothing. Action.",
+      "short_description": "Usable only while your inner eye is open. If you succeed on an Intellect attack against a creature with a mind, on their next turn they attempt one of the following actions that you specify."
+    },
+    {
+      "cost": "1",
+      "name": "Lightning Hand",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Focus: Rides the Lightning",
+      "activation": "Action for touch; enabler for weapon",
+      "content_id": "ccb.ability.vEkjohl8",
+      "description": "Your hands crackle with electricity, allowing you to make either one touch attack or one long-range lightning attack, inflicting 4 damage. Alternatively, if you wield a weapon, it crackles with electricity and inflicts an additional 1 damage. This version of the ability lasts until you use a ten-minute or longer recovery. Action for touch; enabler for weapon.",
+      "short_description": "Your hands crackle with electricity, allowing you to make either one touch attack or one long-range lightning attack, inflicting 4 damage."
+    },
+    {
+      "cost": "2",
+      "name": "Thunder Crash",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Focus: Rides the Lightning",
+      "activation": "Action to initiate",
+      "content_id": "ccb.ability.sdVqT7KV",
+      "description": "You affect a target in long range with overwhelming thunder. With a successful Speed attack, you inflict 2 damage and induce a tremor in their body. Each round after this initial attack, as an extra action on your turn you can make another attack roll for the destructive tremor to inflict an additional 1 damage on the target. If you fail this roll, the tremor ends. Action to initiate.",
+      "short_description": "You affect a target in long range with overwhelming thunder."
+    }
+  ],
+  "artifacts": [],
+  "intellect": 18,
+  "background": "",
+  "descriptor": "Appealing",
+  "focus_tree": {
+    "name": "Rides the Lightning",
+    "abilities": [
+      {
+        "cost": 2,
+        "name": "Thunder Crash",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.sdVqT7KV",
+        "connections": [
+          "Resist the Storm",
+          "Lightning Hand"
+        ],
+        "description": "You affect a target in long range with overwhelming thunder. With a successful Speed attack, you inflict 2 damage and induce a tremor in their body. Each round after this initial attack, as an extra action on your turn you can make another attack roll for the destructive tremor to inflict an additional 1 damage on the target. If you fail this roll, the tremor ends. Action to initiate.",
+        "additional_cost": "",
+        "short_description": "You affect a target in long range with overwhelming thunder."
+      },
+      {
+        "cost": 1,
+        "name": "Lightning Hand",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Action for touch; enabler for weapon",
+        "content_id": "ccb.ability.vEkjohl8",
+        "connections": [
+          "Resist the Storm",
+          "Bolt Rider",
+          "Radiohead",
+          "Control Electric Device"
+        ],
+        "description": "Your hands crackle with electricity, allowing you to make either one touch attack or one long-range lightning attack, inflicting 4 damage. Alternatively, if you wield a weapon, it crackles with electricity and inflicts an additional 1 damage. This version of the ability lasts until you use a ten-minute or longer recovery. Action for touch; enabler for weapon.",
+        "additional_cost": "",
+        "short_description": "Your hands crackle with electricity, allowing you to make either one touch attack or one long-range lightning attack, inflicting 4 damage."
+      },
+      {
+        "cost": 2,
+        "name": "Control Electric Device",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Action",
+        "content_id": "ccb.ability.7rdF5SZV",
+        "connections": [
+          "Radiohead"
+        ],
+        "description": "You can attempt to control or disrupt an electric device (in other words, a non-intelligent device or machine that is powered by electricity) at long range. Make an Intellect attack against the device. If your roll is less than a 12, treat the roll as a 12. (This means you don't get a GM intrusion if you roll a 1.)\n\nIf you succeed, you can control the device as if you were next to it, even if normally you would have to touch it, read a screen, or manually operate it. If the machine is protected against casual access via some kind of security protocol, your tasks to hack or otherwise bypass that security are hindered unless you are within immediate range. If it is held by another creature, you must succeed against the creature's level or the device's level, whichever is higher.\n\nIf attempting to disrupt the device, success means it shorts out and, if you wish, also explodes in an immediate radius, dealing 1 damage to all creatures in the area (make separate Intellect attack rolls against each creature).\n\nEffort: Increase the minimum number rolled for this ability by 3.\n\nAction.\n\nAt tier 3: The minimum number rolled for this ability increases to 15.",
+        "additional_cost": "+",
+        "short_description": "You can attempt to control or disrupt an electric device (in other words, a non-intelligent device or machine that is powered by electricity) at long range."
+      },
+      {
+        "cost": null,
+        "name": "Resist the Storm",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.fp4fKxwP",
+        "repeatable": {
+          "max_selections": 2
+        },
+        "connections": [
+          "Deafening Bolt"
+        ],
+        "description": "You're resistant to the natural hazards of storms. Choose either electricity or sonic energy. If attacked with this kind of energy, reduce the severity of the wound by one step (major to moderate, moderate to minor, minor to none). You can take this ability twice, each time selecting a different kind of energy. Enabler.",
+        "additional_cost": "",
+        "short_description": "You're resistant to the natural hazards of storms."
+      },
+      {
+        "cost": 4,
+        "name": "Bolt Rider",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 2,
+        "activation": "Action",
+        "content_id": "ccb.ability.hc4ccyng",
+        "connections": [
+          "Deafening Bolt",
+          "Electric Armor"
+        ],
+        "description": "You can move a long distance from one location to another almost instantaneously, carried by a bolt of lightning. You must be able to see the new location, and there must be no intervening barriers. Action.",
+        "additional_cost": "",
+        "short_description": "You can move a long distance from one location to another almost instantaneously, carried by a bolt of lightning."
+      },
+      {
+        "cost": null,
+        "name": "Radiohead",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.aG2HnGVf",
+        "connections": [
+          "Electric Armor"
+        ],
+        "description": "You can transmit and receive radio transmissions across a broad range of frequencies. You can keep your radio communications entirely private, or relay them audibly as if you were a standard radio. If attempting to access an encrypted digital radio signal, you must succeed on an Intellect task against the encryption's level. Communicating this way is as natural for you as verbal speech, which means sometimes you may overhear something interesting over the radio even when not searching for it. Enabler.",
+        "additional_cost": "",
+        "short_description": "You can transmit and receive radio transmissions across a broad range of frequencies."
+      },
+      {
+        "cost": 3,
+        "name": "Deafening Bolt",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Action",
+        "content_id": "ccb.ability.0HVXarp0",
+        "connections": [
+          "Bolts of Power"
+        ],
+        "description": "You unleash a bolt of lightning at a target within long range. If your attack succeeds, the target takes 5 damage and is deafened until you use a ten-minute or longer recovery, during which time they can't hear anything and their defense tasks are hindered. Action.",
+        "additional_cost": "",
+        "short_description": "You unleash a bolt of lightning at a target within long range."
+      },
+      {
+        "cost": 3,
+        "name": "Electric Armor",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.FW8bi57Q",
+        "connections": [
+          "Subsonic Rumble"
+        ],
+        "description": "Lightning crackles across your body until you use a ten-minute or longer recovery. The electricity doesn't harm you, but it automatically inflicts 3 damage on anyone who tries to touch you or strike you with a melee attack (no roll required). While this ability is active, you ignore moderate and minor wounds from electricity. While this ability is active, you can make a touch attack that inflicts 2 damage from electricity. Enabler.",
+        "additional_cost": "",
+        "short_description": "Lightning crackles across your body until you use a ten-minute or longer recovery."
+      },
+      {
+        "cost": 5,
+        "name": "Bolts of Power",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 4,
+        "activation": "Action",
+        "content_id": "ccb.ability.g9A6pj6k",
+        "connections": [
+          "Discharge"
+        ],
+        "description": "You simultaneously unleash four lightning bolts, making four separate attacks against targets within short range. Each bolt inflicts 4 damage, or 1 damage on a failed attack roll. Action.",
+        "additional_cost": "",
+        "short_description": "You simultaneously unleash four lightning bolts, making four separate attacks against targets within short range."
+      },
+      {
+        "cost": 5,
+        "name": "Subsonic Rumble",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 4,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.d1WfJ51n",
+        "connections": [
+          "Discharge",
+          "Electric Flight"
+        ],
+        "description": "You emit an unnerving subsonic rumble that most living creatures can't hear but that affects them all the same. For creatures within short range, attempts to charm them, intimidate them, or frighten them are eased by two steps. You continue to emit this rumble until you use a ten-minute or longer recovery. Action to initiate.",
+        "additional_cost": "",
+        "short_description": "You emit an unnerving subsonic rumble that most living creatures can't hear but that affects them all the same."
+      },
+      {
+        "cost": 5,
+        "name": "Discharge",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 5,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.6ZtApc3Q",
+        "connections": [
+          "Flash Across the Miles",
+          "Wall of Lightning"
+        ],
+        "description": "You take on a visible shine, tone, or crackling energy discharge. This is harmless unless you choose to direct it outward. While this ability is active, as an action you can strike up to three targets in short range (make separate Intellect attack rolls). Success means you inflict 4 damage. This ability lasts until you use a ten-minute or longer recovery. Effort: Increase the effect on a target so that in addition to taking damage, they lose their next turn. Action to initiate.",
+        "additional_cost": "+",
+        "short_description": "You take on a visible shine, tone, or crackling energy discharge."
+      },
+      {
+        "cost": null,
+        "name": "Electric Flight",
+        "pool": [],
+        "tier": 5,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.xHalgHEH",
+        "connections": [
+          "Flash Across the Miles",
+          "Wall of Lightning"
+        ],
+        "description": "While Electric Armor is active, you can fly. You can move a short distance and take an action, or move a long distance as your action. (Unlike a normal situation of taking an action and moving a short distance, this doesn't hinder your tasks.) You can carry one creature of your size or smaller with you. They aren't harmed by your Electric Armor. Effort: Cover and protect a passenger with Electric Armor as if they were you. Enabler.",
+        "additional_cost": "",
+        "short_description": "While Electric Armor is active, you can fly."
+      },
+      {
+        "cost": 6,
+        "name": "Flash Across the Miles",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 6,
+        "activation": "Action",
+        "content_id": "ccb.ability.hefOGt1Q",
+        "description": "You move as a bolt of lightning almost instantaneously to a location you're familiar with on the same planet. The location must be outdoors or a location open to the sky. Effort: Travel to an indoor location if a lightning bolt could find an open route to that spot from the outside (such as through a window or doorway). Action.",
+        "additional_cost": "+",
+        "short_description": "You move as a bolt of lightning almost instantaneously to a location you're familiar with on the same planet."
+      },
+      {
+        "cost": 8,
+        "name": "Wall of Lightning",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 6,
+        "activation": "Action to create",
+        "content_id": "ccb.ability.8mpRsuoX",
+        "description": "You create a barrier of crackling electricity composed of six 10-foot by 10-foot (3.5 m by 3.5 m) squares, each 1 inch (2.5 cm) thick, arranged as you wish. The wall is a level 7 barrier. One or both sides crackle with excess electricity; anyone within immediate distance of an energized side takes 10 damage (no rolls required), or double that if they pass through. The wall lasts until you use a ten-minute or longer recovery. Action to create.",
+        "additional_cost": "",
+        "short_description": "You create a barrier of crackling electricity composed of six 10-foot by 10-foot (3.5 m by 3.5 m) squares, each 1 inch (2.5 cm) thick, arranged as you wish."
+      }
+    ],
+    "content_id": "ccb.focus.WJiGvRnN",
+    "description": "You emit and manipulate lightning and thunder.",
+    "genre_themes": [
+      "dungeon fantasy",
+      "space opera",
+      "superhero"
+    ],
+    "gm_intrusions": [
+      "Targets other than those intended are shocked",
+      "Objects explode",
+      "Loud noises attract attention"
+    ],
+    "additional_equipment": ""
+  },
+  "might_edge": 0,
+  "might_pool": 10,
+  "speed_edge": 0,
+  "speed_pool": 10,
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": true,
+    "nameStyle": "fantasy",
+    "hasSpecies": true,
+    "tierReward": "ability",
+    "damageTrack": false,
+    "rulebookOrder": false,
+    "trainedSkills": 2,
+    "focusAbilities": "chosen",
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard",
+    "supernaturalStress": false
+  },
+  "campaign_id": "1e5795a0-ec6b-422d-a9b8-064701f0c8e6",
+  "creation_log": "",
+  "data_version": 13,
+  "recovery_adj": 0,
+  "second_focus": "",
+  "campaign_name": "",
+  "might_defense": "practiced",
+  "shield_wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0
+  },
+  "speed_defense": "practiced",
+  "character_type": "Sorcerer",
+  "intellect_edge": 1,
+  "intellect_pool": 18,
+  "armor_modifiers": "",
+  "might_pool_note": "",
+  "resource_points": 0,
+  "speed_pool_note": "",
+  "focus_connection": "",
+  "focus_content_id": "ccb.focus.WJiGvRnN",
+  "experience_points": 0,
+  "intellect_defense": "practiced",
+  "second_descriptor": "Strong-Willed",
+  "tier_improvements": [
+    {
+      "edge": null,
+      "other": null,
+      "pools": null,
+      "skill": null,
+      "effort": null
+    }
+  ],
+  "focus_display_name": "",
+  "recovery_rest_time": 0,
+  "species_content_id": "ccb.species.RS1bdGyw",
+  "allowed_cypher_kind": "Any",
+  "equipment_rich_text": "A dagger\nappropriate clothing\na book of lore\na backpack\na bedroll\nincense (ten sticks)\nmatchsticks (ten)\na magnifying glass\nthree torches\ntwo flasks of oil\nrations and water for three days\nenough extra currency to buy a moderately priced item.",
+  "intellect_pool_note": "",
+  "only_search_my_genre": true,
+  "species_display_name": "",
+  "alt_experience_points": 0,
+  "background_connection": "",
+  "descriptor_content_id": "ccb.descriptor.imMwr6WW",
+  "created_in_campaign_id": "1e5795a0-ec6b-422d-a9b8-064701f0c8e6",
+  "descriptor_display_name": "",
+  "cypher_carrying_capacity": 3,
+  "max_allowed_cypher_power": "Any",
+  "character_type_content_id": "ccb.type.dRsa0zH9",
+  "second_focus_display_name": "",
+  "character_type_display_name": "",
+  "enable_alt_experience_points": false,
+  "second_descriptor_content_id": "ccb.descriptor.DbDisude",
+  "second_descriptor_display_name": "",
+  "use_full_descriptions_pdf_export": false
+}

@@ -1,0 +1,572 @@
+{
+  "export_version": 13,
+  "source_character_id": "3001146f-ac7a-405d-ad9f-a185e75851c0",
+  "name": "Llorvan Garlol",
+  "tier": 1,
+  "focus": "Abides in Stone",
+  "genre": null,
+  "might": 16,
+  "money": 0,
+  "notes": "",
+  "speed": 10,
+  "effort": 1,
+  "skills": [
+    {
+      "name": "Athletics",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "Regular training has improved your physical fitness, making you better at climbing, jumping, running long distances, and swimming tasks.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Intimidation",
+      "asset": 0,
+      "expert": false,
+      "source": "Species: Orc",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're good at swaying others with threatening words and/or fearsome presence. (except against other orcs)",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Perception",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You have a better chance to notice what others miss in a physical environment when searching an area, listening closely, or using some other sense to discover what's hidden or not obvious.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Recognizing Motive",
+      "asset": 0,
+      "expert": false,
+      "source": "Descriptor: Gloomy",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're practiced at determining someone else's lies, motives, and disposition.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Freely use all weapons",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Barbarian",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": [
+        "all"
+      ]
+    },
+    {
+      "name": "Freely use light and medium armor",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Barbarian",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": [
+        "light",
+        "medium"
+      ]
+    }
+  ],
+  "wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds_max": 3,
+    "minor_wounds_max": 9,
+    "moderate_wounds_max": 4
+  },
+  "cyphers": [
+    {
+      "form": "",
+      "kind": "Cypher",
+      "name": "Counterattack",
+      "level": 4,
+      "power": "",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.Cf6oBOqW",
+      "description": "In response to being hit with an attack, you immediately make an eased attack against that foe with an attack of your own, even though it is not your turn. Your attack must be of the same kind (melee or ranged) as the attack that hit you."
+    },
+    {
+      "form": "",
+      "kind": "Manifest Cypher",
+      "name": "Giant Size",
+      "level": 6,
+      "power": "Medium",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.aAKRaVEy",
+      "description": "Until you use a ten-minute or longer recovery, you grow to about one and a half times your normal size. While at this larger size, you add 4 points to your Might Pool and +2 to your Might Edge, but your Speed defense rolls are hindered. When the cypher ends, your Might Edge returns to normal, you lose the penalty to Speed defense, and you take 4 Might damage. If an NPC uses this cypher, they temporarily gain 4 health, ease their Might tasks by two steps, and hinder their Speed defense tasks.",
+      "display_name": "Potion Of Growth"
+    }
+  ],
+  "species": "Orc",
+  "weapons": [
+    {
+      "mod": 0,
+      "name": "Greatsword",
+      "stat": "Speed",
+      "tags": [
+        "Species bonus damage +1"
+      ],
+      "type": "Heavy",
+      "skill": "practiced",
+      "damage": 7,
+      "distance": "Immediate"
+    }
+  ],
+  "abilities": [
+    {
+      "cost": "1",
+      "name": "Frenzy",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Type: Barbarian",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.OmDrI8OY",
+      "description": "While in combat, you can enter a state of frenzy. While in this state, you can't use Intellect points, but you add +1 to your Might Edge and your Speed Edge. This effect lasts as long as you wish, but it ends if no combat is taking place within range of your senses. Effort: Ease your allies' attacks against one foe of your choice for the rest of the combat. Enabler.",
+      "additional_cost": "+",
+      "short_description": "While in combat, you can enter a state of frenzy."
+    },
+    {
+      "name": "Wilderness Survival",
+      "tier": 1,
+      "source": "Type: Barbarian",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.JHRnzBPC",
+      "description": "You know how to survive in unpeopled lands. After spending at least ten minutes in the wilderness and succeeding on a difficulty 2 outdoor survival task (or a difficulty your GM determines is appropriate to the area), you find something useful you were seeking. The useful thing might be shelter in the form of a cave or tree hollow, all the makings necessary to start a fire, a game animal you bring down with ease, or berries, mushrooms, root vegetables, or other food. You know how to best prepare any game or vegetation you find and are able to feed yourself and up to five allies. Enabler.",
+      "short_description": "You know how to survive in unpeopled lands."
+    },
+    {
+      "name": "Wounded Fury",
+      "tier": 1,
+      "source": "Type: Barbarian",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.Snv4pmKN",
+      "description": "While you have at least three moderate wounds or at least one major wound, you gain one free level of Effort you can apply to one of your attacks each round. At tier 3, the benefit increases to two free levels of Effort. Enabler.",
+      "short_description": "While you have at least three moderate wounds or at least one major wound, you gain one free level of Effort you can apply to one of your attacks each round."
+    },
+    {
+      "name": "Stone Body",
+      "tier": 1,
+      "source": "Focus: Abides in Stone",
+      "effects": [
+        {
+          "kind": "wound_capacity",
+          "amount": 2,
+          "severity": "minor"
+        },
+        {
+          "kind": "block_eased",
+          "steps": 1
+        },
+        {
+          "kind": "unarmed_damage_bonus",
+          "amount": 2
+        }
+      ],
+      "activation": "Enabler",
+      "content_id": "ccb.ability.P50DDnjb",
+      "description": "Your body is made of a hard substance like stone or crystal. Work with your GM to decide your exact form, though it is likely about the shape and size of a humanoid. You do not need to eat, drink, or breathe (though you do need rest and sleep). As a being of mineral, you can take two more minor wounds than normal and ease block rolls, and your unarmed attacks deal an additional 2 damage. Due to your relative mineral inflexibility, you have an inability in dodge tasks. Enabler.",
+      "short_description": "Your body is made of a hard substance like stone or crystal."
+    },
+    {
+      "name": "Intimidating Presence",
+      "tier": 1,
+      "source": "Focus: Abides in Stone",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.1McqfuOL",
+      "description": "Because of your stony presence, you gain an asset on all attempts to intimidate. Enabler.",
+      "short_description": "Because of your stony presence, you gain an asset on all attempts to intimidate."
+    },
+    {
+      "name": "Inflict +1 damage with heavy melee weapons",
+      "tier": 1,
+      "source": "Species: Orc",
+      "activation": "Enabler",
+      "description": "Applied to Greatsword."
+    }
+  ],
+  "artifacts": [],
+  "intellect": 10,
+  "background": "",
+  "descriptor": "Gloomy",
+  "focus_tree": {
+    "name": "Abides in Stone",
+    "abilities": [
+      {
+        "cost": null,
+        "name": "Intimidating Presence",
+        "pool": [],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.1McqfuOL",
+        "connections": [
+          "Stone Bash",
+          "Stone Body"
+        ],
+        "description": "Because of your stony presence, you gain an asset on all attempts to intimidate. Enabler.",
+        "additional_cost": "",
+        "short_description": "Because of your stony presence, you gain an asset on all attempts to intimidate."
+      },
+      {
+        "cost": null,
+        "name": "Stone Body",
+        "pool": [],
+        "tier": 1,
+        "effects": [
+          {
+            "kind": "wound_capacity",
+            "amount": 2,
+            "severity": "minor"
+          },
+          {
+            "kind": "block_eased",
+            "steps": 1
+          },
+          {
+            "kind": "unarmed_damage_bonus",
+            "amount": 2
+          }
+        ],
+        "activation": "Enabler",
+        "content_id": "ccb.ability.P50DDnjb",
+        "connections": [
+          "Stone Bash",
+          "Golem Grip",
+          "Field of Stones",
+          "Stoneknowing"
+        ],
+        "description": "Your body is made of a hard substance like stone or crystal. Work with your GM to decide your exact form, though it is likely about the shape and size of a humanoid. You do not need to eat, drink, or breathe (though you do need rest and sleep). As a being of mineral, you can take two more minor wounds than normal and ease block rolls, and your unarmed attacks deal an additional 2 damage. Due to your relative mineral inflexibility, you have an inability in dodge tasks. Enabler.",
+        "additional_cost": "",
+        "short_description": "Your body is made of a hard substance like stone or crystal."
+      },
+      {
+        "cost": 1,
+        "name": "Stoneknowing",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Last action",
+        "content_id": "ccb.ability.GXMDtD1m",
+        "connections": [
+          "Field of Stones"
+        ],
+        "description": "You are trained in working any kind of stone. In addition, if you touch a crystal or stone object or structure and concentrate, you learn its level and perhaps some relevant facts about its materials and structure. For example, you could learn that a brick wall is level 3 and conceals a hidden space behind it or that a boulder is level 5 and contains iron ore. Your GM may require an Intellect task for you to learn something especially subtle or secret. Last action.",
+        "additional_cost": "",
+        "short_description": "You are trained in working any kind of stone."
+      },
+      {
+        "cost": null,
+        "name": "Stone Bash",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.nFRwrhqq",
+        "connections": [
+          "Improved Stone Body"
+        ],
+        "description": "Your unarmed attack this round inflicts an additional 2 damage if you make it as a Last action. Enabler.",
+        "additional_cost": "",
+        "short_description": "Your unarmed attack this round inflicts an additional 2 damage if you make it as a Last action."
+      },
+      {
+        "cost": 3,
+        "name": "Golem Grip",
+        "pool": [
+          "Might"
+        ],
+        "tier": 2,
+        "activation": "Action",
+        "content_id": "ccb.ability.cZUUI7uc",
+        "connections": [
+          "Improved Stone Body",
+          "Golem Stomp"
+        ],
+        "description": "You can easily grab foes with your stone fists. Make an eased attack against a foe. If you succeed, you restrict their movement, preventing them from moving away and hindering their physical attacks and attempts to break free. If the target attempts to break free as their action, you must make a Might roll to continue holding them. If you are holding a target, you can squeeze them automatically on your turn (no roll required), inflicting 4 damage. Action.",
+        "additional_cost": "",
+        "short_description": "You can easily grab foes with your stone fists."
+      },
+      {
+        "cost": null,
+        "name": "Field of Stones",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.wvWUlvlf",
+        "connections": [
+          "Golem Stomp"
+        ],
+        "description": "You can attempt to hide in natural terrain, appearing as a natural rock formation. If the terrain is rocky and your stealth roll is a 15 or less, you can treat the roll as a 15. (This means you don't get a GM intrusion if you roll a 1.) In other terrain, your stealth task to blend in as rocks is eased by two steps. At tier 3: The minimum number rolled for this ability increases to 18. Enabler.",
+        "additional_cost": "",
+        "short_description": "You can attempt to hide in natural terrain, appearing as a natural rock formation."
+      },
+      {
+        "cost": null,
+        "name": "Improved Stone Body",
+        "pool": [],
+        "tier": 3,
+        "effects": [
+          {
+            "kind": "wound_capacity",
+            "amount": 1,
+            "severity": "moderate"
+          }
+        ],
+        "activation": "Enabler",
+        "content_id": "ccb.ability.046tFvJ4",
+        "connections": [
+          "Heavy Hands",
+          "Deep Reserves"
+        ],
+        "description": "You can take one more moderate wound than normal. Enabler.",
+        "additional_cost": "",
+        "short_description": "You can take one more moderate wound than normal."
+      },
+      {
+        "cost": 4,
+        "name": "Golem Stomp",
+        "pool": [
+          "Might"
+        ],
+        "tier": 3,
+        "activation": "Action",
+        "content_id": "ccb.ability.DUh4aVWU",
+        "connections": [
+          "Deep Reserves",
+          "Rolling Stone"
+        ],
+        "description": "You stomp on the ground with all of your strength, creating a shock wave. Make separate attacks against three creatures in immediate range. Each creature you hit takes 3 damage and you choose if they are pushed out of immediate range or are knocked prone. Action.",
+        "additional_cost": "",
+        "short_description": "You stomp on the ground with all of your strength, creating a shock wave."
+      },
+      {
+        "cost": null,
+        "name": "Heavy Hands",
+        "pool": [],
+        "tier": 4,
+        "effects": [
+          {
+            "kind": "unarmed_damage_bonus",
+            "amount": 2
+          }
+        ],
+        "activation": "Enabler",
+        "content_id": "ccb.ability.8aMrWOUZ",
+        "connections": [
+          "Still As a Statue"
+        ],
+        "description": "Your unarmed attacks deal an additional 2 damage. Enabler.",
+        "additional_cost": "",
+        "short_description": "Your unarmed attacks deal an additional 2 damage."
+      },
+      {
+        "cost": null,
+        "name": "Deep Reserves",
+        "pool": [],
+        "tier": 4,
+        "activation": "Action",
+        "content_id": "ccb.ability.RSpb36Sn",
+        "connections": [
+          "Still As a Statue",
+          "Structural Brace"
+        ],
+        "description": "When others are exhausted, you can push through. You can transfer up to 6 points among your Pools in any combination, at a rate of 1 point per round. For example, you could transfer 3 points of Speed to Might and 3 points of Intellect to Might, which would take a total of six rounds. This ability renews when you make a ten-hour recovery. Action.",
+        "additional_cost": "",
+        "short_description": "When others are exhausted, you can push through."
+      },
+      {
+        "cost": 5,
+        "name": "Rolling Stone",
+        "pool": [
+          "Might"
+        ],
+        "tier": 4,
+        "activation": "Last action",
+        "content_id": "ccb.ability.mdlbmMIB",
+        "connections": [
+          "Structural Brace"
+        ],
+        "description": "You can dive forward and contract your limbs, becoming a careening boulder moving up to a long distance. During this movement you can attack three foes by colliding with them. Make separate attack rolls for each; success means you inflict 6 damage. Last action.",
+        "additional_cost": "+",
+        "short_description": "You can dive forward and contract your limbs, becoming a careening boulder moving up to a long distance."
+      },
+      {
+        "cost": 5,
+        "name": "Still As a Statue",
+        "pool": [
+          "Might"
+        ],
+        "tier": 5,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.zqWI5Jkn",
+        "connections": [
+          "Mineralization"
+        ],
+        "description": "You freeze in place, burying your essence deep in your stone core. During this time, you lose all mobility as well as the ability to take physical actions. You cannot sense what's happening around you, and no time seems to pass for you. While using this ability, any wounds you take are reduced in severity by two steps. You rouse to normal wakefulness and mobility 24 hours later, removing three wounds of any severity. If an ally shakes you hard enough (with a minimum cost of 2 Might on their part), you rouse earlier, but no wounds (if you have any) are removed. Action to initiate.",
+        "additional_cost": "",
+        "short_description": "You freeze in place, burying your essence deep in your stone core."
+      },
+      {
+        "cost": 5,
+        "name": "Structural Brace",
+        "pool": [
+          "Might"
+        ],
+        "tier": 5,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.AAbWLfN2",
+        "connections": [
+          "Earthshake"
+        ],
+        "description": "You serve as a structural brace, additional pillar, or other support buttress for a structure in danger of collapsing. If you need to roll to prevent the structure from collapsing and your roll is 18 or less, treat the roll as an 18. (This means you don't get a GM intrusion if you roll a 1.) While serving as a brace, you cannot move from where you are and you automatically fail dodge tasks. You can take an extra action on your turn to end the effect early; otherwise it ends when you take a ten-hour recovery.\n\nAlternatively, you can simply hold up a mighty weight of up to 50 tons (45 tonnes) or use this ability to hold a door or gate shut (treating a roll of 18 or less as an 18, or higher with Effort).\n\nEffort: Increase the minimum number rolled for this ability by 3. Increase the weight you can hold by 10 tons (9 tonnes).\n\nAction to initiate.",
+        "additional_cost": "+",
+        "short_description": "You serve as a structural brace, additional pillar, or other support buttress for a structure in danger of collapsing."
+      },
+      {
+        "cost": null,
+        "name": "Mineralization",
+        "pool": [],
+        "tier": 6,
+        "effects": [
+          {
+            "kind": "wound_capacity",
+            "amount": 1,
+            "severity": "major"
+          }
+        ],
+        "activation": "Enabler",
+        "content_id": "ccb.ability.5imYSKsh",
+        "description": "You can take one more major wound than normal. Enabler.",
+        "additional_cost": "",
+        "short_description": "You can take one more major wound than normal."
+      },
+      {
+        "cost": 7,
+        "name": "Earthshake",
+        "pool": [
+          "Might",
+          "Intellect"
+        ],
+        "tier": 6,
+        "activation": "Action",
+        "content_id": "ccb.ability.wC9Wp5W7",
+        "description": "You trigger a violent earth movement in a short area within very long range. Buildings and terrain features are damaged, reducing their levels by 1 to 3, shedding debris and rubble. Creatures in the area take 6 damage from shaking and/or falling debris (roll a separate attack roll against each). Even on a failed attack, creatures in the area still take 3 damage. Action.",
+        "additional_cost": "",
+        "short_description": "You trigger a violent earth movement in a short area within very long range."
+      }
+    ],
+    "content_id": "ccb.focus.SBeace2y",
+    "description": "Your flesh is made of hard mineral, making you a hulking, difficult-to-harm humanoid.",
+    "genre_themes": [
+      "dungeon fantasy",
+      "space opera",
+      "superhero"
+    ],
+    "gm_intrusions": [
+      "Creatures of stone sometimes forget their own strength or weight",
+      "A walking statue can terrify common folk"
+    ],
+    "additional_equipment": ""
+  },
+  "might_edge": 1,
+  "might_pool": 16,
+  "speed_edge": 0,
+  "speed_pool": 10,
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": true,
+    "nameStyle": "fantasy",
+    "hasSpecies": true,
+    "tierReward": "ability",
+    "damageTrack": false,
+    "rulebookOrder": false,
+    "trainedSkills": 2,
+    "focusAbilities": "chosen",
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard",
+    "supernaturalStress": false
+  },
+  "campaign_id": "1e5795a0-ec6b-422d-a9b8-064701f0c8e6",
+  "creation_log": "",
+  "data_version": 13,
+  "recovery_adj": 0,
+  "second_focus": "",
+  "campaign_name": "",
+  "might_defense": "practiced",
+  "shield_wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0
+  },
+  "speed_defense": "practiced",
+  "character_type": "Barbarian",
+  "intellect_edge": 0,
+  "intellect_pool": 10,
+  "armor_modifiers": "",
+  "might_pool_note": "",
+  "resource_points": 0,
+  "speed_pool_note": "",
+  "focus_connection": "",
+  "focus_content_id": "ccb.focus.SBeace2y",
+  "experience_points": 0,
+  "intellect_defense": "practiced",
+  "second_descriptor": "",
+  "tier_improvements": [
+    {
+      "edge": null,
+      "other": null,
+      "pools": null,
+      "skill": null,
+      "effort": null
+    }
+  ],
+  "focus_display_name": "",
+  "recovery_rest_time": 0,
+  "species_content_id": "ccb.species.DSAEEuyi",
+  "allowed_cypher_kind": "Any",
+  "equipment_rich_text": "A greatsword\nappropriate clothing\nchainmail armor\na backpack\na bedroll\n50 feet (16 m) of rope\na crowbar\na wineskin (full)\nthree torches\nrations and water for three days\na tinderbox\nenough extra currency to buy a moderately priced item.",
+  "intellect_pool_note": "",
+  "only_search_my_genre": true,
+  "species_display_name": "",
+  "alt_experience_points": 0,
+  "background_connection": "",
+  "descriptor_content_id": "ccb.descriptor.Zfk4Xkd2",
+  "created_in_campaign_id": "1e5795a0-ec6b-422d-a9b8-064701f0c8e6",
+  "descriptor_display_name": "",
+  "cypher_carrying_capacity": 2,
+  "max_allowed_cypher_power": "Any",
+  "character_type_content_id": "ccb.type.LSbPAS04",
+  "second_focus_display_name": "",
+  "character_type_display_name": "",
+  "enable_alt_experience_points": false,
+  "second_descriptor_display_name": "",
+  "use_full_descriptions_pdf_export": false
+}

@@ -61,6 +61,7 @@ python main.py --input /path/to/my_sheets --output /path/to/exports
 
 # Optional pattern when input is a directory
 python main.py --input /path/to/my_sheets --pattern "*_final.txt"
+```
 
 ### Debug mode (optional)
 
@@ -71,7 +72,6 @@ python main.py --debug
 ```
 
 When debug is enabled, PNGs are written to `<output>/png_debug/` and temporary PDFs to `<output>/_debug_pdf/`.
-```
 
 ### Layout notes
 
@@ -80,15 +80,59 @@ When debug is enabled, PNGs are written to `<output>/png_debug/` and temporary P
 - Content flows in two columns (60/40 split) with denser spacing to reduce page count and empty areas.
 - Section headers are understated; long sections wrap and split across columns/pages cleanly.
 
-## 2nd Edition JSON (compact sheet)
+## Parsing Cypher 2nd Edition JSON files
 
-Cypher System 2nd edition character exports (`*_character.json`) are rendered as a compact, printer-friendly sheet:
+Cypher System 2nd edition character exports (`*_character.json`) can be loaded into Python or rendered as a compact, printer-friendly PDF. Run these commands from the repository root.
+
+### Convert JSON files to PDFs
+
+For a directory, set a glob pattern that matches the JSON exports. The default pattern is `*.txt`, so it will not select JSON files unless you specify one:
 
 ```bash
-python main.py -i json-examples -p "*_character.json"
+python main.py --input json-examples --pattern "*_character.json" --output output
 ```
 
-`.json` files are detected automatically; `.txt` sheets keep using the original renderer. Add `--debug` for PNG previews.
+To process one JSON file, pass its path as `--input`; the file extension selects the JSON loader:
+
+```bash
+python main.py --input "json-examples/agent_jacobson_bookish_fbi_agent_who_solves_mysteries_mcg_character.json" --output output
+```
+
+`.json` files use the compact sheet renderer, while `.txt` files continue to use the text-sheet parser and renderer. Add `--debug` to generate PNG previews and whitespace metrics:
+
+```bash
+python main.py --input json-examples --pattern "*_character.json" --output output --debug
+```
+
+### Load and inspect JSON in Python
+
+Use `load_character()` to read a JSON file and normalize it into a `CharacterData` object. To parse a JSON dictionary that is already loaded, use `parse_character()` instead:
+
+```python
+import json
+from pathlib import Path
+
+from src.json_loader import load_character, parse_character
+
+character = load_character(Path("json-examples/agent_jacobson_bookish_fbi_agent_who_solves_mysteries_mcg_character.json"))
+print(character.name)
+print(character.identity)
+for pool in character.pools:
+    print(pool.name, pool.pool, pool.edge, pool.defense)
+
+with Path("some_character.json").open(encoding="utf-8-sig") as file:
+    raw_character = json.load(file)
+character_from_dict = parse_character(raw_character)
+```
+
+The loader converts the export's JSON object into `CharacterData`; missing values use sensible empty or numeric defaults. The normalized object includes:
+
+- `name`, `identity`, `tier`, `effort`, and `xp`
+- `pools` (Might, Speed, and Intellect, each with pool, edge, and defense) and `wounds`
+- `skills`, `abilities`, `weapons`, and `cyphers`
+- `equipment`, `armor`, `background`, `notes`, `money`, `recovery_bonus`, and `cypher_limit`
+
+Rich-text HTML is stripped from descriptions and free-text fields. Abilities use `short_description` when it is present, otherwise `description`; skill training is exposed as a level marker (`T`, `S`, `E`, or `I`). See [src/json_loader.py](src/json_loader.py) for the exact export-to-field mapping and [json-examples/](json-examples/) for sample files.
 
 - **Contents**: name and identity, tier/effort/XP, recovery, Might/Speed/Intellect pools with edge and a "current" box, wound tracks, then three flowing columns: skills, attacks, armor & modifiers, special abilities, cyphers (with blank lines for unfilled slots), equipment, background and notes. Empty sections are omitted.
 - **Text selection**: abilities and cyphers show `short_description` when present, otherwise `description` (HTML is stripped); attacks show their `description`. Skills show only their name and training level, with no description. `__italic__` and `**bold**` markers in the text are rendered as emphasis.

@@ -1,0 +1,463 @@
+{
+  "export_version": 13,
+  "source_character_id": "2bcb02ff-0f1a-4325-9b5c-99cc00aa61b2",
+  "data_version": 13,
+  "name": "Faber",
+  "descriptor": "Rugged",
+  "second_descriptor": "",
+  "species": "",
+  "character_type": "Stagecoach Driver",
+  "focus": "Explores",
+  "second_focus": "",
+  "genre": null,
+  "descriptor_display_name": "",
+  "second_descriptor_display_name": "",
+  "species_display_name": "",
+  "character_type_display_name": "",
+  "focus_display_name": "",
+  "second_focus_display_name": "",
+  "might": 14,
+  "might_pool": 14,
+  "might_edge": 0,
+  "might_defense": "practiced",
+  "might_pool_note": "",
+  "speed": 8,
+  "speed_pool": 8,
+  "speed_edge": 0,
+  "speed_defense": "practiced",
+  "speed_pool_note": "",
+  "intellect": 10,
+  "intellect_pool": 10,
+  "intellect_edge": 0,
+  "intellect_defense": "practiced",
+  "intellect_pool_note": "",
+  "tier": 1,
+  "effort": 1,
+  "experience_points": 0,
+  "alt_experience_points": 0,
+  "resource_points": 0,
+  "recovery_rest_time": 0,
+  "recovery_adj": 0,
+  "money": 0,
+  "cypher_carrying_capacity": 2,
+  "wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds_max": 3,
+    "minor_wounds_max": 4,
+    "moderate_wounds_max": 3
+  },
+  "shield_wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0
+  },
+  "skills": [
+    {
+      "name": "Animal Care",
+      "asset": 0,
+      "expert": false,
+      "source": "Descriptor: Rugged",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "Your experience with animals allows you to understand their needs and intentions, calm distressed animals, and attempt to influence them peacefully.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Navigation",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "Your sense of direction is well honed, and you are familiar with using maps, cues from the environment, and/or tools appropriate to the setting to find your way through an unfamiliar or confusing landscape.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Outdoor Survival",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You know the basics of hunting, trapping, fishing, and other ways to find (and prepare) game and vegetation for food, as well as locating drinkable water and shelter in wilderness areas.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Riding",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You know how to ride and care for a horse, camel, or similar mount. Alternatively, you know how to ride and care for a motorcycle, bicycle, or similar mechanical device appropriate to your game's setting.",
+      "specialized": false,
+      "is_proficiency": false
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Untamed Recovery",
+      "tier": 1,
+      "source": "Focus: Explores",
+      "effects": [
+        {
+          "kind": "extra_recovery",
+          "amount": 1
+        }
+      ],
+      "activation": "Enabler",
+      "content_id": "ccb.ability.nrPk9qTJ",
+      "description": "You gain an extra one-action recovery each day. Enabler.",
+      "short_description": "You gain an extra one-action recovery each day."
+    },
+    {
+      "name": "Tough",
+      "tier": 1,
+      "source": "Focus: Explores",
+      "effects": [
+        {
+          "kind": "wound_capacity",
+          "amount": 1,
+          "severity": "minor"
+        }
+      ],
+      "activation": "Enabler",
+      "content_id": "ccb.ability.aWuVQ0XY",
+      "description": "You can take an additional minor wound. Enabler.",
+      "short_description": "You can take an additional minor wound."
+    }
+  ],
+  "weapons": [
+    {
+      "mod": 0,
+      "cost": "",
+      "name": "Unarmed",
+      "tags": [],
+      "type": "Light",
+      "skill": "practiced",
+      "damage": 2,
+      "distance": "Immediate",
+      "activation": "",
+      "description": "Punches, kicks and other unarmed attacks count as a light weapon."
+    },
+    {
+      "mod": 0,
+      "cost": "",
+      "name": "Nightstick",
+      "tags": [],
+      "type": "Light",
+      "skill": "practiced",
+      "damage": 2,
+      "distance": "Immediate",
+      "activation": "",
+      "description": "Light weapon"
+    }
+  ],
+  "cyphers": [
+    {
+      "form": "",
+      "kind": "Manifest Cypher",
+      "name": "Enhanced Reflexes",
+      "level": 6,
+      "power": "Low",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.0wQQaxHj",
+      "description": "Until you use a one-hour or longer recovery, you have an asset on noncombat tasks requiring manual dexterity, such as pickpocketing, lockpicking, juggling, defusing a bomb, or performing surgery."
+    },
+    {
+      "form": "",
+      "kind": "Cypher",
+      "name": "Motivated Aid",
+      "level": 4,
+      "power": "",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.mJ3tozP7",
+      "description": "If you use your action to __help__ someone, they gain a total of three assets on their task. (For this task, the asset limit is three instead of two.) You can use this cypher before or after they roll."
+    }
+  ],
+  "artifacts": [],
+  "tier_improvements": [
+    {
+      "edge": null,
+      "other": null,
+      "pools": null,
+      "skill": null,
+      "effort": null
+    }
+  ],
+  "equipment_rich_text": "Appropriate clothing\nA raincoat\nA used vehicle\nA smartphone\nA smartwatch or wireless earbuds\nA laptop or tablet computer\nA basic purse or wallet\nA sticky notes pad and pen\nA tin of breath fresheners\nA bottle of painkillers\nA penknife\nCurrency equivalent to a moderately priced item",
+  "armor_modifiers": "",
+  "background": "",
+  "notes": "",
+  "background_connection": "",
+  "focus_connection": "",
+  "creation_log": "",
+  "enable_alt_experience_points": false,
+  "campaign_name": "",
+  "use_full_descriptions_pdf_export": false,
+  "allowed_cypher_kind": "Any",
+  "only_search_my_genre": true,
+  "max_allowed_cypher_power": "Any",
+  "focus_tree": {
+    "name": "Explores",
+    "abilities": [
+      {
+        "cost": null,
+        "name": "Exploration Survivor",
+        "pool": [],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.pWqwRdAt",
+        "connections": [
+          "Experienced Explorer",
+          "Beast Companion",
+          "Tough"
+        ],
+        "description": "You know how to survive in new and strange locations. After spending at least ten minutes in a region and succeeding on a outdoor survival task (generally difficulty 2, or whatever the GM determines is appropriate to the area), you find something useful you were seeking. The useful thing might be shelter in the form of a cave or tree hollow, materials to start a fire, fresh water, a game animal you bring down with ease, edible plants and fungi, or something to counteract a bleeding wound or poison. You are able to feed yourself and five allies for as long as you remain in this region. Once you've been to a notable location within a region (such as your campsite or a prominent landmark), you know the general direction and distance to it from where you are right now. Enabler.",
+        "additional_cost": "",
+        "short_description": "You know how to survive in new and strange locations."
+      },
+      {
+        "cost": null,
+        "name": "Tough",
+        "pool": [],
+        "tier": 1,
+        "effects": [
+          {
+            "kind": "wound_capacity",
+            "amount": 1,
+            "severity": "minor"
+          }
+        ],
+        "activation": "Enabler",
+        "content_id": "ccb.ability.aWuVQ0XY",
+        "connections": [
+          "Untamed Recovery"
+        ],
+        "description": "You can take an additional minor wound. Enabler.",
+        "additional_cost": "",
+        "short_description": "You can take an additional minor wound."
+      },
+      {
+        "cost": null,
+        "name": "Untamed Recovery",
+        "pool": [],
+        "tier": 1,
+        "effects": [
+          {
+            "kind": "extra_recovery",
+            "amount": 1
+          }
+        ],
+        "activation": "Enabler",
+        "content_id": "ccb.ability.nrPk9qTJ",
+        "connections": [
+          "Experienced Explorer",
+          "Beast Companion"
+        ],
+        "description": "You gain an extra one-action recovery each day. Enabler.",
+        "additional_cost": "",
+        "short_description": "You gain an extra one-action recovery each day."
+      },
+      {
+        "cost": null,
+        "name": "Experienced Explorer",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.da18UuTs",
+        "connections": [
+          "Animal Senses and Sensibilities"
+        ],
+        "description": "Your experience with creatures, plants, and substances in various regions gives you some additional protection against them. Your defense rolls against poison are eased and you reduce wounds from poison by one step (major to moderate, moderate to minor, minor to none). For example, if you are bitten by a snake whose poison inflicts a moderate wound, you take a minor wound from the poison. You are immune to natural diseases. When in the wild, natural effects such as tall grass, thick brush, rugged terrain, landslides, and bad weather do not hinder you or slow your movement, and any wounds from them are reduced by one step. Finally, you can find edible food and potable water in the wilderness, enough to feed yourself and a few other people, if given an hour or so to explore. Enabler.",
+        "additional_cost": "",
+        "short_description": "Your experience with creatures, plants, and substances in various regions gives you some additional protection against them."
+      },
+      {
+        "cost": null,
+        "name": "Beast Companion",
+        "pool": [],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.fSh7qEn6",
+        "connections": [
+          "Wilderness Encouragement"
+        ],
+        "description": "You gain a follower that is a level 2 beast of your size or smaller that accompanies you and follows your instructions. You and the GM must work out the appearance and personality of your beast. Its movement is based on its creature type (avian, swimmer, and so on). If your beast companion dies, you can use your resources hunting in the wild for a few days to locate and befriend a new one. Enabler.",
+        "additional_cost": "",
+        "short_description": "You gain a follower that is a level 2 beast of your size or smaller that accompanies you and follows your instructions."
+      },
+      {
+        "cost": null,
+        "name": "Animal Senses and Sensibilities",
+        "pool": [],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.2W1B8eU6",
+        "connections": [
+          "Wild Camouflage",
+          "Wilderness Awareness",
+          "Wilderness Encouragement"
+        ],
+        "description": "Most of the time, if you're about to walk into an ambush or a trap that is level 4 or lower, the GM should alert you (though depending on the circumstances, you may not have time to warn your companions). Even if you are unaware of an incoming attack, the attacker doesn't gain any advantage against you, such as from surprise. Enabler.",
+        "additional_cost": "",
+        "short_description": "Most of the time, if you're about to walk into an ambush or a trap that is level 4 or lower, the GM should alert you (though depending on the circumstances, you may not have time to warn your companions)."
+      },
+      {
+        "cost": 3,
+        "name": "Wilderness Encouragement",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Action",
+        "content_id": "ccb.ability.7U0SXXji",
+        "connections": [
+          "Wild Camouflage",
+          "Wilderness Awareness"
+        ],
+        "description": "Your knowledge and experience allow you to help others rest and recover. While in the wilderness or when talking about your time in the wilderness, choose one ally within short range who can understand you (you can choose yourself). The ally can immediately make an extra one-action recovery or remove a moderate wound. You can't use this ability on the same creature again until they've used one of their own recoveries. Action.",
+        "additional_cost": "",
+        "short_description": "Your knowledge and experience allow you to help others rest and recover."
+      },
+      {
+        "cost": 4,
+        "name": "Wild Camouflage",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 4,
+        "activation": "Action",
+        "content_id": "ccb.ability.CMOPnZe3",
+        "connections": [
+          "The Wild Is on Your Side"
+        ],
+        "description": "By adjusting your clothing, using various disguise tricks, and drawing upon your deep knowledge of your surroundings, you are hard to make out in the wilderness until you use a ten-minute or longer recovery. While you are camouflaged, you gain two assets to dodge and stealth. This effect ends early if you do something to reveal your presence or position-attacking, using a special ability with an obvious effect, moving a large object, and so on. Action.",
+        "additional_cost": "",
+        "short_description": "By adjusting your clothing, using various disguise tricks, and drawing upon your deep knowledge of your surroundings, you are hard to make out in the wilderness until you use a ten-minute or longer recovery."
+      },
+      {
+        "cost": 4,
+        "name": "Wilderness Awareness",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 4,
+        "activation": "Action",
+        "content_id": "ccb.ability.z7FprXZ2",
+        "connections": [
+          "Explorer's Awareness"
+        ],
+        "description": "Your connection to the natural world extends to a degree that some would call supernatural. While in the wilderness, you can extend your senses 1 mile (1.6 km) in any direction and ask the GM a very simple, general question about that area, such as \"Where is the enemy camp?\" or \"Is my friend Deithan still alive?\" or \"Where's the most poisonous thing I could find?\" If the answer you seek is not in the area, you receive no information. Action.",
+        "additional_cost": "",
+        "short_description": "Your connection to the natural world extends to a degree that some would call supernatural."
+      },
+      {
+        "cost": 5,
+        "name": "The Wild Is on Your Side",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 5,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.UGYQcwbt",
+        "connections": [
+          "One With the Wild",
+          "Survivor",
+          "Explorer's Awareness"
+        ],
+        "description": "Nature itself intervenes against your foes within short range. Until you use a ten-minute or longer recovery, rocks trip them, vines entangle them, insects bite them, small animals distract or confuse them, and so on, hindering all their tasks. You can only use this ability when in a wilderness environment. Enabler.",
+        "additional_cost": "",
+        "short_description": "Nature itself intervenes against your foes within short range."
+      },
+      {
+        "cost": null,
+        "name": "Explorer's Awareness",
+        "pool": [],
+        "tier": 5,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.VbxTSD12",
+        "connections": [
+          "One With the Wild",
+          "Survivor"
+        ],
+        "description": "You're instinctively vigilant about potential threats, foes, obstacles, and hazards in your line of sight. When you use Effort on initiative and perception tasks, you gain two free levels of Effort. Enabler.",
+        "additional_cost": "",
+        "short_description": "You're instinctively vigilant about potential threats, foes, obstacles, and hazards in your line of sight."
+      },
+      {
+        "cost": 6,
+        "name": "One With the Wild",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 6,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.eeArHN4A",
+        "description": "You and your allies gain an unusual connection to the wilderness within long range until you use a one-hour or longer recovery. This has three effects: Natural animals and plants in the area will not knowingly harm you or your allies. You and your allies increase their Might Edge, Speed Edge, and Intellect Edge by 1. Any recoveries made during this period restore twice as many points. Action to initiate.",
+        "additional_cost": "",
+        "short_description": "You and your allies gain an unusual connection to the wilderness within long range until you use a one-hour or longer recovery."
+      },
+      {
+        "cost": null,
+        "name": "Survivor",
+        "pool": [],
+        "tier": 6,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.zgu7z5vx",
+        "description": "If you have a minor or moderate wound, you can rally without using any Might points. This ability renews each time you take a recovery. Enabler.",
+        "additional_cost": "",
+        "short_description": "If you have a minor or moderate wound, you can rally without using any Might points."
+      }
+    ],
+    "content_id": "ccb.focus.gKaW2GpJ",
+    "description": "You love discovering and exploring new locations, whether a tranquil valley, a dangerous wasteland, or a forbidding planet-and you have the necessary skills to survive and thrive in those places.",
+    "genre_themes": [
+      "dungeon fantasy",
+      "swords & sorcery",
+      "epic fantasy",
+      "hard science fiction",
+      "space opera",
+      "postapocalypse",
+      "superhero",
+      "real_world"
+    ],
+    "gm_intrusions": [
+      "Maps get lost",
+      "An important detail is overlooked",
+      "An NPC disparages the character for being ignorant or uncivilized"
+    ],
+    "additional_equipment": ""
+  },
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": false,
+    "nameStyle": "modern",
+    "hasSpecies": false,
+    "tierReward": "skill",
+    "damageTrack": false,
+    "rulebookOrder": false,
+    "trainedSkills": 3,
+    "focusAbilities": "chosen",
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard",
+    "supernaturalStress": false
+  },
+  "campaign_id": "fa8825f7-e695-41ab-81a0-d370f8f4349a",
+  "focus_content_id": "ccb.focus.gKaW2GpJ",
+  "descriptor_content_id": "ccb.descriptor.Un78dOu6",
+  "created_in_campaign_id": "fa8825f7-e695-41ab-81a0-d370f8f4349a"
+}

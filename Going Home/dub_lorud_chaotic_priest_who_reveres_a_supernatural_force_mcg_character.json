@@ -1,0 +1,560 @@
+{
+  "export_version": 13,
+  "source_character_id": "e18818f3-7a73-45a1-9aa6-e087f94c3d9e",
+  "name": "Dub Lorud",
+  "tier": 1,
+  "focus": "Reveres a Supernatural Force",
+  "genre": null,
+  "might": 10,
+  "money": 0,
+  "notes": "",
+  "speed": 10,
+  "effort": 1,
+  "skills": [
+    {
+      "name": "Healing",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're experienced in diagnosing and dealing with sickness, bruises, cuts, breaks, and other injuries, and are proficient with healing tasks. Your background might include a medical specialty such as nursing, dentistry, optometry, audiology, or something similar. Treatment uses this skill.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Initiative",
+      "asset": 0,
+      "expert": false,
+      "source": "Descriptor: Chaotic",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "Your reactions are honed, giving you skill in initiative tasks during combat.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Magic Lore",
+      "asset": 0,
+      "expert": false,
+      "source": "Species: Hellborn",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You've studied magical traditions of many different sorts and know something about the different organizations and schools, leading magical practitioners, sources of power, fabled artifacts, and more. Your lore helps you identify magic items, the potential purpose of a strange ritual, or how an active spell is working, or gain some similar insight. By spending a minute concentrating on an object or area, you can determine if there is any magic present; by examining a magical object or area and making a magic lore roll against the target's level, you can determine the magic's general purpose or function.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Religious Lore",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You know about the gods and pantheons of the world; their cults, temples, and priesthoods; and their doctrines, holy artifacts, methods of worship, and religious holidays. Your lore helps you identify holy items if any exist in your setting, the potential purpose of a religious ceremony, or how divine influence might be affecting an area, or gain some similar insight.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Freely use light and medium armor",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Priest",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": [
+        "light",
+        "medium"
+      ]
+    },
+    {
+      "name": "Freely use light and medium weapons",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Priest",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": [
+        "light",
+        "medium"
+      ]
+    }
+  ],
+  "wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds_max": 3,
+    "minor_wounds_max": 5,
+    "moderate_wounds_max": 4
+  },
+  "cyphers": [
+    {
+      "form": "",
+      "kind": "Cypher",
+      "name": "Crying Jag",
+      "level": 4,
+      "power": "Nonstandard",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.UYFSjIib",
+      "description": "Make a hindered interaction roll against a foe in short range who can see and hear you. If you succeed, you upset them enough that they start crying. This might hinder them by two steps for about a round, make them leave the area for a while, or prompt one of their allies to comfort them."
+    },
+    {
+      "form": "",
+      "kind": "Manifest Cypher",
+      "name": "Zone of Privacy",
+      "level": 6,
+      "power": "Low",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.AWruHJeW",
+      "description": "Until you use a one-hour or longer recovery, an area within immediate range of you becomes shielded against effects outside the area that attempt to see, hear, or otherwise sense what occurs inside. Any attempts to do so allow you to roll an Intellect defense task; success means the area appears as a blur to any sense applied.",
+      "display_name": "Amulet Of Nondetection"
+    },
+    {
+      "form": "",
+      "kind": "Manifest Cypher",
+      "name": "Intellect Booster",
+      "level": 6,
+      "power": "Medium",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.O74KbhlS",
+      "description": "Until you use a one-hour or longer recovery, your Intellect Edge increases by 1.",
+      "display_name": "Potion Of Mental Clarity"
+    }
+  ],
+  "species": "Hellborn",
+  "weapons": [
+    {
+      "mod": 0,
+      "name": "Battleaxe",
+      "stat": "Speed",
+      "type": "Medium",
+      "skill": "practiced",
+      "damage": 4,
+      "distance": "Immediate"
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Reduce severity of wounds from fire and heat by one step",
+      "tier": 1,
+      "source": "Species: Hellborn",
+      "activation": "Enabler",
+      "description": ""
+    },
+    {
+      "name": "Cypher Use",
+      "tier": 1,
+      "source": "Type: Priest",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.wPHLpMQu",
+      "description": "You can bear one additional cypher at a time. Enabler.",
+      "short_description": "You can bear one additional cypher at a time."
+    },
+    {
+      "cost": "3",
+      "name": "Idol",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Type: Priest",
+      "activation": "Ten minutes to initiate",
+      "content_id": "ccb.ability.PpsXt23I",
+      "description": "At the conclusion of a ten-minute ritual, you create an idol that persists until its magic is exhausted. The idol could be a symbol etched in stone, a figurine woven from twigs, a small carving, or something similar. The idol must be set on a solid surface with a nod toward being protected from the elements, such as being set in a tree hollow, at the base of a wall, or inside a structure.\n\nThe idol's holy connection to the ineffable provides your choice of one of the following fixed benefits. Whoever prays to the idol as their action gains this benefit whether you are present or not. The idol has a depletion of 1-2 in 1d6; roll each time it grants its benefit to someone.\n\nBestial Fury: The supplicant is infused with a latent spirit of bestial fury. The fury activates when the supplicant loses their temper or they choose to rouse it as an extra action on their turn.\n\nWhen the fury emerges, the character visibly changes into a swollen, rage-filled version of themselves. While furious, they can't spend Intellect points for any reason other than to try to regain their composure. They attack any and every living creature within short range, rolling twice for each attack and taking the better result. The fury lasts until they use a ten-minute or longer recovery or they use an action to succeed on a difficulty 2 Intellect task. When the supplicant reverts to normal, the physical toll of the change deals two moderate wounds. (A furious NPC supplicant is effectively one level higher and takes 6 damage when the fury ends.)\n\nHealing: The severity of one of the supplicant's wounds is reduced by one step.\n\nSpiritual Cleanse: The supplicant is freed from one curse, demonic possession, or similar spiritual affliction of level 5 or less.\n\nEffort: You can carry the idol with you.\n\nTen minutes to initiate.",
+      "additional_cost": "+",
+      "short_description": "At the conclusion of a ten-minute ritual, you create an idol that persists until its magic is exhausted."
+    },
+    {
+      "cost": "1",
+      "name": "Retribution",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Type: Priest",
+      "activation": "Last action",
+      "content_id": "ccb.ability.jd8LxLjy",
+      "description": "You call forth the powers of a deity to assail a foe within short range that you can see. If your Intellect attack hits, the target takes 3 damage; they are also marked with an obvious sign relating to that deity until you make a ten-minute or longer recovery. For example, if you call for the retribution of Thesk the Serpent Lord, the attack looks like ephemeral snakes twining around and biting your foe, and they are marked on their forehead or another obvious location with glowing fangs or a snake's head. At tier 3, the retribution increases to 5 damage. Last action.",
+      "short_description": "You call forth the powers of a deity to assail a foe within short range that you can see."
+    },
+    {
+      "cost": "4",
+      "name": "Defensive Precognition",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Focus: Reveres a Supernatural Force",
+      "activation": "Action to initiate",
+      "content_id": "ccb.ability.8wpOq3y4",
+      "description": "You automatically dodge all ranged attacks (no roll required). However, on your next turn after you're attacked with a ranged attack, all your other actions are hindered. This ability lasts until you use a ten-minute or longer recovery. Action to initiate.",
+      "short_description": "You automatically dodge all ranged attacks (no roll required)."
+    },
+    {
+      "cost": "2",
+      "name": "Use the Force",
+      "pool": "Intellect",
+      "tier": 1,
+      "source": "Focus: Reveres a Supernatural Force",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.t8lRSrZG",
+      "description": "You gain an asset on a single noncombat task you attempt this turn. You cannot use this ability again until after you take a recovery. Enabler.",
+      "short_description": "You gain an asset on a single noncombat task you attempt this turn."
+    },
+    {
+      "name": "Inflict +1 damage with unarmed attacks",
+      "tier": 1,
+      "source": "Species: Hellborn",
+      "activation": "Enabler",
+      "description": "Not auto-applied to Battleaxe."
+    }
+  ],
+  "artifacts": [],
+  "intellect": 16,
+  "background": "",
+  "descriptor": "Chaotic",
+  "focus_tree": {
+    "name": "Reveres a Supernatural Force",
+    "abilities": [
+      {
+        "cost": 4,
+        "name": "Defensive Precognition",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.8wpOq3y4",
+        "connections": [
+          "Telepathic Message",
+          "Use the Force"
+        ],
+        "description": "You automatically dodge all ranged attacks (no roll required). However, on your next turn after you're attacked with a ranged attack, all your other actions are hindered. This ability lasts until you use a ten-minute or longer recovery. Action to initiate.",
+        "additional_cost": "",
+        "short_description": "You automatically dodge all ranged attacks (no roll required)."
+      },
+      {
+        "cost": 2,
+        "name": "Use the Force",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.t8lRSrZG",
+        "connections": [
+          "Telepathic Message",
+          "Desperate Feat",
+          "Telekinesis",
+          "Push"
+        ],
+        "description": "You gain an asset on a single noncombat task you attempt this turn. You cannot use this ability again until after you take a recovery. Enabler.",
+        "additional_cost": "",
+        "short_description": "You gain an asset on a single noncombat task you attempt this turn."
+      },
+      {
+        "cost": 2,
+        "name": "Push",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 1,
+        "activation": "Action",
+        "content_id": "ccb.ability.WLWH0i0z",
+        "description": "You telekinetically push a target within short range an immediate distance in any direction. You must be able to see the target, it must be your size or smaller, and it must not be affixed to anything. The push is quick, and the force is about as direct and crude as a kick or punch. Action.",
+        "additional_cost": "",
+        "short_description": "You telekinetically push a target within short range an immediate distance in any direction."
+      },
+      {
+        "cost": 2,
+        "name": "Telepathic Message",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 2,
+        "activation": "Action to initiate",
+        "content_id": "ccb.ability.W6ig5eD7",
+        "connections": [
+          "Psychic Suggestion"
+        ],
+        "description": "You can send a one-way telepathic message lasting about a minute. You must have at least seen the target before, and they must be on the same planet as you. The target recognizes the contact as a telepathic message and may recognize your mental \"voice.\" Effort: Increase the range to anywhere in the same star system. Increase the range to anywhere in the same galaxy (this requires three levels of Effort). Action to initiate.",
+        "additional_cost": "+",
+        "short_description": "You can send a one-way telepathic message lasting about a minute."
+      },
+      {
+        "cost": null,
+        "name": "Desperate Feat",
+        "pool": [],
+        "tier": 2,
+        "effects": [
+          {
+            "kind": "edge_bonus",
+            "pool": "might",
+            "amount": 1,
+            "auto_apply": false
+          },
+          {
+            "kind": "edge_bonus",
+            "pool": "speed",
+            "amount": 1,
+            "auto_apply": false
+          },
+          {
+            "kind": "edge_bonus",
+            "pool": "intellect",
+            "amount": 1,
+            "auto_apply": false
+          }
+        ],
+        "activation": "Enabler",
+        "content_id": "ccb.ability.Z5880Nv4",
+        "connections": [
+          "Psychic Suggestion",
+          "Acrobatic Attack"
+        ],
+        "description": "While you have at least one moderate or major wound, you add +1 Edge to the Pool of your choice. Enabler.",
+        "additional_cost": "",
+        "short_description": "While you have at least one moderate or major wound, you add +1 Edge to the Pool of your choice."
+      },
+      {
+        "cost": 2,
+        "name": "Telekinesis",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 2,
+        "activation": "Action",
+        "content_id": "ccb.ability.3koV8mg9",
+        "connections": [
+          "Acrobatic Attack"
+        ],
+        "description": "You telekinetically affect an object you can see within long range that is not too heavy for you to physically affect if you were standing next to it and could use your hands normally. Options include closing or opening a door, writing a simple symbol or a few words with a writing instrument, transferring an object a short distance, wresting an object from another creature's grasp (on a successful Intellect roll versus their level), pushing a creature an immediate distance (with a successful attack roll), or even hindering a creature's attack or defense by applying restraining pressure to a leg or arm (with a successful attack roll). In all cases, the effect must occur over the course of one round. Action.",
+        "additional_cost": "",
+        "short_description": "You telekinetically affect an object you can see within long range that is not too heavy for you to physically affect if you were standing next to it and could use your hands normally."
+      },
+      {
+        "cost": 4,
+        "name": "Psychic Suggestion",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 3,
+        "activation": "Action",
+        "content_id": "ccb.ability.oqWftCee",
+        "connections": [
+          "Unbalancing Strike",
+          "Telekinetic Crush"
+        ],
+        "description": "If your Intellect attack succeeds, a target within short range takes the action you indicate on their next turn. If this action would cause direct harm to the creature or their allies, your mental attack is hindered. Action.",
+        "additional_cost": "",
+        "short_description": "If your Intellect attack succeeds, a target within short range takes the action you indicate on their next turn."
+      },
+      {
+        "cost": 1,
+        "name": "Acrobatic Attack",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 3,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.qEyhfsK9",
+        "connections": [
+          "Unbalancing Strike",
+          "Telekinetic Crush"
+        ],
+        "description": "You leap into the attack, twisting or flipping through the air. If you use Effort on the attack roll, you get a free level of Effort on it. If you roll a natural 17 or 18, instead of inflicting extra damage you can choose to have a minor effect. You can't use this ability if you can't freely use the armor you're wearing. Enabler.",
+        "additional_cost": "+",
+        "short_description": "You leap into the attack, twisting or flipping through the air."
+      },
+      {
+        "cost": 4,
+        "name": "Unbalancing Strike",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 4,
+        "activation": "Action",
+        "content_id": "ccb.ability.J3AOfNdn",
+        "connections": [
+          "Total Awareness"
+        ],
+        "description": "Make a melee attack to knock your foe off balance. This attack is eased by two steps. If you succeed, you inflict damage and all actions they attempt on their next turn are hindered. Action.",
+        "additional_cost": "",
+        "short_description": "Make a melee attack to knock your foe off balance."
+      },
+      {
+        "cost": 4,
+        "name": "Telekinetic Crush",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 4,
+        "activation": "Action",
+        "content_id": "ccb.ability.tgLr9p9J",
+        "connections": [
+          "Telekinetic Throw"
+        ],
+        "description": "Make a hindered Intellect attack against a nonliving foe (such as a robot or zombie). If you succeed, you crush them, inflicting 6 damage. Action.",
+        "additional_cost": "",
+        "short_description": "Make a hindered Intellect attack against a nonliving foe (such as a robot or zombie)."
+      },
+      {
+        "cost": null,
+        "name": "Total Awareness",
+        "pool": [],
+        "tier": 5,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.5BcyELfa",
+        "connections": [
+          "Return to Sender",
+          "Lethal Capability"
+        ],
+        "description": "You automatically and frequently use your special senses to check your immediate vicinity, making it very difficult to surprise, hide from, or sneak up on you. When you use Effort on initiative and perception tasks, you gain two free levels of Effort. Enabler.",
+        "additional_cost": "",
+        "short_description": "You automatically and frequently use your special senses to check your immediate vicinity, making it very difficult to surprise, hide from, or sneak up on you."
+      },
+      {
+        "cost": 5,
+        "name": "Telekinetic Throw",
+        "pool": [
+          "Intellect"
+        ],
+        "tier": 5,
+        "activation": "Action",
+        "content_id": "ccb.ability.wRTcWbFT",
+        "connections": [
+          "Return to Sender",
+          "Lethal Capability"
+        ],
+        "description": "You telekinetically grab an object within short range and hurl it at a target within short range. (To throw a creature instead of an object, you first have to telekinetically grab them with a successful Intellect attack.) Make an Intellect attack against your target. If you succeed, your target and whatever you throw each take 6 damage. Action.",
+        "additional_cost": "",
+        "short_description": "You telekinetically grab an object within short range and hurl it at a target within short range."
+      },
+      {
+        "cost": 3,
+        "name": "Return to Sender",
+        "pool": [
+          "Speed"
+        ],
+        "tier": 6,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.cUWp4cGw",
+        "description": "If you successfully block or dodge a melee attack, you can immediately make a melee attack against the attacking foe. You can't use this ability again until after you take your normal turn. Enabler.",
+        "additional_cost": "",
+        "short_description": "If you successfully block or dodge a melee attack, you can immediately make a melee attack against the attacking foe."
+      },
+      {
+        "cost": null,
+        "name": "Lethal Capability",
+        "pool": [],
+        "tier": 6,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.2eCAdu6j",
+        "repeatable": {
+          "max_selections": null
+        },
+        "description": "You inflict an additional 5 damage with attacks of one specific type, such as a thrown knife, a shot with a blaster, unarmed attacks, or some other specific attack you prefer. You can gain this ability more than once. Each time you do, choose a different specific attack. Enabler.",
+        "additional_cost": "",
+        "short_description": "You inflict an additional 5 damage with attacks of one specific type, such as a thrown knife, a shot with a blaster, unarmed attacks, or some other specific attack you prefer."
+      }
+    ],
+    "content_id": "ccb.focus.3yJ4RbTX",
+    "description": "You are a member of a religious order that studies the mystical power that unites all things across galactic distances, granting you psychic and physical abilities.",
+    "genre_themes": [
+      "dungeon fantasy",
+      "epic fantasy",
+      "space opera",
+      "superhero"
+    ],
+    "gm_intrusions": [
+      "Sensing a sudden and massive number of deaths can be overwhelming",
+      "A foe reveals their own connection to the mystic power"
+    ],
+    "additional_equipment": ""
+  },
+  "might_edge": 0,
+  "might_pool": 10,
+  "speed_edge": 0,
+  "speed_pool": 10,
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": true,
+    "nameStyle": "fantasy",
+    "hasSpecies": true,
+    "tierReward": "ability",
+    "damageTrack": false,
+    "rulebookOrder": false,
+    "trainedSkills": 2,
+    "focusAbilities": "chosen",
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard",
+    "supernaturalStress": false
+  },
+  "campaign_id": "1e5795a0-ec6b-422d-a9b8-064701f0c8e6",
+  "creation_log": "",
+  "data_version": 13,
+  "recovery_adj": 0,
+  "second_focus": "",
+  "campaign_name": "",
+  "might_defense": "practiced",
+  "shield_wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0
+  },
+  "speed_defense": "practiced",
+  "character_type": "Priest",
+  "intellect_edge": 1,
+  "intellect_pool": 16,
+  "armor_modifiers": "",
+  "might_pool_note": "",
+  "resource_points": 0,
+  "speed_pool_note": "",
+  "focus_connection": "",
+  "focus_content_id": "ccb.focus.3yJ4RbTX",
+  "experience_points": 0,
+  "intellect_defense": "practiced",
+  "second_descriptor": "",
+  "tier_improvements": [
+    {
+      "edge": null,
+      "other": null,
+      "pools": null,
+      "skill": null,
+      "effort": null
+    }
+  ],
+  "focus_display_name": "",
+  "recovery_rest_time": 0,
+  "species_content_id": "ccb.species.LBE6JwiK",
+  "allowed_cypher_kind": "Any",
+  "equipment_rich_text": "A battleaxe\nappropriate clothing\nchainmail armor\na shield\na backpack\na bedroll\n50 feet (16 m) of rope\na book of prayers\nthree torches\nrations and water for three days\na tinderbox\nenough extra currency to buy a moderately priced item.",
+  "intellect_pool_note": "",
+  "only_search_my_genre": true,
+  "species_display_name": "",
+  "alt_experience_points": 0,
+  "background_connection": "",
+  "descriptor_content_id": "ccb.descriptor.64SAh0LL",
+  "created_in_campaign_id": "1e5795a0-ec6b-422d-a9b8-064701f0c8e6",
+  "descriptor_display_name": "",
+  "cypher_carrying_capacity": 3,
+  "max_allowed_cypher_power": "Any",
+  "character_type_content_id": "ccb.type.xvaHUZY6",
+  "second_focus_display_name": "",
+  "character_type_display_name": "",
+  "enable_alt_experience_points": false,
+  "second_descriptor_display_name": "",
+  "use_full_descriptions_pdf_export": false
+}

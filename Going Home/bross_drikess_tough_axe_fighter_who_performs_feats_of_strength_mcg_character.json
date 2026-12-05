@@ -1,0 +1,567 @@
+{
+  "export_version": 13,
+  "source_character_id": "9340488f-c7eb-4fa3-bb31-9f6a8c11a47c",
+  "name": "Bross Drikess",
+  "tier": 1,
+  "focus": "Performs Feats of Strength",
+  "genre": null,
+  "might": 18,
+  "money": 0,
+  "notes": "",
+  "speed": 9,
+  "effort": 1,
+  "skills": [
+    {
+      "name": "Athletics",
+      "asset": 0,
+      "expert": false,
+      "source": "Descriptor: Tough",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "Regular training has improved your physical fitness, making you better at climbing, jumping, running long distances, and swimming tasks.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Attacking: Medium Bladed",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Axe Fighter",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Intimidation",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're good at swaying others with threatening words and/or fearsome presence.",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Navigation",
+      "asset": 0,
+      "expert": false,
+      "source": "Species: Dwarf",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "Your sense of direction is well honed, and you are familiar with using maps, cues from the environment, and/or tools appropriate to the setting to find your way through an unfamiliar or confusing landscape. (if underground or in mountainous areas)",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Woodcutting",
+      "asset": 0,
+      "expert": false,
+      "source": "Core Character",
+      "trained": true,
+      "inability": false,
+      "practiced": true,
+      "description": "You're adept at felling trees, splitting logs, and preparing timber for fuel, construction, and other uses. (Woodcutting is usually an option in any setting except modern real world and science fiction. Someone interested in woodcutting in a sci-fi setting might choose systems operation, allowing them to direct automated woodcutting machinery.)",
+      "specialized": false,
+      "is_proficiency": false
+    },
+    {
+      "name": "Freely use all armor",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Axe Fighter",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": [
+        "light",
+        "medium",
+        "heavy"
+      ]
+    },
+    {
+      "name": "Freely use all axes",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Axe Fighter",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": [
+        "all axes"
+      ]
+    },
+    {
+      "name": "Freely use light weapons",
+      "asset": 0,
+      "expert": false,
+      "source": "Type: Axe Fighter",
+      "trained": false,
+      "inability": false,
+      "practiced": true,
+      "description": "",
+      "specialized": false,
+      "is_proficiency": true,
+      "proficiency_categories": [
+        "light"
+      ]
+    }
+  ],
+  "wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0,
+    "major_wounds_max": 3,
+    "minor_wounds_max": 6,
+    "moderate_wounds_max": 4
+  },
+  "cyphers": [
+    {
+      "form": "",
+      "kind": "Cypher",
+      "name": "Perfect Moment",
+      "level": 4,
+      "power": "",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.U6M0Dt7P",
+      "description": "You treat your next action as if you had rolled a natural 20."
+    },
+    {
+      "form": "",
+      "kind": "Cypher",
+      "name": "Push",
+      "level": 4,
+      "power": "",
+      "option": "",
+      "activated": false,
+      "content_id": "ccb.cypher.KzCgTTPF",
+      "description": "After a successful melee or ranged attack, you attempt to move a foe as an extra action. Make a Might or Speed attack (using the same Pool as the original attack). If this attack succeeds, you also move the foe horizontally an immediate distance. If you use a level of Effort on the attack specifically for this cypher, the successful attack also knocks them prone."
+    }
+  ],
+  "species": "Dwarf",
+  "weapons": [
+    {
+      "mod": 0,
+      "name": "Battleaxe",
+      "stat": "Speed",
+      "tags": [
+        "Species bonus damage +1"
+      ],
+      "type": "Medium",
+      "skill": "practiced",
+      "damage": 5,
+      "distance": "Immediate"
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Add +1 on recoveries",
+      "tier": 1,
+      "source": "Species: Dwarf",
+      "activation": "Enabler",
+      "description": ""
+    },
+    {
+      "cost": "1",
+      "name": "Axe Hook",
+      "pool": "Might",
+      "tier": 1,
+      "source": "Type: Axe Fighter",
+      "activation": "Action",
+      "content_id": "ccb.ability.fBOnZVri",
+      "description": "This is an axe attack that relies on your axe's \"beard\" (the portion of the blade directly below the axe's cutting edge) to hook a target's weapon or shield. A successful attack deals 2 less damage than normal but causes them to drop one or the other. To retrieve their weapon or shield, the target must use an action. Alternatively, you can hook a limb to pull your target off balance. This attack deals 1 less damage than normal but hinders your target's tasks until your next turn. Action.",
+      "short_description": "This is an axe attack that relies on your axe's \"beard\" (the portion of the blade directly below the axe's cutting edge) to hook a target's weapon or shield."
+    },
+    {
+      "name": "Expert Combatant",
+      "tier": 1,
+      "source": "Type: Axe Fighter",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.awxnyZKC",
+      "description": "You are trained in a specific weapon attack of your choice, such as swords, axes, or bows; or in a broader category of attacks such as light bashing weapons, light bladed weapons, light ranged weapons, medium bashing weapons, medium bladed weapons, medium ranged weapons, and so on. At tier 2, you can choose to become specialized in the same attack method you chose at tier 1, but you must gain the skill normally (such as from a character advancement). At tier 6, you can become an expert in a specific attack method (either the one you chose at tier 1 or another weapon skill you're already specialized in), but you must gain the skill normally. Enabler. Chosen attack type: Medium bladed.",
+      "short_description": "You are trained in a specific weapon attack of your choice, such as swords, axes, or bows; or in a broader category of attacks such as light bashing weapons, light bladed weapons, light ranged weapons, medium bashing weapons, medium bladed weapons, medium ranged weapons, and so on. Chosen attack type: Medium bladed."
+    },
+    {
+      "cost": "1",
+      "name": "Split Skull",
+      "pool": "Might",
+      "tier": 1,
+      "source": "Type: Axe Fighter",
+      "activation": "Action",
+      "content_id": "ccb.ability.FzfMMNGI",
+      "description": "You attack with an axe in a way that has a greater risk of making an error but gains an additional benefit. Your GM intrusion range for this attack increases by 2 (from 1 on a d20 to 1-3 on a d20), but if you hit you can choose one of the following additional effects: Brute Force: The foe takes +2 damage. Head Trauma: The attack inflicts 1 less damage, but the foe's actions are hindered until they use an action to recover. Action.",
+      "short_description": "You attack with an axe in a way that has a greater risk of making an error but gains an additional benefit."
+    },
+    {
+      "name": "Always Mighty",
+      "tier": 1,
+      "source": "Focus: Performs Feats of Strength",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.vPtkZBCN",
+      "description": "Every time you use a recovery, if your Might Pool isn't already full, you get 1 extra point to restore to your Might Pool. You can select this ability up to three times. Enabler.",
+      "short_description": "Every time you use a recovery, if your Might Pool isn't already full, you get 1 extra point to restore to your Might Pool."
+    },
+    {
+      "cost": "2",
+      "name": "Inspiring Display",
+      "pool": "Might",
+      "tier": 1,
+      "source": "Focus: Performs Feats of Strength",
+      "activation": "Enabler",
+      "content_id": "ccb.ability.D9VcPYmU",
+      "description": "After succeeding at a task that depends on brute force (such as smashing down a barred door, tearing open a locked container, lifting or moving a heavy object, or striking someone with a melee weapon), choose an ally who saw you. A chosen PC regains 2 points to a Pool of their choice; a chosen NPC regains 2 health. Enabler.",
+      "short_description": "After succeeding at a task that depends on brute force (such as smashing down a barred door, tearing open a locked container, lifting or moving a heavy object, or striking someone with a melee weapon), choose an ally who saw you."
+    },
+    {
+      "name": "Inflict +1 damage with axes",
+      "tier": 1,
+      "source": "Species: Dwarf",
+      "activation": "Enabler",
+      "description": "Applied to Battleaxe."
+    }
+  ],
+  "artifacts": [],
+  "intellect": 9,
+  "background": "",
+  "descriptor": "Tough",
+  "focus_tree": {
+    "name": "Performs Feats of Strength",
+    "abilities": [
+      {
+        "cost": null,
+        "name": "Always Mighty",
+        "pool": [],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.vPtkZBCN",
+        "repeatable": {
+          "max_selections": 3
+        },
+        "connections": [
+          "Feat of Strength",
+          "Desperate Feat",
+          "Hitting Harder"
+        ],
+        "description": "Every time you use a recovery, if your Might Pool isn't already full, you get 1 extra point to restore to your Might Pool. You can select this ability up to three times. Enabler.",
+        "additional_cost": "",
+        "short_description": "Every time you use a recovery, if your Might Pool isn't already full, you get 1 extra point to restore to your Might Pool."
+      },
+      {
+        "cost": null,
+        "name": "Hitting Harder",
+        "pool": [],
+        "tier": 1,
+        "effects": [
+          {
+            "kind": "unarmed_damage_bonus",
+            "amount": 1
+          }
+        ],
+        "activation": "Enabler",
+        "content_id": "ccb.ability.78C1Od4X",
+        "connections": [
+          "Desperate Feat",
+          "Inspiring Display"
+        ],
+        "description": "You inflict an additional 1 damage with unarmed attacks. Enabler.",
+        "additional_cost": "",
+        "short_description": "You inflict an additional 1 damage with unarmed attacks."
+      },
+      {
+        "cost": 2,
+        "name": "Inspiring Display",
+        "pool": [
+          "Might"
+        ],
+        "tier": 1,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.D9VcPYmU",
+        "connections": [
+          "Desperate Feat",
+          "Naturally Strong"
+        ],
+        "description": "After succeeding at a task that depends on brute force (such as smashing down a barred door, tearing open a locked container, lifting or moving a heavy object, or striking someone with a melee weapon), choose an ally who saw you. A chosen PC regains 2 points to a Pool of their choice; a chosen NPC regains 2 health. Enabler.",
+        "additional_cost": "",
+        "short_description": "After succeeding at a task that depends on brute force (such as smashing down a barred door, tearing open a locked container, lifting or moving a heavy object, or striking someone with a melee weapon), choose an ally who saw you."
+      },
+      {
+        "cost": 1,
+        "name": "Feat of Strength",
+        "pool": [
+          "Might"
+        ],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.S6uD4efW",
+        "connections": [
+          "Deep Reserves"
+        ],
+        "description": "Your physical action is impressive, inspiring an ally or intimidating a foe. After succeeding at a task that depends on brute force (such as smashing down a barred door, tearing open a locked container, lifting or moving a heavy object, or striking someone with a melee weapon), choose a creature who saw you succeed. If they are an ally, you ease their next task. If they are a foe, you can either hinder one of their tasks on their next turn or immediately attempt an eased intimidation task against them. Enabler.",
+        "additional_cost": "",
+        "short_description": "Your physical action is impressive, inspiring an ally or intimidating a foe."
+      },
+      {
+        "cost": null,
+        "name": "Desperate Feat",
+        "pool": [],
+        "tier": 2,
+        "effects": [
+          {
+            "kind": "edge_bonus",
+            "pool": "might",
+            "amount": 1,
+            "auto_apply": false
+          },
+          {
+            "kind": "edge_bonus",
+            "pool": "speed",
+            "amount": 1,
+            "auto_apply": false
+          },
+          {
+            "kind": "edge_bonus",
+            "pool": "intellect",
+            "amount": 1,
+            "auto_apply": false
+          }
+        ],
+        "activation": "Enabler",
+        "content_id": "ccb.ability.B198kWMs",
+        "connections": [
+          "Deep Reserves",
+          "Iron Fist"
+        ],
+        "description": "While you have at least one moderate or major wound, you add +1 Edge to the Pool of your choice. Enabler.",
+        "additional_cost": "",
+        "short_description": "While you have at least one moderate or major wound, you add +1 Edge to the Pool of your choice."
+      },
+      {
+        "cost": 2,
+        "name": "Naturally Strong",
+        "pool": [
+          "Might"
+        ],
+        "tier": 2,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.CEjY6jMg",
+        "connections": [
+          "Iron Fist"
+        ],
+        "description": "When you roll on a task to carry, climb, jump, or smash, and your roll is less than a 9, treat the roll as a 9. (This means you don't get a GM intrusion if you roll a 1.) This ability renews when you take a recovery. Effort: Increase the minimum number rolled for this ability by 3. At tier 3: The minimum number rolled for this ability increases to 12. Enabler.",
+        "additional_cost": "+",
+        "short_description": "When you roll on a task to carry, climb, jump, or smash, and your roll is less than a 9, treat the roll as a 9."
+      },
+      {
+        "cost": null,
+        "name": "Deep Reserves",
+        "pool": [],
+        "tier": 3,
+        "activation": "Action",
+        "content_id": "ccb.ability.rccgxEyH",
+        "connections": [
+          "Amazing Strength"
+        ],
+        "description": "When others are exhausted, you can push through. You can transfer up to 6 points among your Pools in any combination, at a rate of 1 point per round. For example, you could transfer 3 points of Speed to Might and 3 points of Intellect to Might, which would take a total of six rounds. This ability renews when you make a ten-hour recovery. Action.",
+        "additional_cost": "",
+        "short_description": "When others are exhausted, you can push through."
+      },
+      {
+        "cost": null,
+        "name": "Iron Fist",
+        "pool": [],
+        "tier": 3,
+        "effects": [
+          {
+            "kind": "unarmed_damage_bonus",
+            "amount": 3
+          }
+        ],
+        "activation": "Enabler",
+        "content_id": "ccb.ability.EDSEG0nr",
+        "connections": [
+          "Throw"
+        ],
+        "description": "You inflict an additional 3 damage with unarmed attacks. Enabler.",
+        "additional_cost": "",
+        "short_description": "You inflict an additional 3 damage with unarmed attacks."
+      },
+      {
+        "cost": null,
+        "name": "Amazing Strength",
+        "pool": [],
+        "tier": 4,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.T3A6MSqW",
+        "connections": [
+          "Brute Strike"
+        ],
+        "description": "When you use Effort from your Might Pool on a noncombat task, you get a free level of Effort on that task. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you use Effort from your Might Pool on a noncombat task, you get a free level of Effort on that task."
+      },
+      {
+        "cost": 2,
+        "name": "Throw",
+        "pool": [
+          "Might"
+        ],
+        "tier": 4,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.uUQDD3IJ",
+        "connections": [
+          "Brute Strike"
+        ],
+        "description": "When your unarmed attack damages a creature of your size or smaller, you throw that creature 1d20 feet away from you. The creature lands prone. Enabler.",
+        "additional_cost": "",
+        "short_description": "When your unarmed attack damages a creature of your size or smaller, you throw that creature 1d20 feet away from you."
+      },
+      {
+        "cost": 4,
+        "name": "Brute Strike",
+        "pool": [
+          "Might"
+        ],
+        "tier": 5,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.LB0HpDq1",
+        "connections": [
+          "Jump Attack",
+          "Brute Squad"
+        ],
+        "description": "When you hit with a Might attack, you deal an additional 6 damage. You can't use this ability in two consecutive rounds. Enabler.",
+        "additional_cost": "",
+        "short_description": "When you hit with a Might attack, you deal an additional 6 damage."
+      },
+      {
+        "cost": 5,
+        "name": "Jump Attack",
+        "pool": [
+          "Might"
+        ],
+        "tier": 6,
+        "activation": "Action",
+        "content_id": "ccb.ability.3go7lIsd",
+        "description": "You jump up to 4 feet (1 m) into the air and make a melee attack against a foe on the way up or down. If you hit, you inflict damage and can attempt a difficulty 4 Might roll to inflict an additional 4 damage and knock them prone. Effort: Add 2 feet to the jump height and an additional 2 damage to the attack (whether or not you knock the target prone). Action.",
+        "additional_cost": "+",
+        "short_description": "You jump up to 4 feet (1 m) into the air and make a melee attack against a foe on the way up or down."
+      },
+      {
+        "cost": 8,
+        "name": "Brute Squad",
+        "pool": [
+          "Might"
+        ],
+        "tier": 6,
+        "activation": "Enabler",
+        "content_id": "ccb.ability.9Jowrevz",
+        "description": "You can perform two Might tasks on this turn, one with your normal action and one with an extra action. For example, you could make a melee attack and smash open a door, throw a heavy couch and jump over a wall, or make two melee attacks. Enabler.",
+        "additional_cost": "",
+        "short_description": "You can perform two Might tasks on this turn, one with your normal action and one with an extra action."
+      }
+    ],
+    "content_id": "ccb.focus.57gemv7B",
+    "description": "A muscled prodigy, you can haul incredible weight, hurl your body through the air, and punch through doors.",
+    "genre_themes": [
+      "dungeon fantasy",
+      "swords & sorcery",
+      "epic fantasy",
+      "hard science fiction",
+      "space opera",
+      "postapocalypse",
+      "superhero",
+      "real_world"
+    ],
+    "gm_intrusions": [
+      "It's easy to break delicate things or hurt someone accidentally"
+    ],
+    "additional_equipment": ""
+  },
+  "might_edge": 1,
+  "might_pool": 18,
+  "speed_edge": 0,
+  "speed_pool": 9,
+  "built_rules": {
+    "stress": false,
+    "hasFoci": true,
+    "hasTypes": true,
+    "nameStyle": "fantasy",
+    "hasSpecies": true,
+    "tierReward": "ability",
+    "damageTrack": false,
+    "rulebookOrder": false,
+    "trainedSkills": 2,
+    "focusAbilities": "chosen",
+    "hasPowerShifts": false,
+    "backgroundSkill": false,
+    "equipmentProfile": "standard",
+    "supernaturalStress": false
+  },
+  "campaign_id": "1e5795a0-ec6b-422d-a9b8-064701f0c8e6",
+  "creation_log": "",
+  "data_version": 13,
+  "recovery_adj": 1,
+  "second_focus": "",
+  "campaign_name": "",
+  "might_defense": "practiced",
+  "shield_wounds": {
+    "major_wounds": 0,
+    "minor_wounds": 0,
+    "moderate_wounds": 0
+  },
+  "speed_defense": "practiced",
+  "character_type": "Axe Fighter",
+  "intellect_edge": 0,
+  "intellect_pool": 9,
+  "armor_modifiers": "",
+  "might_pool_note": "",
+  "resource_points": 0,
+  "speed_pool_note": "",
+  "focus_connection": "",
+  "focus_content_id": "ccb.focus.57gemv7B",
+  "experience_points": 0,
+  "intellect_defense": "practiced",
+  "second_descriptor": "",
+  "tier_improvements": [
+    {
+      "edge": null,
+      "other": null,
+      "pools": null,
+      "skill": null,
+      "effort": null
+    }
+  ],
+  "focus_display_name": "",
+  "recovery_rest_time": 0,
+  "species_content_id": "ccb.species.Q2EdkH45",
+  "allowed_cypher_kind": "Any",
+  "equipment_rich_text": "A greataxe and a handaxe\nappropriate clothing\nchainmail armor\na backpack\na bedroll\n50 feet (16 m) of rope\na signal horn\nthree torches\nrations and water for three days\na tinderbox\nenough extra currency to buy a moderately priced item.",
+  "intellect_pool_note": "",
+  "only_search_my_genre": true,
+  "species_display_name": "",
+  "alt_experience_points": 0,
+  "background_connection": "",
+  "descriptor_content_id": "ccb.descriptor.HuCDmnlK",
+  "created_in_campaign_id": "1e5795a0-ec6b-422d-a9b8-064701f0c8e6",
+  "descriptor_display_name": "",
+  "cypher_carrying_capacity": 2,
+  "max_allowed_cypher_power": "Any",
+  "character_type_content_id": "ccb.type.C8o6J1Q4",
+  "second_focus_display_name": "",
+  "character_type_display_name": "",
+  "enable_alt_experience_points": false,
+  "second_descriptor_display_name": "",
+  "use_full_descriptions_pdf_export": false
+}
